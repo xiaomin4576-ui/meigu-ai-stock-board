@@ -1,23 +1,23 @@
 {
  "asof": "2026-11-30",
  "generated_by": "deepseek-chat",
- "generated_at": "2026-11-30T03:17+08:00",
+ "generated_at": "2026-11-30T05:30+08:00",
  "guard": {
   "url_dups_dropped": 0,
-  "cross_day_suppressed": 33,
+  "cross_day_suppressed": 31,
   "cluster_label": "也门/沙特/胡塞",
   "cluster_dropped": [
    "巴基斯坦向沙特部署军队",
-   "沙特主导联盟称胡塞若上谈判桌也门战争可结束"
+   "沙特联军称胡塞若谈判也门战争可结束"
   ],
-  "backfilled": 3
+  "backfilled": 6
  },
  "items": [
   {
    "cat": "geo",
-   "title": "胡塞武装称袭击利雅得机场及能源设施，沙特拦截导弹",
-   "brief": "沙特称拦截多枚导弹，胡塞武装宣称打击利雅得机场与能源目标，也门冲突外溢至海湾核心产油国。",
-   "chain": "海湾能源设施遇袭→中东风险溢价抬升→美股能源板块与避险情绪升温→A股算力链受风险偏好压制",
+   "title": "胡塞武装称袭击利雅得机场与能源设施",
+   "brief": "沙特称拦截多枚导弹，胡塞武装宣称打击利雅得机场及能源目标，红海与海湾局势再度升温。",
+   "chain": "海湾能源设施遇袭风险上升→美股能源与防务板块波动、风险偏好受压→A股算力链情绪短期承压",
    "impact": 8,
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdFJJZFV6OVpvVUVSUTJKRkYySFFhV3VQU3FsNGtBQVF3NG5LMUlfS0VPMXl1d2U1eU9uN1lMclhvVlozWjl1bkNiY3UxQ1ZOT2l0ZzJMS1pEOWFUay1jbEdOUFdVaWZFSFZCTkFYd20yMVRSdDZMZVpXcXRDYkpLaFhqZGoyMHhyUHB3Q0FQOS1qeTYxSzU0M1ZqNlBNREhJSzNUQVA2UUZPWU1OWmRyeG5VNFdCLVJkN0dhbG9JTEZXR0lYV29Zd253?oc=5",
@@ -25,19 +25,19 @@
   },
   {
    "cat": "geo",
-   "title": "伊朗促伊拉克拒绝美国干预跨境贸易",
-   "brief": "伊朗呼吁伊拉克抵制美国对跨境贸易的干预，美伊博弈延伸至两河流域经济通道。",
-   "chain": "美伊博弈升级→中东供应链扰动预期→美股能源波动→A股算力链间接承压",
+   "title": "伊朗与伊拉克磋商边境安全",
+   "brief": "伊拉克安全官员访德黑兰，伊朗强调边境安全合作，两国协调应对跨境安全与外部干预。",
+   "chain": "两伊安全协调→中东局势边际缓和→美股能源风险溢价小幅回落→A股情绪中性",
    "impact": 4,
    "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRE1NMHRUbmFQa3FDWHFrSEZ0X3N6cldaeS1XU0lJaHV4c2prYnZqaTJicnpxZkNHbHdXWXFjUG9GTkRFYjdjTG9ENTNuX253QUZRSXNFN3l0SjZUZlhLTm8xSmJIVWhSM1h0anhNcERKbllCalhvWkZYREpZQ0VrbjZybkpDTkpkSWtEQ3B2V0RHMDA3TjB6MmQtMnc1OFVhV1cyMHdpVzhwN3Blc2RYSg?oc=5",
-   "ts": "2026-11-28T19:33:26+00:00"
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMmtWVENkdzUwWUY2aU5DTllLSklrdEtFS3o4ekwwamJmWHY2d2tiNzNldk5CS3NETVFSX0VZckE5SWlmWkxwLXBYNldXVHJCMHc4VnBpNWI3VHFNYkZXbVd3dVJ1QV9aLWl0S1k4UFhEaEs4N2h6QlowM0Y2Z1VhTElUTFUtSlpyUXJBeTZNOWMtY3dsY1VCSGlFSVJ1ellKbGR5Y1VkWFJJcXV0UjdIYldCSEpXTkg0eGVISQ?oc=5",
+   "ts": "2026-11-29T14:35:44+00:00"
   },
   {
    "cat": "geo",
-   "title": "以色列艾森科特淡化与内塔尼亚胡组建联合政府",
-   "brief": "以色列政坛人物艾森科特与内塔尼亚胡会面后淡化联合政府可能，以政局不确定性延续。",
-   "chain": "以色列政局不稳→中东风险溢价难消→美股避险情绪→A股情绪面偏谨慎",
+   "title": "以色列艾森科特淡化联合政府选项",
+   "brief": "以色列议员艾森科特与内塔尼亚胡会面后淡化组建联合政府可能，以政局不确定性延续。",
+   "chain": "以色列政局不稳→中东风险溢价难消→美股防务与能源波动→A股算力链情绪中性",
    "impact": 3,
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZFNib0xiSGVaSTFjcV9tSlJueUc2YW1paTU2b1l3UmcwSW9XaERxWHRXX3JqWHA5Y1Uzb2hvZERJdVJVQm9XRk13azI0MkxlWHIwNFVWY1BnNVZBVk9LMTRSeXU0RnlUUlh2eWFkZWNOX2tJYkQ5bTgzMzdWOGpGbm1tMWUwdlczUmMyVDVweXVvdEtucThKSlktS3o0SUhGeUR1bldXNVRWWGE3ajN6NkVJdWhRc2wzeHQxQTMwMk1MRFFIQWNB?oc=5",
@@ -45,39 +45,49 @@
   },
   {
    "cat": "oil",
-   "title": "全球能源转型速度超越气候外交",
-   "brief": "分析指能源转型实际推进快于气候外交节奏，化石能源与新能源资本开支格局正在重塑。",
-   "chain": "转型加速→中长期油气需求预期承压→对莫桑比克LNG项目需关注长期合同锁定与欧洲气源替代节奏",
+   "title": "福克兰群岛石油热潮重燃英阿紧张",
+   "brief": "福克兰群岛周边石油开发升温，英国与阿根廷主权争端再起，南大西洋油气地缘风险上升。",
+   "chain": "南大西洋油气开发争议→油价地缘溢价边际抬升→莫桑比克近海油气开发需关注主权争议先例",
    "impact": 5,
    "source": "OilPrice",
-   "url": "https://oilprice.com/Energy/Energy-General/The-Worlds-Energy-Transition-Is-Outpacing-Climate-Diplomacy.html",
-   "ts": "Sun, 29 Nov 2026 10:00:00 -0600"
+   "url": "https://oilprice.com/Energy/Energy-General/Falklands-Oil-Boom-Reignites-Tensions-Between-Britain-and-Argentina.html",
+   "ts": "Sun, 29 Nov 2026 14:00:00 -0600"
   },
   {
-   "cat": "oil",
-   "title": "氢能在汽车遇挫后在德国农场获二次机会",
-   "brief": "氢能在乘用车领域受挫后转向德国农业场景，能源技术路线出现分化。",
-   "chain": "氢能应用转向→油气替代节奏边际变化→对东非油气经营影响有限、需跟踪欧洲能源结构",
+   "cat": "gas",
+   "title": "氢能在德国农场获二次机会",
+   "brief": "氢能在乘用车受挫后转向德国农业场景应用，欧洲能源转型路径出现新尝试。",
+   "chain": "欧洲氢能应用拓展→对LNG替代预期边际增强→东非LNG长期需求叙事需跟踪欧洲转型节奏",
    "impact": 3,
    "source": "OilPrice",
    "url": "https://oilprice.com/Energy/Energy-General/After-Flopping-in-Cars-Hydrogen-Gets-a-Second-Shot-on-German-Farms.html",
    "ts": "Sun, 29 Nov 2026 12:00:00 -0600"
   },
   {
+   "cat": "macro",
+   "title": "美股进入2026年最后一个月",
+   "brief": "美股在周五动能基础上进入2026年最后一个月，市场关注年末行情能否延续。",
+   "chain": "年末资金面与风险偏好→美股AI高久期票估值分母敏感→A股算力链年末情绪联动",
+   "impact": 4,
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/11/29/4-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+   "ts": "2026-11-29T15:49:19+00:00"
+  },
+  {
    "cat": "tech",
-   "title": "科技股反弹带动美股期货，结束震荡一周",
-   "brief": "科技板块领涨推动美股期货走高，市场在波动一周后重拾动能。",
-   "chain": "科技股反弹→美股风险偏好修复→A股算力链情绪同步回暖",
-   "impact": 6,
+   "title": "科技股反弹带动股指期货收尾波动周",
+   "brief": "科技板块反弹推动股指期货上行，为震荡一周的交易收尾，市场情绪回暖。",
+   "chain": "科技股反弹→美股AI硬件与半导体估值修复→A股算力链情绪同步回暖",
+   "impact": 5,
    "source": "CNBC Tech",
    "url": "https://www.cnbc.com/2026/11/27/tech-rally-lifts-stock-futures-to-wrap-up-a-volatile-week-of-trading.html",
    "ts": "Fri, 27 Nov 2026 11:55:41 GMT"
   },
   {
    "cat": "tech",
-   "title": "Denny’s喊话黄仁勋回归英伟达CEO",
-   "brief": "Denny’s以“你的展位在等你”喊话黄仁勋，借英伟达CEO话题营销，反映AI热度外溢。",
-   "chain": "AI话题外溢至消费品牌→英伟达市场关注度维持→A股算力链情绪面偏暖",
+   "title": "Denny's欢迎黄仁勋回归英伟达CEO",
+   "brief": "Denny's以幽默方式欢迎黄仁勋回到英伟达CEO岗位，折射市场对英伟达动向的高度关注。",
+   "chain": "英伟达话题热度→美股AI芯片龙头情绪→A股算力链跟随英伟达叙事波动",
    "impact": 3,
    "source": "CNBC World",
    "url": "https://www.cnbc.com/2026/11/26/dennys-jensen-huang-nvidia.html",
@@ -85,93 +95,83 @@
   },
   {
    "cat": "tech",
-   "title": "俄勒冈州高院审理野火索赔，伯克希尔公用事业面临数十亿风险",
-   "brief": "俄勒冈州最高法院审理野火索赔案，伯克希尔旗下公用事业公司面临巨额赔付风险。",
-   "chain": "公用事业赔付风险→美股公用事业与保险板块承压→A股电力链情绪中性",
-   "impact": 4,
+   "title": "伯克希尔公用事业俄勒冈野火索赔案受审",
+   "brief": "俄勒冈州最高法院审理野火索赔，伯克希尔旗下公用事业面临数十亿美元潜在责任。",
+   "chain": "公用事业诉讼风险→美股公用事业与保险板块承压→A股电力链情绪中性偏空",
+   "impact": 3,
    "source": "CNBC World",
    "url": "https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html",
    "ts": "Sat, 28 Nov 2026 13:46:46 GMT"
   },
   {
    "cat": "tech",
-   "title": "挪威航空Norse Atlantic欧洲申请破产",
-   "brief": "廉价航司Norse Atlantic因融资失败在欧洲申请破产，航空业整合压力显现。",
-   "chain": "航司破产→欧洲航空运力收缩→美股航空板块分化→A股航空链影响有限",
-   "impact": 3,
+   "title": "挪威大西洋航空欧洲申请破产",
+   "brief": "挪威大西洋航空因融资失败在欧洲申请破产，廉价航空整合压力显现。",
+   "chain": "航空业出清→美股航空板块分化→A股航空链情绪中性",
+   "impact": 2,
    "source": "CNBC World",
    "url": "https://www.cnbc.com/2026/11/27/norse-atlantic-bankruptcy-fuel-costs.html",
    "ts": "Fri, 27 Nov 2026 18:20:32 GMT"
   },
   {
-   "cat": "tech",
-   "title": "韩妆全球热潮吸引投资者，增长可持续性存疑",
-   "brief": "K-beauty全球扩张带动资本流入，但市场质疑其增长能否持续。",
-   "chain": "韩妆消费热潮→美股消费板块关注度提升→A股美妆链情绪偏暖",
-   "impact": 2,
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
-   "ts": "Sun, 29 Nov 2026 06:00:02 GMT"
-  },
-  {
-   "cat": "macro",
-   "title": "美股进入2026年最后一个月，本周四大看点",
-   "brief": "美股在周五动能基础上进入年末最后一个月，市场关注四大关键变量。",
-   "chain": "年末行情布局→美股风险偏好与流动性预期→A股算力链年末情绪传导",
+   "cat": "geo",
+   "title": "伊朗促伊拉克抵制美跨境贸易干预",
+   "brief": "伊朗呼吁伊拉克拒绝美国对其跨境贸易的干涉，反映美伊在伊拉克的经济与影响力博弈持续。",
+   "chain": "美伊在伊拉克博弈升温→中东风险溢价扰动美股能源与军工板块→A股算力链情绪中性偏谨慎",
    "impact": 5,
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/11/29/4-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
-   "ts": "2026-11-29T15:49:19+00:00"
-  },
-  {
-   "cat": "ai",
-   "title": "SpaceX否认伊朗利用星链攻击美军的报道",
-   "brief": "SpaceX称《华盛顿邮报》关于伊朗使用星链攻击美军的报道“完全不实”，要求撤稿。",
-   "chain": "星链军事化争议→卫星通信与AI基础设施监管关注→A股卫星互联网链情绪扰动",
-   "impact": 4,
    "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSWhOWHdINlBUX094WDdOdUVpSTF6LXEyUW5aZGt6bUtSMktOUlBzZWZQWjU1RHFLc0llSDlIMlV0WWhseVN1bnExQlROaUtFTndaUTAzenN0cFRTM0tyNW56aC1sTFAtQm5hb0RzZFFlOXBpcjh5dnlrcXQ1cTlOa2pLcklEd0JJX0dSZVlUakRYR1FvRUREUjhLekVtUEZYX3JXZHVvVEJkMWhyeHJZUDhPM1ExVzg2NkZj?oc=5",
-   "ts": "2026-11-28T23:27:00+00:00"
-  },
-  {
-   "cat": "ai",
-   "title": "SpaceX要求撤稿，否认星链被伊朗用于对美行动",
-   "brief": "SpaceX再次否认星链被伊朗用于针对美军的行动，并要求《华盛顿邮报》撤回报道。",
-   "chain": "卫星通信安全争议→美股航天与通信板块关注→A股卫星链情绪中性",
-   "impact": 3,
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
-   "ts": "Sun, 29 Nov 2026 18:46:46 GMT"
-  },
-  {
-   "cat": "macro",
-   "title": "美国电力线路建设仅达标需求10%",
-   "brief": "OilPrice报道，美国新建输电线路仅满足AI数据中心与电气化带来的电力需求增量的约10%，电网瓶颈制约发电与用电扩张。",
-   "chain": "电网投资严重滞后→AI数据中心供电受限、电力成本上行→压制美股AI算力扩张节奏→映射A股电网设备/特高压与算力电力配套链",
-   "impact": 6,
-   "source": "OilPrice",
-   "url": "https://oilprice.com/Energy/Energy-General/US-Builds-Just-10-of-Power-Lines-Needed-to-Meet-Demand.html",
-   "ts": "Sat, 28 Nov 2026 16:00:00 -0600"
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRE1NMHRUbmFQa3FDWHFrSEZ0X3N6cldaeS1XU0lJaHV4c2prYnZqaTJicnpxZkNHbHdXWXFjUG9GTkRFYjdjTG9ENTNuX253QUZRSXNFN3l0SjZUZlhLTm8xSmJIVWhSM1h0anhNcERKbllCalhvWkZYREpZQ0VrbjZybkpDTkpkSWtEQ3B2V0RHMDA3TjB6MmQtMnc1OFVhV1cyMHdpVzhwN3Blc2RYSg?oc=5",
+   "ts": "2026-11-28T19:33:26+00:00"
   },
   {
    "cat": "geo",
-   "title": "菲副总统杜特尔特将出席弹劾审判作证",
-   "brief": "菲律宾副总统杜特尔特的律师称其将赴弹劾审判作证，菲国内政治博弈升级，牵动南海局势与外资情绪。",
-   "chain": "菲政局动荡→南海政策不确定性上升→影响区域风险偏好与外资对东南亚配置→映射A股地缘避险与出海链情绪",
-   "impact": 4,
+   "title": "菲副总统杜特尔特将出席弹劾庭审",
+   "brief": "菲律宾副总统杜特尔特律师称其将就弹劾案出庭作证，菲国内政治对峙升级。",
+   "chain": "菲政局不确定性上升→东南亚地缘风险溢价微升→对美股影响有限，A股算力链无直接传导",
+   "impact": 3,
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR0NwbTFZQ2U2cGc0YlhTWTBDQU9QeERiMDFyRWd3eW9PSTF5Rmc2Z0tNcFF6cjJaYm9ONWJPdHlZYUJ2MEh2WnE2azJibHhfWmF0SDcwdkNJcURJWUs4YXNmZXA3aGdGQTcyOUgtQWNqZkw1Uy1RY1k2Und0Z0NHd25CV05nVXluMzZmRXZTWmFNcHVTZmFrbzFXVldIS1M3dExwcEo1UFhpZWJyWnVzUk9uU0V0eHJ0UGs0?oc=5",
    "ts": "2026-11-29T12:01:44+00:00"
   },
   {
-   "cat": "macro",
-   "title": "法国多地游行规模明显下降但总体平和",
-   "brief": "法国多地游行总体平和，参与人数较前明显下滑，显示社会动员降温，但财政与养老金议题仍存变数。",
-   "chain": "法国社会紧张缓和→欧洲政治风险溢价回落→利好欧股与欧元资产风险偏好→间接映射A股出口链情绪",
-   "impact": 3,
+   "cat": "geo",
+   "title": "法国多地游行规模明显下降",
+   "brief": "法国各地游行总体平和但参与人数大幅下滑，社会动员热度回落。",
+   "chain": "法国社会风险缓和→欧洲风险溢价下降→对美股与A股算力链均无实质传导",
+   "impact": 2,
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNHZ0cXB1X2pldzlTQS1zX3BkMkM0V1hheTcxSHd6dnhzOEdxMG9OQXlWREl5dXY5cjRGLWVqZUxzS0hZWkRRUFdOU0t0U3JGdmpFSy1sQWNhaVplcDhqZk5MYkhaTHlSSEI1NENYNVNDZm1rWVduR0dBcm1EcV9PMWNkSkZiZVFCYi1BcEFnSjJ1ZzZELWZXc085U2p0UjV6WWgw?oc=5",
    "ts": "2026-11-28T18:50:53+00:00"
+  },
+  {
+   "cat": "geo",
+   "title": "约旦终审维持教堂袭击案死刑判决",
+   "brief": "约旦最高法院终审维持对致命教堂袭击案罪犯的死刑判决，属司法后续进展。",
+   "chain": "中东宗教安全事件司法收尾→区域风险溢价影响有限→对美股与A股算力链无传导",
+   "impact": 2,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMlR4dWVndlhrR3o0OVZzQ0VsVlhZZjB0RXQydC16Ym1fMTU5bnZBUVByQ1dsVzA2WVN4dHB2NkpFaHIzb3pydEM3NU9nZmR3Ql9wMWRhVDdFUGE5cTRBU3NpakZHa0R2dDFFdE9yNF9fM1psaGppWGloMm9rSnRhalZqazlzTUR4dVhLLVFvcjU1ams1ZjhzWDI0MUwwa05seDE5djVBcWg3SzVyZ3U1emZjTG1jelBkQmxaZnhRbHN3SzI0VU44?oc=5",
+   "ts": "2026-11-29T17:39:21+00:00"
+  },
+  {
+   "cat": "tech",
+   "title": "SpaceX否认伊朗借星链袭美军的报道",
+   "brief": "SpaceX称《华盛顿邮报》关于伊朗利用星链攻击美军的报道“完全失实”，要求撤稿。",
+   "chain": "星链军事用途争议→卫星通信与国防科技叙事受关注→映射A股卫星互联网与算力链情绪",
+   "impact": 4,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+   "ts": "Sun, 29 Nov 2026 20:10:34 GMT"
+  },
+  {
+   "cat": "macro",
+   "title": "全球能源转型速度超前气候外交",
+   "brief": "分析指全球能源转型推进快于气候外交进程，政策与资本错位值得关注。",
+   "chain": "转型加速→传统能源资本开支与新能源估值再平衡→影响美股能源板块与A股电力设备链",
+   "impact": 3,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Energy/Energy-General/The-Worlds-Energy-Transition-Is-Outpacing-Climate-Diplomacy.html",
+   "ts": "Sun, 29 Nov 2026 10:00:00 -0600"
   }
  ]
 }
