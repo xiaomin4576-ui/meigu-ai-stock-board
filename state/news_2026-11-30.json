@@ -1,43 +1,40 @@
 {
  "asof": "2026-11-30",
  "generated_by": "deepseek-chat",
- "generated_at": "2026-11-30T18:35+08:00",
+ "generated_at": "2026-11-30T21:59+08:00",
  "guard": {
   "url_dups_dropped": 0,
-  "cross_day_suppressed": 17,
-  "cluster_label": "也门/沙特/胡塞",
-  "cluster_dropped": [
-   "巴基斯坦向沙特部署军队",
-   "沙特联军称胡塞若谈判也门战争可明日结束"
-  ],
+  "cross_day_suppressed": 14,
+  "cluster_label": "",
+  "cluster_dropped": [],
   "backfilled": 0
  },
  "items": [
   {
    "cat": "geo",
    "title": "霍尔木兹海峡第三艘油轮触雷",
-   "brief": "伊朗革命卫队称霍尔木兹海峡第三艘油轮触雷，海峡航运风险持续升级。",
-   "chain": "海峡航运受威胁→油价风险溢价上升、美股能源与航运股波动→A股油气与航运链情绪受扰",
+   "brief": "伊朗革命卫队称又一油轮在霍尔木兹海峡触雷，为近期第三起，海峡航运风险骤升。",
+   "chain": "海峡触雷→航运保费与油价风险溢价上行→美股能源板块波动→A股油运/航运链情绪",
    "impact": 9,
    "source": "CNBC World",
    "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
-   "ts": "Mon, 30 Nov 2026 02:34:00 GMT"
+   "ts": "Mon, 30 Nov 2026 10:58:32 GMT"
   },
   {
    "cat": "oil",
-   "title": "中东局势升级但油价仍将月度下跌",
-   "brief": "中东紧张持续，但原油仍迈向月线下跌，市场更关注供需宽松与OPEC+分歧。",
-   "chain": "地缘溢价被供应过剩压制→Brent月线走弱→莫桑比克LNG项目售价与东非油气收益承压",
+   "title": "油价反弹但料录6月来首次月跌",
+   "brief": "中东出口增加压制油价，布伦特/WTI虽日内反弹，仍将录得6月以来首次月度下跌。",
+   "chain": "中东增供→油价月线转跌→莫桑比克LNG项目经济性承压、东非油气售价预期下修",
    "impact": 8,
-   "source": "OilPrice",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Head-for-Monthly-Loss-Despite-Escalating-Middle-East-Tensions.html",
-   "ts": "Mon, 30 Nov 2026 00:30:00 -0600"
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaDBBUkQwaXVlNW5GMmZqOVZBWWZDX1pKNnBTdWRDSVA4RWtWUkQ5ZEZyU3ZsOWVSdlVIZkVnb2pFQ2Y0U3NVLU1SNzBPdWxFd1d2aXg4M1BZTUREYlBHTUhQVzg0U0hoRUtlcmd1OGtWeVBjRGJBMXNsTG1oM1N4Y1gwUl9LVV9FSVV1ekVmZzBmNWV3OUdzVGVERl9nTThVQmhvaFNLODg?oc=5",
+   "ts": "2026-11-30T01:43:00+00:00"
   },
   {
    "cat": "oil",
-   "title": "OPEC+因伊拉克要求增产陷入僵局",
-   "brief": "OPEC+会议因伊拉克要求提高产量配额而僵持，减产框架协调难度上升。",
-   "chain": "配额分歧→增产预期扰动油价→东非LNG长期合同定价与Union项目经济性需重估",
+   "title": "OPEC+因伊拉克配额要求陷僵局",
+   "brief": "伊拉克要求提高产量配额，OPEC+会议陷入僵局，减产框架协调难度加大。",
+   "chain": "配额谈崩→供应纪律松动预期→油价中期偏空→莫桑比克油气收入与投资节奏承压",
    "impact": 8,
    "source": "OilPrice",
    "url": "https://oilprice.com/Energy/Energy-General/OPEC-Deadlocked-as-Iraq-Demands-Higher-Oil-Production-Quota.html",
@@ -45,99 +42,119 @@
   },
   {
    "cat": "oil",
-   "title": "油价将现6月以来首次月度下跌",
-   "brief": "OPEC+会议裂痕显现，油价迈向6月以来首次月度下跌。",
-   "chain": "OPEC+裂痕→供应纪律松动预期→油价中枢下移→莫桑比克气油联动收入承压",
+   "title": "伊拉克谋求590万桶/日产能",
+   "brief": "伊拉克称将通过OPEC协议把产能提升至590万桶/日，进一步施压全球供应平衡。",
+   "chain": "伊拉克扩产→中期供应过剩风险→油价承压→东非项目FID与融资环境趋紧",
    "impact": 7,
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
-   "ts": "Mon, 30 Nov 2026 10:12:49 GMT"
-  },
-  {
-   "cat": "oil",
-   "title": "评论：OPEC+对不存在的油市难达共识",
-   "brief": "评论指出OPEC+对市场供需判断分歧，难以就产量管理达成一致。",
-   "chain": "产量管理失灵→油价波动率上升→东非LNG项目对冲与长约谈判难度增加",
-   "impact": 6,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMFRZSGEyS00tRF9OcEhxMlJnM3p0WUJudnRPM2NteExfTDd5ZnU4cjg5RDM4UGZKVE5vTzR3RlJiMnZhTkZwaDNlbFRPdW1JS25KdWxvN0k3WDlZOXl4emRYR3J3QnVLdzMzNW8wM3lzOHJra0NLdnpRdEtTaWduRi1ucXV3OEF0SFpIZU9rYVNycW42MTZNQlhJWWN0VG5JNEZmUTJody03WFBPSFlPX2hyeW0zYWhnaEpDQUM1Y044Y1J5eXY0?oc=5",
-   "ts": "2026-11-29T23:27:00+00:00"
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Seeks-59-Million-Bpd-Oil-Production-Capacity-in-OPEC-Deals.html",
+   "ts": "Mon, 30 Nov 2026 06:30:00 -0600"
   },
   {
    "cat": "gas",
    "title": "中国因高价削减LNG进口",
-   "brief": "全球气价高企，中国削减LNG进口，亚洲需求端走弱信号显现。",
-   "chain": "中国需求收缩→JKM/TTF气价承压→莫桑比克LNG对亚洲买家议价与销量预期下调",
+   "brief": "全球气价高企，中国缩减LNG进口，亚洲需求端走弱信号明显。",
+   "chain": "中国减购→亚洲LNG现货价格承压→莫桑比克/东非LNG长期买家议价与需求预期转弱",
    "impact": 7,
    "source": "OilPrice",
    "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Cuts-LNG-Imports-as-High-Global-Gas-Prices-Bite.html",
    "ts": "Mon, 30 Nov 2026 03:45:00 -0600"
   },
   {
+   "cat": "gas",
+   "title": "俄LNG巨头赶在欧盟禁令前转向亚洲",
+   "brief": "俄气LNG业务在欧盟进口禁令前加速布局亚洲市场，全球LNG流向重构。",
+   "chain": "俄气东移→亚洲LNG供应竞争加剧→气价分化→莫桑比克LNG面临俄气份额挤压",
+   "impact": 6,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-LNG-Giant-Pivots-to-Asia-Ahead-of-EU-Import-Ban.html",
+   "ts": "Mon, 30 Nov 2026 05:30:00 -0600"
+  },
+  {
+   "cat": "gas",
+   "title": "埃及天然气产量下滑但板块仍具吸引力",
+   "brief": "埃及天然气产量下降，但上游投资与区位优势仍吸引国际能源公司。",
+   "chain": "埃及减产→东地中海气源收紧→区域气价支撑→对莫桑比克东非LNG形成相对利好",
+   "impact": 5,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Egypts-Gas-Sector-Remains-Attractive-Despite-Production-Drop.html",
+   "ts": "Mon, 30 Nov 2026 07:30:00 -0600"
+  },
+  {
    "cat": "macro",
-   "title": "美债收益率在非农前涨跌互现",
-   "brief": "11月最后一个交易日美债收益率分化，市场等待就业数据指引。",
-   "chain": "就业数据待定→利率路径预期摇摆→美股高久期AI股估值敏感→A股算力链情绪联动",
+   "title": "美债收益率分化，市场静待就业数据",
+   "brief": "11月最后一个交易日美债收益率涨跌互现，投资者等待非农就业数据指引利率路径。",
+   "chain": "收益率分化→美股AI高久期估值分母待定→A股算力链跟随风险偏好波动",
    "impact": 7,
    "source": "CNBC World",
    "url": "https://www.cnbc.com/2026/11/30/us-treasurys-bonds-yields.html",
-   "ts": "Mon, 30 Nov 2026 10:16:25 GMT"
+   "ts": "Mon, 30 Nov 2026 13:29:00 GMT"
   },
   {
    "cat": "macro",
-   "title": "日本央行提示2027年核心通胀或超3%",
-   "brief": "日本央行称月度核心通胀2027年可能超3%，加息预期升温。",
-   "chain": "日央行加息预期→日元与全球套息交易波动→美股风险偏好扰动→A股外资流向受影响",
-   "impact": 7,
+   "title": "印度GDP增7.9%，为央行加息留空间",
+   "brief": "印度经济超预期扩张7.9%，消费强劲，市场预期央行或转向加息。",
+   "chain": "印度增长强→新兴市场利率上行预期→全球资金再配置→A股外资流向与算力链情绪",
+   "impact": 6,
    "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
-   "ts": "Mon, 30 Nov 2026 06:43:14 GMT"
+   "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
+   "ts": "Mon, 30 Nov 2026 11:06:32 GMT"
   },
   {
    "cat": "macro",
-   "title": "中国11月制造业PMI连续第二月收缩",
-   "brief": "中国11月工厂活动连续第二个月收缩，经济动能偏弱。",
-   "chain": "中国需求走弱→大宗与油价承压→A股顺周期与算力链分化→莫桑比克对华LNG需求预期偏弱",
-   "impact": 7,
+   "title": "印度GDP超预期，消费支撑增长",
+   "brief": "印度GDP增速超市场预期，消费者支出持续强劲，为货币政策提供空间。",
+   "chain": "印度内需强→新兴市场风险偏好改善→美股与A股风险资产情绪偏暖",
+   "impact": 5,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdzRKS0pya2w3TGFwRXViR3dCUHhDaU1wd1UzUGRyNFVqQU5ET0pvamM2ODU5SnlmNDdLV3d2ZHZVdERvRlAzZnpidXlXengxaWc2N1FMd3dOeHozd21iQVBaS0lBYlk0TXFveU5hTnQ0UENOVHpEa0JnbmVjNlQ0d25BZVNMdFRRdVE?oc=5",
+   "ts": "2026-11-30T11:40:50+00:00"
+  },
+  {
+   "cat": "macro",
+   "title": "阿克曼看好年底前美股牛市行情",
+   "brief": "对冲基金大佬阿克曼预计2026年底前美股将迎牛市，押注风险资产上行。",
+   "chain": "多头表态→美股风险偏好抬升→A股算力链与成长风格情绪受提振",
+   "impact": 5,
    "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/11/30/china-economy-pmi-october-.html",
-   "ts": "Mon, 30 Nov 2026 02:47:28 GMT"
+   "url": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html",
+   "ts": "Mon, 30 Nov 2026 13:39:19 GMT"
   },
   {
-   "cat": "macro",
-   "title": "桑切斯败选西班牙或右转",
-   "brief": "桑切斯失利使西班牙走向右倾，并可能重置对特朗普政府关系。",
-   "chain": "欧洲政治右转→欧元与欧洲风险溢价波动→美股避险情绪微调→A股影响有限",
+   "cat": "geo",
+   "title": "巴基斯坦向沙特部署军队",
+   "brief": "巴基斯坦军方称已向沙特部署部队，中东安全格局与联盟关系再添变数。",
+   "chain": "巴军入沙→海湾安全格局变化→油价地缘溢价→美股能源与A股军工情绪",
+   "impact": 6,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd3Z0bW5iUVByZVRfSHNfMU9MOEVWX09fU2w3akw1LV9fYWlib1ZGa21ka0pEbXlPcHdpSlFabS0tc1NYVUtoYUdObWRiYUJ3NjRueWpEVEV5SnBzZFNBT0lENzRTWWhrUHVkTVp0S3gyNmpjY3p2bTdMMGh6V0NrZGFNckZzSnpTNkVEQmR3OURaOFBQUTNWSVQ1TEx2QzlvMExJ?oc=5",
+   "ts": "2026-11-29T08:59:43+00:00"
+  },
+  {
+   "cat": "geo",
+   "title": "沙特联军称也门战争可'明天'结束",
+   "brief": "沙特领导联军官员称若胡塞武装回到谈判桌，也门战争可立即结束。",
+   "chain": "也门和谈信号→红海航运风险缓和预期→油价溢价回落→东非航运成本改善",
+   "impact": 5,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV21PbzhmclNPajRGeHd3Rk9BekIwOHMzREY2RERTT3V5d0JOZmdsM0NXVzM5YWljUXJvaHFLbG5Eck1hc1RjUUtrVGpWb3Fqei1RTmJ3RlgtR21zZFhaZUJhR01oRVBSVUNCXzZwQkd6MFhnWTRkbXdqNUlWS3ppVjdLQmZTZHFRcF90bDBNaXlHMU5SeTZnUkU4M25aT3RKWE9Wc3RrdlE1anVNUU9fMEFaaElnRWR5NFRLYWJNcG9QeFNRWUR1dDNMMA?oc=5",
+   "ts": "2026-11-29T10:43:00+00:00"
+  },
+  {
+   "cat": "geo",
+   "title": "桑切斯败选，西班牙转向右翼",
+   "brief": "西班牙首相桑切斯承认选举失利，西班牙或迎右倾转向并重置对美关系。",
+   "chain": "西班牙右转→欧洲政治版图变化→欧元与美股风险偏好→A股外围情绪",
    "impact": 5,
    "source": "CNBC World",
    "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
-   "ts": "Mon, 30 Nov 2026 10:31:48 GMT"
-  },
-  {
-   "cat": "geo",
-   "title": "沙特拦截导弹 胡塞称袭利雅得机场与能源设施",
-   "brief": "沙特拦截来袭导弹，胡塞武装宣称袭击利雅得机场及能源设施。",
-   "chain": "胡塞袭能源设施→中东供应风险溢价→美股能源股波动→A股油气链情绪扰动",
-   "impact": 8,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdFJJZFV6OVpvVUVSUTJKRkYySFFhV3VQU3FsNGtBQVF3NG5LMUlfS0VPMXl1d2U1eU9uN1lMclhvVlozWjl1bkNiY3UxQ1ZOT2l0ZzJMS1pEOWFUay1jbEdOUFdVaWZFSFZCTkFYd20yMVRSdDZMZVpXcXRDYkpLaFhqZGoyMHhyUHB3Q0FQOS1qeTYxSzU0M1ZqNlBNREhJSzNUQVA2UUZPWU1OWmRyeG5VNFdCLVJkN0dhbG9JTEZXR0lYV29Zd253?oc=5",
-   "ts": "2026-11-28T22:43:55+00:00"
-  },
-  {
-   "cat": "geo",
-   "title": "金正恩应习近平邀请访华",
-   "brief": "朝中社称金正恩应习近平邀请访问中国，东北亚外交格局受关注。",
-   "chain": "中朝互动→东北亚地缘再平衡→美股风险偏好边际影响→A股军工与区域主题联动",
-   "impact": 6,
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
-   "ts": "Mon, 30 Nov 2026 05:28:42 GMT"
+   "ts": "Mon, 30 Nov 2026 12:22:25 GMT"
   },
   {
    "cat": "tech",
-   "title": "美国封堵芯片漏洞 中国AI会否受阻",
-   "brief": "美国收紧芯片出口漏洞，市场关注中国AI算力扩张是否受挫。",
-   "chain": "出口管制收紧→英伟达等对华营收预期受压→A股国产算力替代链受益逻辑强化",
+   "title": "美国封堵芯片漏洞，中国AI或受阻",
+   "brief": "美国收紧芯片出口管制漏洞，市场关注中国AI算力推进是否因此放缓。",
+   "chain": "管制收紧→英伟达等对华收入承压→美股芯片股波动→A股国产算力替代链受益",
    "impact": 8,
    "source": "CNBC World",
    "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
@@ -145,33 +162,53 @@
   },
   {
    "cat": "tech",
-   "title": "亚马逊推AI文字与表格应用挑战微软",
-   "brief": "亚马逊发布AI驱动的文字处理与电子表格应用，直指微软办公套件。",
-   "chain": "云办公竞争加剧→微软与亚马逊估值博弈→A股办公软件与云链情绪联动",
+   "title": "黄仁勋本周赴国会作证",
+   "brief": "英伟达CEO黄仁勋本周将出席国会听证，面临出口管制与AI竞争质询。",
+   "chain": "听证风险→英伟达政策不确定性→美股AI芯片估值波动→A股算力链情绪联动",
+   "impact": 7,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
+   "ts": "Mon, 30 Nov 2026 10:30:01 GMT"
+  },
+  {
+   "cat": "tech",
+   "title": "科技股大涨但英伟达听证压顶",
+   "brief": "科技板块强势上涨，但英伟达CEO国会作证为AI交易蒙上阴影。",
+   "chain": "科技普涨+听证风险→美股AI板块分化→A股算力链跟随波动",
    "impact": 6,
-   "source": "CNBC Tech",
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/11/30/tech-on-a-tear-but-nvidia-ceo-testimony-looms-over-the-ai-trade.html",
+   "ts": "Mon, 30 Nov 2026 11:54:51 GMT"
+  },
+  {
+   "cat": "ai",
+   "title": "亚马逊推AI文字与表格应用挑战微软",
+   "brief": "亚马逊发布AI驱动的文字处理与电子表格应用，直指微软办公软件腹地。",
+   "chain": "亚马逊AI办公→企业软件竞争加剧→美股软件板块重估→A股办公软件/AI应用链",
+   "impact": 6,
+   "source": "CNBC World",
    "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
    "ts": "Mon, 30 Nov 2026 08:01:01 GMT"
   },
   {
    "cat": "ai",
    "title": "Sakana CEO称基础模型是快速贬值资产",
-   "brief": "英伟达投资的Sakana AI CEO称基础模型属史上贬值最快资产之一。",
-   "chain": "模型贬值论→AI资本开支回报受质疑→美股AI算力估值承压→A股算力链情绪降温",
-   "impact": 6,
-   "source": "CNBC World",
+   "brief": "英伟达投资的Sakana AI CEO称基础模型属史上贬值最快资产之一，引发商业模式讨论。",
+   "chain": "模型贬值论→AI资本开支回报受质疑→美股AI基础设施估值→A股算力投资逻辑",
+   "impact": 5,
+   "source": "CNBC Tech",
    "url": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
    "ts": "Mon, 30 Nov 2026 07:20:26 GMT"
   },
   {
-   "cat": "macro",
-   "title": "海湾股市随全球反弹 黄金回升",
-   "brief": "海湾股市随全球反弹走高，黄金回升，但胡塞威胁令谨慎情绪仍高。",
-   "chain": "避险与反弹并存→金价受避险支撑→美股AI高久期票估值分母敏感→A股算力链情绪中性",
-   "impact": 5,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOG1KQjBVN1dNUXZKZWZKWHRYQmI1WHp4ZVBYZnRBWXdJcEgzYmdFRHJjMEYxWDFFSXFHNzV4Ri1BdnN5dkJpT1FhZ05YZU5mMmhFQkpLSzRGODZMbHVGQXY0aUNoQ0pnbHNBeWxPeDBGOVo0VTRVMWNBNmFscGhZYUZLdGo0M3JLN2JXdDlfT2g5UEhFaGV2cUZVTU14dG91ejlNeDVJaWdiNFZEeVgyTjdMNlVVbVVaOWRkc1ZHS00wTzFpY0g2Tktaaw?oc=5",
-   "ts": "2026-11-29T13:11:43+00:00"
+   "cat": "tech",
+   "title": "SpaceX否认伊朗用星链打击美军",
+   "brief": "SpaceX否认有关伊朗利用星链对付美军的报道，要求媒体撤稿。",
+   "chain": "星链争议→卫星通信监管与地缘敏感→美股航天通信板块→A股卫星互联网链",
+   "impact": 4,
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+   "ts": "Mon, 30 Nov 2026 13:35:59 GMT"
   }
  ]
 }
