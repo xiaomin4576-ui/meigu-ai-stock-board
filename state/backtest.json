@@ -1,5 +1,5 @@
 {
-  "asof": "2026-11-23",
+  "asof": "2026-11-30",
   "strategy": "current_tiered",
   "rule": "上升趋势(>MA200)回踩至结构支撑(强势档锚MA20/破位档锚MA50)入场·分档止损(强势-6%/破位-10%)·目标按R:R2.5反推·持有≤270日·扣往返成本0.2%·跳空穿止损按开盘成交",
   "universe": [
@@ -26,7 +26,7 @@
   ],
   "lookback": "5y",
   "horizon_days": 270,
-  "signals": 629,
+  "signals": 594,
   "per_stock_signals": {
     "NVDA": 39,
     "AVGO": 41,
@@ -34,7 +34,7 @@
     "MU": 34,
     "MRVL": 29,
     "ANET": 42,
-    "CRDO": 33,
+    "CRDO": "数据不足",
     "COHR": 30,
     "VRT": 35,
     "600522.SS": 23,
@@ -44,43 +44,43 @@
     "001309.SZ": 26,
     "300005.SZ": 27,
     "603986.SS": 27,
-    "002384.SZ": 28,
-    "6869.HK": 26,
+    "002384.SZ": 27,
+    "6869.HK": 25,
     "0700.HK": 27,
     "SMH": 42
   },
   "win_rate_pct": 39,
   "win_rate_ci95": [
     35,
-    42
+    43
   ],
   "stopped_pct": 61,
   "timeout_pct": 0,
-  "avg_trade_return_pct": 2.0,
+  "avg_trade_return_pct": 2.2,
   "realized_rr": 2.34,
-  "per_trade_sharpe": 0.17,
-  "max_consecutive_losses": 12,
-  "gap_slippage_trades": 54,
+  "per_trade_sharpe": 0.19,
+  "max_consecutive_losses": 11,
+  "gap_slippage_trades": 50,
   "tx_cost_pct": 0.2,
   "per_year_win_rate": {
     "2022": {
-      "n": 21,
-      "win_rate": 14
+      "n": 17,
+      "win_rate": 18
     },
     "2023": {
-      "n": 140,
-      "win_rate": 41
+      "n": 134,
+      "win_rate": 42
     },
     "2024": {
-      "n": 162,
-      "win_rate": 40
+      "n": 151,
+      "win_rate": 38
     },
     "2025": {
-      "n": 171,
-      "win_rate": 49
+      "n": 163,
+      "win_rate": 50
     },
     "2026": {
-      "n": 135,
+      "n": 129,
       "win_rate": 27
     }
   },
