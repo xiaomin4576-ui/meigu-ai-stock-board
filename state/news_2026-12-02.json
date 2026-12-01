@@ -1,140 +1,110 @@
 {
  "asof": "2026-12-02",
  "generated_by": "deepseek-chat",
- "generated_at": "2026-12-02T02:06+08:00",
+ "generated_at": "2026-12-02T05:30+08:00",
  "guard": {
   "url_dups_dropped": 0,
-  "cross_day_suppressed": 7,
+  "cross_day_suppressed": 5,
   "cluster_label": "",
   "cluster_dropped": [],
   "backfilled": 0
  },
  "items": [
   {
-   "cat": "macro",
-   "title": "黄金连跌三月,12月美联储加息预期升温",
-   "brief": "金价连续第三个月收跌,市场押注美联储12月可能加息,实际利率上行压制贵金属。",
-   "chain": "加息预期升温→实际利率与美元走强→压制美股AI高久期估值分母→A股算力链风险偏好承压",
-   "impact": 8,
+   "cat": "geo",
+   "title": "伊朗威胁海湾油气管道与出口终端",
+   "brief": "伊朗警告将打击海湾地区输油管道与出口终端，地区冲突外溢至能源基础设施风险上升。",
+   "chain": "海湾能源设施受威胁→油价风险溢价上行→美股能源板块获支撑、成长股承压→A股算力链情绪受抑",
+   "impact": 9,
    "source": "OilPrice",
-   "url": "https://oilprice.com/Metals/Commodities/Gold-Posts-a-Third-Straight-Monthly-Loss-as-a-December-Fed-Hike-Looms.html",
-   "ts": "Tue, 01 Dec 2026 12:00:00 -0600"
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Threatens-Oil-Pipelines-and-Export-Terminals-Across-the-Gulf.html",
+   "ts": "Tue, 01 Dec 2026 12:30:00 -0600"
+  },
+  {
+   "cat": "oil",
+   "title": "俄罗斯失去土耳其大买家",
+   "brief": "土耳其主要炼厂停止采购俄油，俄油出口流向与折价结构面临重估。",
+   "chain": "俄油买家流失→乌拉尔原油折价扩大、Brent结构性支撑→东非采购俄油品套利窗口与莫桑比克供应成本需重估",
+   "impact": 6,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Loses-Major-Turkish-Oil-Buyer.html",
+   "ts": "Tue, 01 Dec 2026 13:30:00 -0600"
+  },
+  {
+   "cat": "oil",
+   "title": "柴油价格创纪录挤压美页岩利润",
+   "brief": "柴油裂解价差高企推升钻完井成本，美国页岩商现金流与资本开支承压。",
+   "chain": "柴油成本高企→页岩增产放缓、中期油价获支撑→莫桑比克项目燃料与物流成本上升",
+   "impact": 5,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Energy/Energy-General/Record-Diesel-Prices-Are-Quietly-Squeezing-US-Shale-Margins.html",
+   "ts": "Tue, 01 Dec 2026 15:00:00 -0600"
+  },
+  {
+   "cat": "oil",
+   "title": "委内瑞拉新产量目标难兑现",
+   "brief": "分析指委内瑞拉增产目标受投资与设备制约，实际增量或低于宣称。",
+   "chain": "委增产不及预期→重质原油供应偏紧→东非炼厂重油采购替代空间有限",
+   "impact": 4,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Energy/Crude-Oil/Why-Venezuelas-New-Oil-Output-Target-Isnt-As-Achievable-As-It-Looks.html",
+   "ts": "Tue, 01 Dec 2026 14:00:00 -0600"
   },
   {
    "cat": "macro",
-   "title": "黑五网一消费仍强,通胀未压垮需求",
-   "brief": "尽管通胀高企,黑五与网一消费支出保持强劲,显示美国消费韧性。",
-   "chain": "消费韧性→强化经济不着陆预期→利率维持高位→美股成长股承压→A股出口链情绪分化",
+   "title": "移民收紧拖累美国经济与人口",
+   "brief": "报告称特朗普移民执法收紧正放缓经济增长并致人口收缩，影响劳动力供给。",
+   "chain": "劳动力供给收缩→薪资黏性支撑通胀、压制降息预期→美股估值分母承压→A股算力链情绪偏谨慎",
+   "impact": 6,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
+   "ts": "Tue, 01 Dec 2026 19:57:38 GMT"
+  },
+  {
+   "cat": "macro",
+   "title": "黑五网一消费在通胀中仍强劲",
+   "brief": "尽管通胀高企，黑五与网一消费支出保持强劲，显示居民消费韧性。",
+   "chain": "消费韧性→经济软着陆预期升温、降息节奏或放缓→美股消费与成长分化→A股出口链情绪中性",
    "impact": 5,
    "source": "CNBC World",
    "url": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
-   "ts": "Tue, 01 Dec 2026 16:57:54 GMT"
+   "ts": "Tue, 01 Dec 2026 18:16:10 GMT"
   },
   {
    "cat": "macro",
-   "title": "市场反弹动能存疑,持续性受考验",
-   "brief": "CNBC分析称本轮市场反弹可能难以维持动能,投资者对后续走势谨慎。",
-   "chain": "反弹乏力→风险偏好回落→美股高估值科技股承压→A股算力链跟随波动",
+   "title": "舒默当选参议院多数党领袖",
+   "brief": "舒默击败范霍伦当选参院多数党领袖，影响财政与立法议程走向。",
+   "chain": "参院领导层变动→财政立法与拨款节奏存变数→美股政策敏感板块波动→A股宏观情绪中性",
    "impact": 4,
    "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/01/comeback-quandary-why-this-market-bounce-may-have-trouble-keeping-momentum.html",
-   "ts": "Tue, 01 Dec 2026 13:19:09 GMT"
+   "url": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html",
+   "ts": "Tue, 01 Dec 2026 19:28:57 GMT"
   },
   {
    "cat": "geo",
    "title": "爱沙尼亚关闭对俄公路边境",
-   "brief": "北约成员国爱沙尼亚关闭与俄罗斯的公路边境,称其他国家可能效仿。",
-   "chain": "北约东翼对俄收紧→地缘风险溢价上升→避险情绪扰动美股→A股算力链情绪承压",
-   "impact": 6,
+   "brief": "北约成员爱沙尼亚关闭与俄公路边境，称其他国家可能跟进，俄欧紧张再升。",
+   "chain": "北约东翼紧张→欧洲风险溢价上升→美股避险情绪抬头→A股算力链风险偏好受抑",
+   "impact": 5,
    "source": "CNBC World",
    "url": "https://www.cnbc.com/2026/12/01/estonia-russia-border-ukraine-war-nato.html",
    "ts": "Tue, 01 Dec 2026 14:17:56 GMT"
   },
   {
    "cat": "geo",
-   "title": "俄打击乌能源电网,停火外交并行",
-   "brief": "俄罗斯持续打击乌克兰能源电网,同时停火外交仍在推进,局势胶着。",
-   "chain": "能源基础设施遭袭→欧洲能源风险溢价→避险与油气价格波动→东非LNG替代需求预期",
-   "impact": 6,
-   "source": "OilPrice",
-   "url": "https://oilprice.com/Geopolitics/Europe/Russia-Targets-Ukraines-Energy-Grid-as-Ceasefire-Diplomacy-Continues.html",
-   "ts": "Tue, 01 Dec 2026 11:00:00 -0600"
-  },
-  {
-   "cat": "geo",
-   "title": "中国收紧对外投资管控",
-   "brief": "中国加强对外投资监管,企业出海趋于谨慎,政策收紧信号明显。",
-   "chain": "对外投资收紧→中资海外扩张放缓→影响A股出海链与全球资本流动",
-   "impact": 5,
-   "source": "CNBC Tech",
-   "url": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
-   "ts": "Tue, 01 Dec 2026 05:07:54 GMT"
-  },
-  {
-   "cat": "geo",
-   "title": "美警告中国新规带来经营风险上升",
-   "brief": "美国警告称中国新规给企业带来'更高风险',中美监管摩擦升温。",
-   "chain": "中美监管摩擦→跨境经营不确定性→美股在华营收敞口承压→A股算力链情绪扰动",
-   "impact": 5,
-   "source": "CNBC Tech",
-   "url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
-   "ts": "Tue, 01 Dec 2026 09:32:00 GMT"
-  },
-  {
-   "cat": "oil",
-   "title": "伊拉克要求油企增产,无视OPEC博弈",
-   "brief": "伊拉克要求国际油企提高产量,与OPEC减产框架形成张力。",
-   "chain": "伊拉克增产诉求→OPEC+配额纪律松动→油价承压→莫桑比克油气项目收益预期受抑",
-   "impact": 6,
-   "source": "OilPrice",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Asks-Oil-Majors-For-More-Despite-OPEC-Fight.html",
-   "ts": "Tue, 01 Dec 2026 11:30:00 -0600"
-  },
-  {
-   "cat": "tech",
-   "title": "英伟达强化AI芯片出口管制",
-   "brief": "英伟达收紧AI芯片出口管控,黄仁勋将赴国会作证,管制升级。",
-   "chain": "出口管制升级→英伟达在华营收受限→美股AI芯片链承压→A股国产算力替代链受益",
-   "impact": 8,
-   "source": "CNBC Tech",
-   "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
-   "ts": "Mon, 30 Nov 2026 16:01:13 GMT"
-  },
-  {
-   "cat": "tech",
-   "title": "英伟达联手SpaceX开发太空GPU系统",
-   "brief": "英伟达开发面向太空的GPU系统,明年随SpaceX发射,拓展算力边界。",
-   "chain": "太空算力布局→强化英伟达生态护城河→美股AI硬件链情绪→A股卫星算力概念联动",
-   "impact": 5,
-   "source": "CNBC Tech",
-   "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
-   "ts": "Tue, 01 Dec 2026 13:12:22 GMT"
-  },
-  {
-   "cat": "tech",
-   "title": "英伟达新设合规总监职位",
-   "brief": "英伟达设立新的合规总监职位,直接向黄仁勋汇报,应对监管压力。",
-   "chain": "合规架构升级→应对出口管制风险→稳定英伟达监管预期→A股算力链情绪中性",
+   "title": "亚美尼亚宪政之争危及和平协议",
+   "brief": "亚美尼亚宪法争议威胁与阿塞拜疆里程碑和平协议，南高加索局势添变数。",
+   "chain": "南高加索和平受挫→里海能源过境风险上升→油价小幅获支撑→东非供应影响有限",
    "impact": 4,
-   "source": "CNBC Tech",
-   "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html",
-   "ts": "Tue, 01 Dec 2026 02:39:40 GMT"
-  },
-  {
-   "cat": "tech",
-   "title": "Prada收购Versace后更名1913集团",
-   "brief": "Prada完成收购Versace后更名为1913集团,奢侈品整合推进。",
-   "chain": "奢侈品并购整合→欧洲消费板块情绪→对美股科技与A股算力链无直接传导",
-   "impact": 3,
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/01/prada-1913-group-name-change.html",
-   "ts": "Tue, 01 Dec 2026 14:14:37 GMT"
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Geopolitics/Asia/Armenias-Constitutional-Battle-Threatens-Landmark-Peace-Deal-With-Azerbaijan.html",
+   "ts": "Tue, 01 Dec 2026 13:00:00 -0600"
   },
   {
    "cat": "ai",
    "title": "亚马逊发布开放权重AI模型",
-   "brief": "亚马逊推出开放权重AI模型,正值中国AI监管收紧预期升温之际。",
-   "chain": "开放权重模型→降低AI部署门槛→美股云厂商竞争加剧→A股AI应用链情绪提振",
+   "brief": "亚马逊推出开放权重模型，正值中国AI监管收紧预期升温之际。",
+   "chain": "开放权重模型扩容→云与推理算力需求上行→美股AI基建受益→A股算力链情绪提振",
    "impact": 7,
    "source": "CNBC World",
    "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
@@ -142,33 +112,83 @@
   },
   {
    "cat": "ai",
-   "title": "SpaceX与CoreWeave用结构化融资押注AI",
-   "brief": "SpaceX、CoreWeave采用结构化交易融资,AI融资从债券转向多元结构。",
-   "chain": "AI融资结构创新→算力资本开支扩张→美股AI基建链受益→A股算力租赁链联动",
+   "title": "Cerebras携手英伟达推理合作股价大涨",
+   "brief": "Cerebras与英伟达达成AI推理合作，股价飙升17%，推理算力竞争格局生变。",
+   "chain": "推理合作落地→AI推理算力需求扩张→美股芯片链走强→A股算力链映射受益",
+   "impact": 7,
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
+   "ts": "Tue, 01 Dec 2026 21:06:25 GMT"
+  },
+  {
+   "cat": "ai",
+   "title": "SpaceX与CoreWeave转向结构化融资",
+   "brief": "AI融资从债券转向结构化交易，SpaceX与CoreWeave率先试水。",
+   "chain": "AI融资工具创新→算力资本开支可持续性增强→美股AI基建获支撑→A股算力链情绪偏多",
    "impact": 6,
    "source": "CNBC World",
    "url": "https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html",
-   "ts": "Tue, 01 Dec 2026 16:51:28 GMT"
+   "ts": "Tue, 01 Dec 2026 18:37:32 GMT"
   },
   {
    "cat": "ai",
-   "title": "Meta测试AI代理销售硬件",
-   "brief": "Meta测试AI代理能否销售硬件,探索AI商业化落地新场景。",
-   "chain": "AI代理商业化→Meta变现路径拓宽→美股AI应用链情绪→A股AI Agent概念联动",
-   "impact": 5,
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
-   "ts": "Tue, 01 Dec 2026 17:42:22 GMT"
-  },
-  {
-   "cat": "ai",
-   "title": "Anthropic称加密标准存漏洞但无即时威胁",
-   "brief": "Anthropic指出部分加密标准存在脆弱性,但当前无即时安全威胁。",
-   "chain": "AI安全议题升温→监管关注度提升→美股AI治理预期→A股算力链情绪中性",
+   "title": "Anthropic称加密标准存漏洞",
+   "brief": "Anthropic指现有加密标准存在脆弱性，但暂无即时威胁。",
+   "chain": "AI安全议题升温→监管关注度上升→美股AI治理风险溢价微升→A股算力链情绪中性",
    "impact": 4,
    "source": "CNBC Tech",
    "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
    "ts": "Tue, 01 Dec 2026 14:32:54 GMT"
+  },
+  {
+   "cat": "tech",
+   "title": "英伟达开发太空GPU系统明年发射",
+   "brief": "英伟达研发面向太空的GPU系统，将于明年随SpaceX发射。",
+   "chain": "太空算力新场景→英伟达生态扩张→美股芯片链获想象空间→A股算力链情绪提振",
+   "impact": 6,
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
+   "ts": "Tue, 01 Dec 2026 13:12:22 GMT"
+  },
+  {
+   "cat": "tech",
+   "title": "Meta推299美元AI硬件Muse Charm",
+   "brief": "Meta以299美元试水消费级AI硬件，检验消费者对AI设备的需求。",
+   "chain": "AI硬件试水→消费电子新品类验证→美股硬件链分化→A股消费电子链情绪观察",
+   "impact": 5,
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+   "ts": "Tue, 01 Dec 2026 19:11:39 GMT"
+  },
+  {
+   "cat": "tech",
+   "title": "Okta财报超预期但指引疲软股价跌10%",
+   "brief": "Okta三季度业绩超预期，但指引不及预期致股价重挫10%。",
+   "chain": "企业软件指引疲软→SaaS增长预期降温→美股软件板块承压→A股软件链情绪偏空",
+   "impact": 5,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html",
+   "ts": "Tue, 01 Dec 2026 21:09:31 GMT"
+  },
+  {
+   "cat": "tech",
+   "title": "中国收紧对外投资管控",
+   "brief": "中国加强对外投资监管，企业出海更趋谨慎，影响跨境资本流动。",
+   "chain": "对外投资收紧→中企海外扩张放缓→美股相关标的有限→A股出海链情绪偏谨慎",
+   "impact": 5,
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
+   "ts": "Tue, 01 Dec 2026 05:07:54 GMT"
+  },
+  {
+   "cat": "tech",
+   "title": "英伟达新设合规总监职位",
+   "brief": "英伟达新设合规总监一职，直接向黄仁勋汇报，强化出口管制合规。",
+   "chain": "合规架构升级→应对出口管制风险→美股芯片链不确定性略降→A股算力链情绪中性",
+   "impact": 4,
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html",
+   "ts": "Tue, 01 Dec 2026 02:39:40 GMT"
   }
  ]
 }
