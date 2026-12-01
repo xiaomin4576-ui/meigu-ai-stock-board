@@ -1,204 +1,216 @@
 {
  "asof": "2026-12-01",
  "generated_by": "deepseek-chat",
- "generated_at": "2026-12-01T12:12+08:00",
+ "generated_at": "2026-12-01T23:58+08:00",
  "guard": {
   "url_dups_dropped": 0,
-  "cross_day_suppressed": 7,
-  "cluster_label": "",
-  "cluster_dropped": [],
+  "cross_day_suppressed": 2,
+  "cluster_label": "伊朗/霍尔木兹",
+  "cluster_dropped": [
+   "伊朗革命卫队称将很快反制美国封锁"
+  ],
   "backfilled": 0
  },
  "items": [
   {
-   "cat": "geo",
-   "title": "胡塞武装向利雅得发射巡航导弹",
-   "brief": "沙特领导联军称也门胡塞武装向利雅得发射巡航导弹，双方交战升级；此前胡塞已袭击沙特境内天然气设施。",
-   "chain": "红海—波斯湾安全溢价上升→美股能源与防务板块获避险买盘、成长股承压→A股算力链情绪受抑",
-   "impact": 8,
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html",
-   "ts": "Tue, 01 Dec 2026 04:06:48 GMT"
-  },
-  {
-   "cat": "geo",
-   "title": "胡塞袭击沙特天然气设施",
-   "brief": "沙特领导联军指认胡塞武装袭击沙特境内天然气设施，为近期冲突升级的一部分。",
-   "chain": "沙特气田遇袭→中东LNG/管道气供应风险溢价→东非LNG替代价值上升，莫桑比克项目议价环境改善",
+   "cat": "macro",
+   "title": "美国10月职位空缺升至774万创两年多新高",
+   "brief": "10月职位空缺环比增21.4万至774万，为两年多最高，劳动力需求韧性超预期。",
+   "chain": "就业需求强→降息预期降温、美债利率上行→压制美股AI高久期估值→A股算力链情绪承压",
    "impact": 7,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZlc2Nk9kWklEYjBmdk1udVYtVFJyRjhZaGg2cnN6Q2VVdWhIaVZyWEdNbjhaeVZPZzhCaDQxdHpmdHFENDA2NlRvX0hQVkY3QWhvRTBrOXNncVlmRnFuUlROVzRsS3J1RklzSEltMG9fZm04cnFfUlJPbG4wamluWmFnYXFBYWlTSFVfUmtiTTBYNEFvdjE0bXdVY0szVWN2QjJubFFQckVuZmljOFdHQmk5TkdVdw?oc=5",
-   "ts": "2026-11-30T21:27:08+00:00"
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
+   "ts": "2026-12-01T15:28:35+00:00"
   },
   {
    "cat": "macro",
-   "title": "全球央行因高能源价格加息",
-   "brief": "报道称多国央行在高能源价格环境下上调利率，货币环境趋紧。",
-   "chain": "加息预期升温→美股AI高久期估值分母抬升、风险偏好受压→A股算力链承压",
+   "title": "欧元区通胀回落但12月加息仍可能",
+   "brief": "欧元区通胀放缓，但市场仍预期12月加息，欧央行紧缩路径未改。",
+   "chain": "欧央行偏鹰→美元指数与全球利率联动→美股估值分母压力→A股外资风险偏好",
+   "impact": 5,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM1ZBSUxIak1DQWlUZGowbHVrM0dsQXJFLXoxLVY4Q0JXeS1UTFBjaC1tN1o2dmU1RUdVTWRmV3hKVTdKOVR5MFRqaDNud2p1SHFyOFE1V2p2cWtxREpRd01mZWdfN0plU0pfVFpLX1dWYW9oblpoRFlkM1FhaERfZUVSc3RmMWJPM2xvbFhERDVsdFdfR3BwSVV3RjB5UzF3ZDJHNlFwTDh2MG8z?oc=5",
+   "ts": "2026-12-01T10:50:51+00:00"
+  },
+  {
+   "cat": "macro",
+   "title": "欧元区11月制造业PMI创四年半新高",
+   "brief": "11月制造业扩张至四年半高位，但供应紧张推升投入价格，通胀压力犹存。",
+   "chain": "欧制造业回暖+价格上行→全球利率难降→美股周期与AI估值分化→A股出口链",
+   "impact": 4,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMXpwNGhuSV9ZM3M0Y2piOWVQblA2enVjclVRall3dE5uLV9TbUV0SThZcW9Za3VSaHRBblJ5WXNqU3UxdUZNaVp2UDRyQWNYeGtZNjFnTWxKd2RwYjhTWE50NGp1N2ZhMjhMb0YzVjdHMVZXRmxTdzVYN29KNUZHb1RnTDIwMjRDUUxkeTFkZ2ZPcVh5Rmw4N0ZpZEZ6ZFpVb052NVYwTmdyRzlzcFpZMzUzejhCX3l5STN1ZE1nVjJ4RTg5?oc=5",
+   "ts": "2026-12-01T09:11:17+00:00"
+  },
+  {
+   "cat": "geo",
+   "title": "伊朗称三艘油轮在霍尔木兹海峡附近触雷",
+   "brief": "伊朗称三艘油轮在霍尔木兹海峡附近遭水雷击中，海峡航运风险骤升。",
+   "chain": "海峡遇袭→原油风险溢价与航运保费上行→美股能源板块波动→A股油气链情绪",
+   "impact": 9,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPX0F2OTdEd21jeGJpVHFLWjZ5YkE1UG5iVEtlVEVlNDBWT2V1b0JPS3N0SWlxbzdjbmtpLWNtc0hEZzM2bHBGdUw5aHQ3TnRSdXJlRnNmYk5sVVRLLUpPTnhJTHJLME9UeExXcmRUUDgzX215cEk0OWFGOXM2WkRxNmtSSHFNbWJ1UnctdFpQRm9WNUJUZ1UzeXZIemJYeFcwZm1RSzJ3bEJpYVhJRXBuaDJ3?oc=5",
+   "ts": "2026-12-01T11:32:05+00:00"
+  },
+  {
+   "cat": "geo",
+   "title": "俄导弹与无人机袭击基辅致四人死亡",
+   "brief": "俄军导弹和无人机袭击基辅，造成至少四人死亡，俄乌冲突持续。",
+   "chain": "俄乌冲突延续→欧洲能源与避险溢价→美股防务与能源分化→A股军工链情绪",
+   "impact": 6,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMWRJNEpUUG0wbU9mRGJnblFIR0dMQnNCWW1ycS1WcGVab1BWVmRxNDFVNDc0NjVnaVgtUF9jcXNSYXllclhKYkJ4SHV2UGdpTFhOZVpZM3oxdlF0YWVtcEM4b0IzU0Q1ZGdTQW5JYmhVU2RqUGd5M0RWVWVtbHNIWXBIOHlJNDdLTXR5WHJBYVBOSzN1RGZlUGV4TVdia0trSFpLek9PYncxalloUEE?oc=5",
+   "ts": "2026-12-01T11:31:55+00:00"
+  },
+  {
+   "cat": "geo",
+   "title": "金正恩访华与习近平会谈",
+   "brief": "金正恩首次国事访问中国，在北京与习近平会谈，朝中关系升温。",
+   "chain": "朝中靠拢→东北亚地缘格局变化→美股风险偏好边际扰动→A股军工与区域链",
+   "impact": 5,
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html",
+   "ts": "2026-12-01T14:10:44+00:00"
+  },
+  {
+   "cat": "geo",
+   "title": "爱沙尼亚用混凝土与铁丝网封锁俄边境",
+   "brief": "爱沙尼亚以防破坏为由封锁与俄罗斯的公路边境，称他国或跟进。",
+   "chain": "北约东翼紧张→欧洲安全溢价→美股防务板块受益→A股军工链情绪",
+   "impact": 4,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQd053MS1Ed1l6S3N3VUVZQ05kdjU1bTZPekRwMzlrelZ6VVVkRXJIaGlqdzJLaDJwVlJUYWNUNGV4djBZM0l3bGZQaGFmeXI2U0ExNnVDd0p3NFVIOV82UW1LeFhLMW94VEplUlBRYmpzWnZTWGJNU3I5VV9oOWdNVTZvbkFmb0ZkLVFYSWhGdy1CREdhVVVLMlFiNVdBa3pXUUxfQmNVbUdOS3F6S0UxeVJ6VG9JSUNoZEREM2x3?oc=5",
+   "ts": "2026-12-01T12:01:56+00:00"
+  },
+  {
+   "cat": "oil",
+   "title": "油价对霍尔木兹再度军事升级反应平淡",
+   "brief": "霍尔木兹海峡军事升级再起，但原油市场反应平淡，风险溢价有限。",
+   "chain": "地缘升级但油价未涨→市场判断供应未断→莫桑比克油气售价短期平稳、关注运费",
    "impact": 7,
    "source": "OilPrice",
-   "url": "https://oilprice.com/Energy/Oil-Prices/Global-Central-Banks-Hike-Interest-Rates-Amid-High-Energy-Prices.html",
-   "ts": "Mon, 30 Nov 2026 19:00:00 -0600"
+   "url": "https://oilprice.com/Energy/Energy-General/Oil-Markets-Shrug-Off-Renewed-Military-Escalation-in-the-Strait-of-Hormuz.html",
+   "ts": "Tue, 01 Dec 2026 09:00:00 -0600"
   },
   {
-   "cat": "macro",
-   "title": "律所拟起诉特朗普新关税",
-   "brief": "曾打赢“解放日”关税诉讼的律所正评估挑战特朗普新一轮拟议关税。",
-   "chain": "关税法律战→美股进口链与零售成本预期波动→A股出口链情绪反复",
+   "cat": "oil",
+   "title": "Rystad警告2027年将现500万桶/日过剩",
+   "brief": "Rystad预测2027年全球石油供应过剩达500万桶/日，中长期油价承压。",
+   "chain": "中期过剩预期→Brent中枢下移→莫桑比克油气项目长期售价与投资回报承压",
    "impact": 6,
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
-   "ts": "2026-11-30T19:51:29+00:00"
-  },
-  {
-   "cat": "macro",
-   "title": "拉加德呼吁任命女性央行行长",
-   "brief": "欧洲央行行长拉加德敦促各国政府挑选女性出任央行行长，属人事倡议表态。",
-   "chain": "央行人事表态→对利率路径无直接增量→美股与A股算力链影响有限",
-   "impact": 3,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ2RPUk9CZTNUWGZzM21qQ1A0TGMxcHBzeTNHSldlRGIxRUJQVjVRTDktNl9RblFFZ1VFTEMxdnZVR2cyamFhNXVjb3l2MnV6b0NhNVJOU2RKZnQtaFhwbjU4aVZUWHp2ZGRxbXdkWEF0QUN2NmRqWEdWLUVCbTkyTUI4dWlSNG9HVlB6RGhhb3dReFNDMVdUQVFIaGpSVzJjcnIxNllaeU1yLU5UWndacDV4ekhZbkk?oc=5",
-   "ts": "2026-11-30T19:31:55+00:00"
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Rystad-Warns-of-Massive-5-Million-Bpd-Oil-Glut-in-2027.html",
+   "ts": "Tue, 01 Dec 2026 04:00:00 -0600"
   },
   {
    "cat": "oil",
-   "title": "沙特能源部长称OPEC不会解体",
-   "brief": "针对有报道称伊拉克正考虑退出OPEC，沙特能源部长表态OPEC不会分裂。",
-   "chain": "OPEC团结表态→油价波动收敛、供给纪律预期稳定→东非油气经营油价基准趋稳",
-   "impact": 8,
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
-   "ts": "Mon, 30 Nov 2026 19:55:38 GMT"
-  },
-  {
-   "cat": "oil",
-   "title": "伊拉克否认拟退出OPEC",
-   "brief": "伊拉克独家否认有意暂停OPEC成员资格，并称与沙特的配额争端仍在。",
-   "chain": "伊拉克辟谣→短期油价回吐地缘溢价→莫桑比克项目现金流预期趋稳",
-   "impact": 7,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUTM1aFdnS3VUSk9pZGFlczNnbm9vM3hRTnJaTWF4R0pETlo4R1FuVUJhZjA3dFZhd1Y1UVliRzQ5ZnN6U3JLTXJXTFYtNmlfQXFkb2FmR05xckJfSEJWX0JJaFlFcFB6cjZmLTQ5S3BMT0dfMmFnYzN6VHA0OWJpclNsTnIzZERCbDNuZWtRTmp6TWFaR2ZpZ0xJcXd0YlRYa1VMRjdSOFhoMDVaSWdQVTFBOVdDSDRrS1VRb3E1RXIweTQ?oc=5",
-   "ts": "2026-11-30T23:06:40+00:00"
-  },
-  {
-   "cat": "oil",
-   "title": "亚洲海运原油进口创纪录",
-   "brief": "路透评论称亚洲海运原油进口量创历史新高，但成品油供应依然偏紧。",
-   "chain": "亚洲原油需求强、炼油利润偏紧→支撑Brent中枢→东非油气售价环境偏正面",
-   "impact": 6,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLUZCNVpVdW9yVXlHUDZ6cUdfNXhtQS05TEVreVRHNFM2NlR0WEVSM3FKZ2hROWtVelVwcnhwU1RxRUw5WF9lZG9VV0dqcVRUci1FQUNpeG05U1pOU3FYaVpHTG1sM1EzOFpoVlRuSWxqRlRxXzhlc0ZzVjB4Y3NDZllwVU1TMVQ0RnFKVm1LNXZxRGd6cndQV1ZLU3NmZUctc1E4aTBRR0l2cWlGb2h4SWU5dWIwcnRPRll3QzZVLS1HeFdCUGRydGJCUDNmNUQt?oc=5",
-   "ts": "2026-12-01T01:41:35+00:00"
-  },
-  {
-   "cat": "oil",
-   "title": "尼日尔剥夺中石油未开发油田",
-   "brief": "尼日尔收回中国CNPC持有的未开发油田权益，非洲资源国政策风险再起。",
-   "chain": "非洲资产国有化风险→抬升区域油气投资风险溢价→警示莫桑比克/东非合同与政治风险管理",
+   "title": "伊拉克称尽管配额争议仍不退出OPEC",
+   "brief": "伊拉克表示虽与OPEC就产量配额有争议，但不会退出该组织。",
+   "chain": "OPEC团结维持→产量纪律支撑油价→莫桑比克油气经营价格环境稳定",
    "impact": 5,
    "source": "OilPrice",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Niger-Strips-Chinas-CNPC-of-Undeveloped-Oil-Fields.html",
-   "ts": "Mon, 30 Nov 2026 11:30:00 -0600"
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Rules-Out-OPEC-Exit-Despite-Dispute-Over-Oil-Production-Quotas.html",
+   "ts": "Tue, 01 Dec 2026 01:30:00 -0600"
   },
   {
-   "cat": "gas",
-   "title": "Golden Pass LNG二期恐难年底完工",
-   "brief": "消息称Golden Pass LNG二期难以按期在年底完成，美国新增液化产能投放延后。",
-   "chain": "美LNG供给增量推迟→全球LNG平衡偏紧、TTF/Henry Hub价差支撑→东非LNG长期合约议价力增强",
-   "impact": 7,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNR0VYU05QcV9GQlB2SEJVS21FLWg1ei1HNnprNjFLa1VpZFZHQWFsRldKbmF6NzRSWmVQQjlpTm1UXzdsU3pWcExSdWV2WjE2dGo0NkxUdnFWcXl3UUw1bkFHU0w5QkpkN2Zxd3Z6R0FucWtSU3hJc0tjOFZxMGJaZDRmUXZHUTU4YjBsR0N2WmpuYk9JclcwcmU3NFRmeXlva2pDY3h3WmdlT1pUa1pVSVFNVmJRd005ckU5RmFka2JyaHNBT05r?oc=5",
-   "ts": "2026-11-30T17:26:19+00:00"
-  },
-  {
-   "cat": "gas",
-   "title": "IEA警告严冬推高欧洲能源账单",
-   "brief": "IEA警告若遇严冬，欧洲能源账单将大幅飙升，天然气需求与价格风险上升。",
-   "chain": "欧洲冬季气价上行风险→LNG现货竞争加剧→莫桑比克LNG对欧销售窗口价值提升",
-   "impact": 6,
-   "source": "OilPrice",
-   "url": "https://oilprice.com/Energy/Energy-General/IEA-Warns-Harsh-Winter-Could-Send-European-Energy-Bills-Soaring.html",
-   "ts": "Mon, 30 Nov 2026 11:00:00 -0600"
-  },
-  {
-   "cat": "gas",
-   "title": "厄尔尼诺压制天然气多头",
-   "brief": "报道称厄尔尼诺天气模式削弱取暖需求预期，对天然气多头构成压力。",
-   "chain": "暖冬预期→Henry Hub/TTF气价承压→东非LNG短期售价环境偏弱",
+   "cat": "oil",
+   "title": "亚洲原油进口创纪录，中东发货回升",
+   "brief": "亚洲海运原油进口创历史新高，中东供应回升但成品油仍偏紧。",
+   "chain": "亚洲需求强→支撑Brent→东非LNG/油气需求联动、莫桑比克出口环境偏暖",
    "impact": 4,
    "source": "OilPrice",
-   "url": "https://oilprice.com/Energy/Energy-General/El-Nio-Is-Spoiling-the-Party-for-Natural-Gas-Bulls.html",
-   "ts": "Mon, 30 Nov 2026 18:00:00 -0600"
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Asias-Crude-Oil-Imports-Hit-Record-High-as-Middle-Eastern-Shipments-Rebound.html",
+   "ts": "Tue, 01 Dec 2026 02:45:00 -0600"
+  },
+  {
+   "cat": "gas",
+   "title": "TTF跌至91，现货LNG套利偏向欧洲",
+   "brief": "TTF气价跌至91，现货LNG套利窗口偏向欧洲而非亚洲，气流重新配置。",
+   "chain": "TTF走弱→欧洲吸货→全球LNG流向偏欧→莫桑比克LNG对欧销售窗口改善",
+   "impact": 6,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/TTF-Falls-to-91-as-Spot-LNG-Arbitrage-Favors-Europe-Over-Asia.html",
+   "ts": "Tue, 01 Dec 2026 07:30:00 -0600"
+  },
+  {
+   "cat": "gas",
+   "title": "伊朗新项目提升天然气供应",
+   "brief": "伊朗通过新项目提高天然气供应能力，区域气源增加。",
+   "chain": "伊朗气源增加→中东LNG/管道气供应宽松→全球气价边际承压→莫桑比克LNG竞争加剧",
+   "impact": 4,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Boosts-Gas-Supply-with-New-Projects.html",
+   "ts": "Tue, 01 Dec 2026 08:30:00 -0600"
   },
   {
    "cat": "tech",
-   "title": "英伟达强化AI芯片出口管制",
-   "brief": "英伟达扩大AI芯片安全防护措施，黄仁勋将赴国会，对华出口审查趋严。",
-   "chain": "芯片管制加码→美股AI硬件供应链分化→A股算力链国产替代逻辑强化",
-   "impact": 8,
+   "title": "福特停止德国整车生产，计提至多22亿美元",
+   "brief": "福特将终止德国科隆工厂整车生产，影响约2300岗位，计提至多22亿美元。",
+   "chain": "车企收缩欧洲产能→美股汽车板块承压→A股汽车零部件出口链情绪",
+   "impact": 5,
    "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
-   "ts": "2026-11-30T15:57:44+00:00"
+   "url": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html",
+   "ts": "2026-12-01T13:11:51+00:00"
   },
   {
    "cat": "tech",
-   "title": "欧盟与荷兰劝美勿推出口管制法",
-   "brief": "欧盟加入荷兰行列，敦促美国不要推进新的出口管制立法。",
-   "chain": "盟友施压美管制立法→半导体设备出口不确定性→A股设备与材料链情绪波动",
-   "impact": 6,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVmZvZTFtNkw4SXNxVmlDMjNjaGJVS1dLSnU2NnBlWVZDWVZPVXNsbUQwV0lMODJhajdGR1dfUVJnYVF6b1JtSWlXTkpZYnIwSjJZb0xBMlRTcGw5Vy1tTjB2RTdFX291TjFxdW5MLTFKejlKZGNXWWUyQmVaTjhTM3FLUk5rQVY2M2VaRlZ0YjF1UUtNWW95WWgyZmxSMVlkTkE?oc=5",
-   "ts": "2026-11-30T16:54:57+00:00"
+   "title": "小鹏自研芯片已覆盖全部在售车型",
+   "brief": "小鹏称自研芯片已用于其全部在售车型，并寻求向对手机器人及车企销售。",
+   "chain": "车企自研芯片落地→美股芯片股竞争格局扰动→A股车规芯片与算力链映射",
+   "impact": 5,
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html",
+   "ts": "Tue, 01 Dec 2026 06:00:01 GMT"
   },
   {
    "cat": "tech",
-   "title": "中国限制人形机器人及技术出口",
-   "brief": "中国对具身智能人形机器人及其底层技术实施出口限制。",
-   "chain": "机器人技术出口收紧→美股机器人链供给预期变化→A股具身智能链国产化受益",
-   "impact": 6,
+   "title": "中国限制人形机器人及相关技术出口",
+   "brief": "中国收紧人形机器人及其底层技术出口，出海企业面临新合规约束。",
+   "chain": "出口管制→美股机器人供应链重估→A股人形机器人链国产替代逻辑强化",
+   "impact": 5,
    "source": "CNBC World",
    "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-   "ts": "Tue, 01 Dec 2026 02:56:04 GMT"
+   "ts": "Tue, 01 Dec 2026 15:37:08 GMT"
   },
   {
    "cat": "tech",
-   "title": "中国收紧对外投资审批",
-   "brief": "企业出海趋于谨慎之际，中国加强对境外投资的管控。",
-   "chain": "对外投资收紧→中资海外并购与产能布局放缓→A股出海链估值预期受压",
-   "impact": 5,
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
-   "ts": "Tue, 01 Dec 2026 01:12:25 GMT"
+   "title": "Dangote考虑为非洲最大炼厂赴纽约上市",
+   "brief": "Dangote正评估让非洲最大炼油厂在纽约上市，非洲能源资本化提速。",
+   "chain": "非洲炼厂资本化→美股能源融资活跃→对莫桑比克油气融资与区域炼化格局有参照",
+   "impact": 3,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Dangote-Weighs-New-York-Listing-for-Africas-Biggest-Refinery.html",
+   "ts": "Tue, 01 Dec 2026 06:30:00 -0600"
   },
   {
    "cat": "ai",
-   "title": "英伟达新设合规官职位",
-   "brief": "英伟达新设合规负责人岗位，直接向黄仁勋汇报，强化出口合规治理。",
-   "chain": "AI芯片合规架构升级→美股AI龙头监管风险缓释→A股算力链情绪偏中性",
+   "title": "黄仁勋将赴国会作证，间谍风波引发领导层危机",
+   "brief": "英伟达间谍风波后，黄仁勋将出席国会听证，公司治理与出口合规受审视。",
+   "chain": "听证与合规风险→英伟达估值与AI芯片出口预期波动→A股算力链情绪联动",
+   "impact": 8,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc0FKekVqdDV2S1U3QlNQMEROZzNycWtXNnowelQxekNpeVRiSzBUNzdiUi1naXRHa2VLZFNlbnYzZVdaNUNrN0lyb282Nlhaa05YbUZYV3luRFlZM2s4eGpJQlJBSUplSDByYVdLdzBqYU5IbjVVQUxlVC1lemtIRndLT0w1d1pUMzFFRF9tZkRUbWNhQjVSeC1FNFdJczl5VTF0RUFET3lJSGcxVXUxa2xnTDloa2NxclFBUFNR?oc=5",
+   "ts": "2026-12-01T11:39:16+00:00"
+  },
+  {
+   "cat": "ai",
+   "title": "Megaspeed文件曝130亿美元英伟达交易涉阿里系",
+   "brief": "Megaspeed记录显示约130亿美元英伟达交易涉及阿里关联方与浪潮系供应商。",
+   "chain": "转口交易曝光→美对华芯片出口管制收紧预期→美股AI芯片承压→A股算力链国产替代",
+   "impact": 8,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcHF4NC1zb0E2aFFBRk9EbjBuNGZVRjd2S3FaMTB4WS1uNVdNeFVBREc4Q0h0QW4xRGhXOGVvN2tKbjY5Ull4dmZaQnJ5SWlBcElERVc1NDBsMGRiQnFHUUk3aXptazJUdnhsa20yYnFQLVRIOElWYVJBUGFiR2hTNlhvTDVSQ0E5UF8tRFZvaVVWcVBfMlJxN0FHbmJjS3JZN2ZnRzdNU1VzZGJJdWFmSk9PREpaa1B0U0dSa3h6WVc4VUVyOTBR?oc=5",
+   "ts": "2026-12-01T13:48:15+00:00"
+  },
+  {
+   "cat": "ai",
+   "title": "英伟达发布Nemotron 4开放模型",
+   "brief": "英伟达推出Nemotron 4开放权重模型，强化其开放模型最大企业支持者角色。",
+   "chain": "开放模型扩张→英伟达生态护城河加深→美股AI算力需求预期→A股算力链映射",
    "impact": 6,
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html",
-   "ts": "Tue, 01 Dec 2026 02:39:40 GMT"
-  },
-  {
-   "cat": "ai",
-   "title": "民主党批情报委员会被排除问询",
-   "brief": "民主党人批评众院情报委员会领导层被排除在对黄仁勋的问询之外。",
-   "chain": "AI芯片国会审查政治化→美股AI监管不确定性→A股算力链情绪扰动",
-   "impact": 4,
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
-   "ts": "Mon, 30 Nov 2026 22:34:10 GMT"
-  },
-  {
-   "cat": "ai",
-   "title": "“后英伟达时代”中国连接通讯",
-   "brief": "CNBC中国连接通讯聚焦英伟达之后的中国AI芯片与算力格局。",
-   "chain": "国产算力替代叙事→美股AI垄断格局受挑战→A股算力链主题催化",
-   "impact": 4,
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/11/30/cnbcs-the-china-connection-newsletter-world-after-nvidia.html",
-   "ts": "Mon, 30 Nov 2026 23:00:01 GMT"
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
+   "ts": "2026-12-01T10:00:01+00:00"
   }
  ]
 }
