@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-02",
- "fetched_at": "2026-12-02T11:37+08:00",
+ "fetched_at": "2026-12-02T17:00+08:00",
  "meta": {
   "counts": {
    "TechCabal": 10,
@@ -12,43 +12,153 @@
    "Condia": 25,
    "ITWeb Africa": 25,
    "Club of Mozambique": 0,
-   "Zimbabwe Situation": 2,
-   "African Business": 0,
-   "非洲科技·聚合": 9,
-   "中非科技·聚合": 23
+   "Zimbabwe Situation": 0,
+   "African Business": 1,
+   "非洲科技·聚合": 8,
+   "中非科技·聚合": 22
   },
   "total": 60,
-  "ai_flagged": 16,
-  "aiinfra_flagged": 2,
-  "countries": 10
+  "ai_flagged": 17,
+  "aiinfra_flagged": 1,
+  "countries": 12
  },
  "items": [
   {
-   "title": "Firm proposes US$100m share ownership scheme",
-   "brief": "Ivan Zhakata Herald Correspondent GREEN Dollar Development has proposed a US$100 million African share ownership initiative as it advances plans for a 3 500-megawatt hydropower project and a 500MW data centre in Lesotho,",
-   "source": "Zimbabwe Situation",
-   "url": "https://www.zimbabwesituation.com/news/firm-proposes-us100m-share-ownership-scheme/",
-   "date": "Wed, 02 Dec 2026 03:22:37 +0000",
+   "title": "Circle brings its stablecoin infrastructure ambitions to three African markets",
+   "brief": "Circle CEO Jeremy Allaire sees Africa as a key market for USDC and blockchain-based financial infrastructure. A new Luno partnership signals the company's ambitions, but also raises questions about monetary sovereignty a",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/02/circle-africa-financial-future-usdc/",
+   "date": "Wed, 02 Dec 2026 08:40:03 +0000",
    "country": null,
    "is_ai": false,
-   "is_aiinfra": true
+   "is_aiinfra": false
   },
   {
-   "title": "Jairos Jiri School in digital learning boost",
-   "brief": "Sekai Manyere Herald Reporter CHILDREN with disabilities at Jairos Jiri School are set to benefit from improved access to digital learning following the donation of a computer lab by Rank Zimbabwe. Speaking at the handov",
-   "source": "Zimbabwe Situation",
-   "url": "https://www.zimbabwesituation.com/news/jairos-jiri-school-in-digital-learning-boost/",
-   "date": "Wed, 02 Dec 2026 03:21:21 +0000",
-   "country": "🇿🇼 津巴布韦",
+   "title": "Buffett’s death prompts tributes from Silicon Valley",
+   "brief": "Technology leaders from Microsoft, Google and Apple honour Warren Buffett, reflecting on his influence on business, investing and philanthropy.",
+   "source": "ITWeb Africa",
+   "url": "https://www.itweb.co.za/article/buffetts-death-prompts-tributes-from-silicon-valley/lLn147mQ93O7J6Aa",
+   "date": "Wed, 02 Dec 2026 09:43:45 +0200",
+   "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Vodafone Secures €433m to Expand Telecoms Infrastructure in Five African Countries",
+   "brief": "Leading European and African telecoms operator, Vodafone Group  has secured a €433 million investment package to upgrade and expand digital connectivity infrastructure in five African ......",
+   "source": "TechAfrica News",
+   "url": "https://techafricanews.com/2026/12/02/vodafone-433m-africa-telecoms-infrastructure/",
+   "date": "Wed, 02 Dec 2026 07:29:25 +0000",
+   "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Mozambique Launches System to Audit Mobile Tariffs",
+   "brief": "Mozambique’s communications regulator, the Autoridade Reguladora das Comunicações (INCM) , has launched a Tariff Audit System that lets it continuously monitor the prices and bundles that ......",
+   "source": "TechAfrica News",
+   "url": "https://techafricanews.com/2026/12/02/mozambique-incm-launches-tariff-audit-system/",
+   "date": "Wed, 02 Dec 2026 07:20:04 +0000",
+   "country": "🇲🇿 莫桑比克",
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Safaricom Ethiopia Begins Operations at New Headquarters in Piassa",
+   "brief": "Safaricom Ethiopia  has officially commenced operations at its new headquarters in Piassa, Addis Ababa, as the telecommunications operator relocates from its former office near Wollo ......",
+   "source": "TechAfrica News",
+   "url": "https://techafricanews.com/2026/12/02/safaricom-ethiopia-begins-operations-new-headquarters-piassa/",
+   "date": "Wed, 02 Dec 2026 07:15:27 +0000",
+   "country": "🇪🇹 埃塞俄比亚",
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "It’s a new Wild West as AI puts pressure on MSSPs",
+   "brief": "The onslaught of AI-driven exploits and Zero Day attacks requires new approaches to stay ahead of cyber risk.",
+   "source": "ITWeb Africa",
+   "url": "https://www.itweb.co.za/article/its-a-new-wild-west-as-ai-puts-pressure-on-mssps/WnxpEv4Ywxx7V8XL",
+   "date": "Wed, 02 Dec 2026 09:15:22 +0200",
+   "country": null,
    "is_ai": true,
    "is_aiinfra": false
   },
   {
-   "title": "Nvidia’s Jensen Huang wraps up 11-hour hearing, warns chip curbs help Huawei",
+   "title": "The battle for South African e-commerce is getting tougher for Takealot",
+   "brief": "Takealot has spent more than a decade building its marketplace, logistics network and technology. As Amazon, Shein, Temu and local retailers expand their online operations, the South African e-commerce leader faces a tou",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/02/takealot-sa-e-commerce-competition/",
+   "date": "Wed, 02 Dec 2026 07:14:27 +0000",
+   "country": "🇿🇦 南非",
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "MTN South Sudan and UNHCR Partner to Expand Digital Access for Refugees",
+   "brief": "MTN South Sudan  has partnered with the United Nations High Commissioner for Refugees (UNHCR)  to expand affordable digital connectivity for refugees and host communities in ......",
+   "source": "TechAfrica News",
+   "url": "https://techafricanews.com/2026/12/02/mtn-south-sudan-unhcr-partner-expand-digital-access-refugees/",
+   "date": "Wed, 02 Dec 2026 07:11:47 +0000",
+   "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Ghana Establishes Task Force to Strengthen Financial Sector Cybersecurity",
+   "brief": "Ghana has established a Banking and Finance Sector Incident Investigation Task Force to strengthen cybersecurity across the country’s financial sector and address emerging cyber-financial threats. ......",
+   "source": "TechAfrica News",
+   "url": "https://techafricanews.com/2026/12/02/ghana-establishes-task-force-strengthen-financial-sector-cybersecurity/",
+   "date": "Wed, 02 Dec 2026 07:08:40 +0000",
+   "country": "🇬🇭 加纳",
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Telecom Namibia Appoints Elia Nashilongo as CEO",
+   "brief": "Telecom Namibia  is pleased to announce the appointment of Mr. Elia Elvis Nashilongo as the Company’s Chief Executive Officer, effective 01 January 2027. In his ......",
+   "source": "TechAfrica News",
+   "url": "https://techafricanews.com/2026/12/02/telecom-namibia-appoints-elia-nashilongo-ceo/",
+   "date": "Wed, 02 Dec 2026 07:04:00 +0000",
+   "country": "🇳🇦 纳米比亚",
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "👨🏿‍🚀TechCabal Daily – A $21 million menu",
+   "brief": "In today's edition: LoftyInc closes $60 million fund || Chowdeck raises $21 million || Nation Media Group plans 150 job cuts || EBRD commits up to $75 million to African fund",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/02/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-a-21-million-menu/",
+   "date": "Wed, 02 Dec 2026 05:59:58 +0000",
+   "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "$6.3bn Binance hack rings alarm bells for African crypto users",
+   "brief": "",
+   "source": "African Business",
+   "url": "https://african.business/2026/12/finance-services/6-3bn-binance-hack-rings-alarm-bells-for-african-crypto-users",
+   "date": "Wed, 02 Dec 2026 04:00:00 +0000",
+   "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Nvidia’s Jensen Huang wraps up 12-hour hearing, warns chip curbs help Huawei",
    "brief": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNd2RFenNzSHNMYW5JdUNWV3otTTFOWHRzNmdZbUJvU0FLOE5meEo2c2NxenF1YzczVDA2cGNJUWRkMVBoRFJlelBIMzNJOUJ5WFVkQmFoZUhQRXRJcG11ZmpaOS1oMlIxSmlXX2Zua2JlQ1Fxa3hmSC1qMWhIeT",
    "source": "South China Morning Post·聚合",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNd2RFenNzSHNMYW5JdUNWV3otTTFOWHRzNmdZbUJvU0FLOE5meEo2c2NxenF1YzczVDA2cGNJUWRkMVBoRFJlelBIMzNJOUJ5WFVkQmFoZUhQRXRJcG11ZmpaOS1oMlIxSmlXX2Zua2JlQ1Fxa3hmSC1qMWhIeTZKVmR2RnpwXzB1d0JtVmJEcVYxQUZ5d2JvOGxhWWRjRU1NWlJuT2lKOGk3ZGZMeU9qME9QTFBSc0h3dUlWcWE0UFBra1Z3VkVv0gHHAUFVX3lxTE9NOFhldGI5UzVrQmp3N2tSRFZ3dHJ5cmFxaXFKcTRBWEg2alJTWjVJWWNsUzRvUlNIT0VheHJ0bmVSMElDU0lMQlJobnYwVlZXUUc4NVRmU2I2bWptRFBPRmw3a2ZlYVJYelZDOF81OTFVQjlsUzFpZWJ0VEN6cDBUaHhLeUxuM1pCR1pUd2NUczFabjBpcjJZSzY0dFpCeWJWR1NLTzlFWVhZZ3UtQWtXUHNGZDNoY0MtbVZrS1RZa1c1YmM4em8?oc=5",
    "date": "Wed, 02 Dec 2026 02:11:04 GMT",
+   "country": null,
+   "is_ai": true,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Why Human Judgment Still Matters In AI-Driven Cybersecurity",
+   "brief": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdm5reXJZT0kzeEVjQl9LTlYxd2xIckNlNzlFUjJ2MmxCeVg0N2ZSVm1RZTNKOFYwRlp4M1dhYmhwRmJRUVVsUUZlVTY5SDNLRVZjOU1pRnFIcWNCWElzT3I5Vm1ic3BYZ0RxR3BOQ2g1eDZtcGpZRk5NdXdvUm",
+   "source": "CIO Africa·聚合",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdm5reXJZT0kzeEVjQl9LTlYxd2xIckNlNzlFUjJ2MmxCeVg0N2ZSVm1RZTNKOFYwRlp4M1dhYmhwRmJRUVVsUUZlVTY5SDNLRVZjOU1pRnFIcWNCWElzT3I5Vm1ic3BYZ0RxR3BOQ2g1eDZtcGpZRk5NdXdvUm9JYkJrY1Byamtt?oc=5",
+   "date": "Tue, 01 Dec 2026 16:02:56 GMT",
    "country": null,
    "is_ai": true,
    "is_aiinfra": false
@@ -111,16 +221,6 @@
    "date": "Tue, 01 Dec 2026 13:58:02 +0000",
    "country": "🇳🇬 尼日利亚",
    "is_ai": true,
-   "is_aiinfra": false
-  },
-  {
-   "title": "EU, EIB Announce Major Africa Telecom Investment",
-   "brief": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcmRNd202TzdrRzhxNUx4NWVRTFJmYVc0cGdGNGhiVkp6ZDMxWDRzdWlJUjRMNEtBeW9ud0RPSTdadWQyeDBEOFR0aDZRY2lXQUlmQUIwU3FXWkNKSWtJbFdQVGt3RlJIWGUxd0RnSjFVLXp0bGN2WTIzNVRrRn",
-   "source": "Mirage News·聚合",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcmRNd202TzdrRzhxNUx4NWVRTFJmYVc0cGdGNGhiVkp6ZDMxWDRzdWlJUjRMNEtBeW9ud0RPSTdadWQyeDBEOFR0aDZRY2lXQUlmQUIwU3FXWkNKSWtJbFdQVGt3RlJIWGUxd0RnSjFVLXp0bGN2WTIzNVRrRnp5QmV5N0R2c0pjaVQ4?oc=5",
-   "date": "Tue, 01 Dec 2026 13:40:00 GMT",
-   "country": null,
-   "is_ai": false,
    "is_aiinfra": false
   },
   {
@@ -254,36 +354,6 @@
    "is_aiinfra": false
   },
   {
-   "title": "EBank and Network International Renew Payments Partnership in Egypt",
-   "brief": "Export Development Bank of Egypt (EBank) has signed a new agreement with Network International to strengthen its payment infrastructure, extending a partnership spanning more than ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/01/ebank-and-network-international-renew-payments-partnership-in-egypt/",
-   "date": "Tue, 01 Dec 2026 10:00:48 +0000",
-   "country": "🇪🇬 埃及",
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Adobe Names Anil Chakravarthy CEO as Shantanu Narayen Moves to Executive Chair",
-   "brief": "Adobe  has appointed Anil Chakravarthy, president of its Customer Experience Orchestration business and worldwide field operations, as its next chief executive officer, with the leadership ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/01/adobe-names-anil-chakravarthy-ceo-as-shantanu-narayen-moves-to-executive-chair/",
-   "date": "Tue, 01 Dec 2026 09:38:20 +0000",
-   "country": null,
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Miden and Visa Partner to Expand Virtual Commercial Cards for African Businesses",
-   "brief": "Miden , an enterprise payment infrastructure provider, is partnering with Visa  to expand digital commercial payment capabilities for mid-sized and large businesses across Africa, enabling companies ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/01/miden-and-visa-partner-to-expand-virtual-commercial-cards-for-african-businesses/",
-   "date": "Tue, 01 Dec 2026 09:31:50 +0000",
-   "country": null,
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
    "title": "Nyle, Epic Edges back Kenyan beverage maker African Originals with $423,000",
    "brief": "Nyle Investment Group has partnered with Epic Edges to facilitate a $423,000 equity investment in African Originals, a Kenyan beverage manufacturer.",
    "source": "TechCabal",
@@ -324,16 +394,6 @@
    "is_aiinfra": false
   },
   {
-   "title": "Canal+ Launches Academy in South Africa to Develop Broadcasting and Creative Talent",
-   "brief": "Canal+ has launched the Canal+ Academy in South Africa, consolidating its existing training programmes under a single structure to develop talent across broadcasting, audiovisual production, ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/01/canal-launches-academy-in-south-africa-to-develop-broadcasting-and-creative-talent/",
-   "date": "Tue, 01 Dec 2026 08:59:13 +0000",
-   "country": "🇿🇦 南非",
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
    "title": "Eskom Green steps up plans to attract private capital",
    "brief": "The renewable energy business seeks partners for projects involving up to 6GW of renewable generation and battery storage.",
    "source": "ITWeb Africa",
@@ -344,31 +404,11 @@
    "is_aiinfra": false
   },
   {
-   "title": "UnionPay International Partners with East Africa Bank to Launch First Locally Issued Cards in Djibouti",
-   "brief": "UnionPay International (UPI) has partnered with East Africa Bank (EAB)  to launch virtual prepaid and physical debit cards in Djibouti, marking the payment network’s first ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/01/unionpay-international-partners-with-east-africa-bank-to-launch-first-locally-issued-cards-in-djibouti/",
-   "date": "Tue, 01 Dec 2026 08:48:56 +0000",
-   "country": null,
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
    "title": "Who Takes The Blame When Technology Fails?",
    "brief": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9mN3RLa01qdmtFbkl4MkRvSm00azJhc2QwQUxHSjdLTEI1bTN5V2xsajZWbms5YTNZQVVkTU5aTUlPR3M0ZEs0bHM2d1I4VzBZRXJscGhHQWljaFU2UnBENVBBWXdjbFRQTUhlYUJrUmQ?oc=5\" target=\"_bla",
    "source": "CIO Africa·聚合",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mN3RLa01qdmtFbkl4MkRvSm00azJhc2QwQUxHSjdLTEI1bTN5V2xsajZWbms5YTNZQVVkTU5aTUlPR3M0ZEs0bHM2d1I4VzBZRXJscGhHQWljaFU2UnBENVBBWXdjbFRQTUhlYUJrUmQ?oc=5",
    "date": "Tue, 01 Dec 2026 08:40:05 GMT",
-   "country": null,
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Luno and Circle Sign MoU to Explore Stablecoin and Onchain Finance Opportunities in Africa",
-   "brief": "Luno  and Circle  have signed a memorandum of understanding (MoU) to explore the use of USDC and onchain financial infrastructure in Africa, initially targeting South ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/01/luno-and-circle-sign-mou-to-explore-stablecoin-and-onchain-finance-opportunities-in-africa/",
-   "date": "Tue, 01 Dec 2026 08:39:02 +0000",
    "country": null,
    "is_ai": false,
    "is_aiinfra": false
@@ -424,42 +464,12 @@
    "is_aiinfra": false
   },
   {
-   "title": "Kenya’s NMG targets 150 job cuts in major shakeup under new ownership",
-   "brief": "The programme will target 150 employees, with several senior executives uneasy about the new leadership expected to leave, a source close to the board said.",
-   "source": "TechCabal",
-   "url": "https://techcabal.com/2026/12/01/nmg-kenya-to-lay-off-150-employees/",
-   "date": "Tue, 01 Dec 2026 07:59:24 +0000",
-   "country": "🇰🇪 肯尼亚",
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
    "title": "Is your ‘best’ salesperson your competitor’s greatest asset?",
    "brief": "The title of “customer success manager” is starting to carry significantly more weight, because simply “shipping boxes” is a dead-end street.",
    "source": "ITWeb Africa",
    "url": "https://www.itweb.co.za/article/is-your-best-salesperson-your-competitors-greatest-asset/Gb3Bw7WaGKoq2k6V",
    "date": "Tue, 01 Dec 2026 09:50:33 +0200",
    "country": null,
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Yousend expands into Kenya with Flex Money Transfer partnership",
-   "brief": "Yousend has partnered with remittance provider Flex Money Transfer Limited to launch operations in Kenya.",
-   "source": "TechCabal",
-   "url": "https://techcabal.com/2026/12/01/yousend-launches-in-kenya-partners-flex/",
-   "date": "Tue, 01 Dec 2026 07:24:31 +0000",
-   "country": "🇰🇪 肯尼亚",
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "👨🏿‍🚀TechCabal Daily – Nigeria’s wireless tax",
-   "brief": "In today's edition: Nigeria to tax foreign digital firms || Kenyans invest $65 million in Dangote IPO || Ghana caps transfers after cyberattacks || SADC seeks common data protection rules",
-   "source": "TechCabal",
-   "url": "https://techcabal.com/2026/12/01/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-nigerias-wireless-tax/",
-   "date": "Tue, 01 Dec 2026 06:25:37 +0000",
-   "country": "🇳🇬 尼日利亚",
    "is_ai": false,
    "is_aiinfra": false
   },
@@ -539,16 +549,6 @@
    "source": "ITWeb Africa",
    "url": "https://www.itweb.co.za/article/top-ict-tenders-govt-targets-new-central-energy-database/DZQ58MV8WaDvzXy2",
    "date": "Mon, 30 Nov 2026 13:06:23 +0200",
-   "country": null,
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Quectel and Canonical Partner to Accelerate IoT Development",
-   "brief": "Quectel Wireless Solutions, a global end-to-end IoT solutions provider, has joined the ODM partner program of Canonical, the publisher of Ubuntu.",
-   "source": "ITWeb Africa",
-   "url": "https://www.itweb.co.za/article/quectel-and-canonical-partner-to-accelerate-iot-development/kLgB1MezQj4q59N4",
-   "date": "Mon, 30 Nov 2026 13:04:00 +0200",
    "country": null,
    "is_ai": false,
    "is_aiinfra": false
