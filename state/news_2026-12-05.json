@@ -1,0 +1,174 @@
+{
+ "asof": "2026-12-05",
+ "generated_by": "deepseek-chat",
+ "generated_at": "2026-12-05T03:46+08:00",
+ "guard": {
+  "url_dups_dropped": 0,
+  "cross_day_suppressed": 12,
+  "cluster_label": "",
+  "cluster_dropped": [],
+  "backfilled": 0
+ },
+ "items": [
+  {
+   "cat": "macro",
+   "title": "美国11月非农意外疲弱",
+   "brief": "11月非农就业报告远逊预期，市场对美联储降息路径重新定价，风险资产承压。",
+   "chain": "非农走弱→降息预期升温、美债收益率下行→美股AI高久期票估值分母改善但盈利担忧上升→A股算力链情绪偏多",
+   "impact": 9,
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/04/our-top-10-things-to-watch-in-the-stock-market-friday.html",
+   "ts": "2026-12-04T14:20:33+00:00"
+  },
+  {
+   "cat": "macro",
+   "title": "分析师看空油价至60美元",
+   "brief": "美产量创纪录、南美能源复苏、OPEC增产叠加非OPEC供应，油价明年或跌至60美元。",
+   "chain": "供应过剩预期→Brent/WTI中枢下移→莫桑比克LNG项目经济性与东非油气收入承压",
+   "impact": 7,
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/brian-sullivan-why-oil-could-fall-to-60-a-barrel-next-year.html",
+   "ts": "2026-12-04T15:15:11+00:00"
+  },
+  {
+   "cat": "geo",
+   "title": "伊朗总统称愿与美国对话",
+   "brief": "伊朗总统表态准备与美对话，巴基斯坦总理提议在伊斯兰堡主办美伊会谈，紧张局势现外交出口。",
+   "chain": "美伊外交缓和→霍尔木兹风险溢价回落→美股能源板块承压、风险偏好回升→A股情绪偏暖",
+   "impact": 8,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMlVHUWZBQXhDTEttTXJJRUY5N050QnJaN3NEZXhKYVFjMUItSll1alo0MGRxQ25meG11R0ZycWlTRmJIVEhHX2paanZ0R2ljTnZONXk5OGFaVldmNXRoRWROSDBpa0VZbU5FR2lIUUZ4eHRDdUFnZFd0N3p1VXRDWmZZOEdZd3BYU0ZJNzdGUnptSXlDYXQ2Q2lpNmxOSHRsLXdlUUVuQlduQzBj?oc=5",
+   "ts": "2026-12-04T17:17:57+00:00"
+  },
+  {
+   "cat": "geo",
+   "title": "阿曼走私湾成伊朗袭船前线",
+   "brief": "阿曼一处走私湾沦为伊朗对航运袭击的前线据点，地区海上安全形势持续紧张。",
+   "chain": "海上袭船风险→油轮保险费与运费上升→美股能源与航运股波动→A股航运链情绪扰动",
+   "impact": 7,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcUw1cHVNQVRLTlRtUGtuelFvYXd1ZnNsT0FkeExXWTFCVllDUmdSa0VwY3RhRkZOejNvZUtQeUZqLXd0dkVrYi1ISVlHSF8zQ1E4RXNkM3NyLVgwZXBmWXJ0MTFJcV9zSWR0WS1IQ3c3bkJIQlQwTnVkQUV2VDU1WVhZQmp1UFhacFZ5REFmRFR6ekdiaHFkOUVZeEhfNXZHU1k3TGxRNXZtTkxCMGZpOVNjSlRFc185d3c?oc=5",
+   "ts": "2026-12-04T12:22:02+00:00"
+  },
+  {
+   "cat": "geo",
+   "title": "北约就击落俄导弹分歧",
+   "brief": "北约内部对是否在乌克兰上空击落俄罗斯导弹存在分歧，俄乌局势外溢风险上升。",
+   "chain": "北约分歧→俄乌冲突升级不确定性→避险情绪与欧洲能源风险溢价→美股防御板块受益、A股情绪偏谨慎",
+   "impact": 6,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Geopolitics/Europe/NATO-Divided-Over-Shooting-Down-Russian-Missiles-Over-Ukraine.html",
+   "ts": "Fri, 04 Dec 2026 09:00:00 -0600"
+  },
+  {
+   "cat": "oil",
+   "title": "需求担忧压过霍尔木兹风险 油价下挫",
+   "brief": "需求疲软担忧盖过霍尔木兹地缘风险，国际油价大幅下挫。",
+   "chain": "需求担忧主导→Brent/WTI走低→莫桑比克油气售价与LNG长约经济性承压",
+   "impact": 8,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Prices-Tumble-as-Demand-Fears-Overshadow-Hormuz-Risks.html",
+   "ts": "Fri, 04 Dec 2026 10:44:00 -0600"
+  },
+  {
+   "cat": "oil",
+   "title": "乌盟友拟制裁俄燃料运输",
+   "brief": "乌克兰盟友正权衡制裁以扰乱对俄燃料运输，成品油贸易流向或受扰动。",
+   "chain": "俄燃料出口受限→成品油裂解价差走阔→全球油品贸易重构→东非进口燃料成本上升",
+   "impact": 6,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMXZJbm1oTW5qcGtHRlpHRHc0WnBqNmFSZDViOVZILU5aYk1TZENxeU04VVBLTFV0UW9uWEhydGZrVklKRm9seUlVZVRoYUxpUUo3X3BGSEdQbmdyWEQxUVJ3aHhOaUZEblhOMGVqbXJWVk5pbFNIdWo4SlFnbWRvVDdPNEdLLTU2ODFsTFdqQ1BIRFNHT0ZKNkVfYTJDcmRq?oc=5",
+   "ts": "2026-12-04T14:40:07+00:00"
+  },
+  {
+   "cat": "oil",
+   "title": "英国最大未开发油田再延期",
+   "brief": "英国最大未开发油田项目面临新一轮延期，北海开发进度受阻。",
+   "chain": "北海供应增量推迟→中期Brent供应偏紧支撑→对莫桑比克油气影响有限、气价联动偏中性",
+   "impact": 4,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Energy/Energy-General/Britains-Biggest-Undeveloped-Oilfield-Faces-Fresh-Delays.html",
+   "ts": "Fri, 04 Dec 2026 11:00:00 -0600"
+  },
+  {
+   "cat": "gas",
+   "title": "美国油气钻机数持续低迷",
+   "brief": "美国石油与天然气钻机数仍陷停滞，上游活动未见回暖。",
+   "chain": "钻机数低迷→美国天然气产量增速放缓→Henry Hub中期偏紧→东非LNG长期合同议价环境改善",
+   "impact": 5,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Gas-Rig-Count-Still-Stuck-in-the-Mud.html",
+   "ts": "Fri, 04 Dec 2026 12:32:00 -0600"
+  },
+  {
+   "cat": "tech",
+   "title": "库克苏姿丰出席台积电亚利桑那动工",
+   "brief": "苹果CEO库克、AMD苏姿丰与特朗普共同出席台积电亚利桑那二阶段厂区动工。",
+   "chain": "台积电美产扩能→美国本土芯片供应链强化→美股半导体设备与代工受益→A股半导体设备/材料链情绪传导",
+   "impact": 7,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+   "ts": "Fri, 04 Dec 2026 19:08:29 GMT"
+  },
+  {
+   "cat": "tech",
+   "title": "OpenAI营收目标担忧拖累纳指期货",
+   "brief": "市场对OpenAI营收目标的担忧发酵，纳指期货承压。",
+   "chain": "AI变现预期降温→美股AI龙头估值承压→A股算力链情绪偏空",
+   "impact": 7,
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html",
+   "ts": "Fri, 04 Dec 2026 15:19:13 GMT"
+  },
+  {
+   "cat": "tech",
+   "title": "黄仁勋离任英伟达传闻再起",
+   "brief": "黄仁勋国会作证后，市场对其离开英伟达的猜测再度升温。",
+   "chain": "管理层不确定性→英伟达股价波动→美股AI芯片板块情绪扰动→A股算力链跟随波动",
+   "impact": 6,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+   "ts": "Fri, 04 Dec 2026 18:58:12 GMT"
+  },
+  {
+   "cat": "tech",
+   "title": "参议员称黄仁勋对华过于亲近",
+   "brief": "参议员克拉默指黄仁勋与中国关系过于密切，芯片出口管制争议升温。",
+   "chain": "对华出口管制争议→英伟达中国业务受限预期→美股AI芯片承压→A股国产替代链受益",
+   "impact": 6,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+   "ts": "Fri, 04 Dec 2026 13:39:52 GMT"
+  },
+  {
+   "cat": "ai",
+   "title": "特朗普称黄仁勋作证无犯罪",
+   "brief": "特朗普称在黄仁勋国会作证中未看到犯罪行为，希望国会尽快结束听证。",
+   "chain": "政治压力缓和→英伟达监管不确定性下降→美股AI芯片情绪修复→A股算力链偏暖",
+   "impact": 6,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
+   "ts": "Fri, 04 Dec 2026 16:50:00 GMT"
+  },
+  {
+   "cat": "ai",
+   "title": "英伟达称黄仁勋作证体现国安承诺",
+   "brief": "英伟达回应称黄仁勋的国会作证展现了公司对国家安全议题的承诺。",
+   "chain": "公司表态稳预期→英伟达监管风险边际缓和→美股AI芯片情绪企稳→A股算力链中性偏多",
+   "impact": 5,
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
+   "ts": "Fri, 04 Dec 2026 01:57:58 GMT"
+  },
+  {
+   "cat": "ai",
+   "title": "议员称黄仁勋曾持高级安全许可",
+   "brief": "议员米克斯透露黄仁勋直至11月仍持有高级别安全许可，引发关注。",
+   "chain": "安全许可细节→英伟达政府关系与合规审视→美股AI芯片监管关注度上升→A股算力链情绪中性",
+   "impact": 4,
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html",
+   "ts": "Fri, 04 Dec 2026 19:08:18 GMT"
+  }
+ ]
+}
