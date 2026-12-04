@@ -1,10 +1,10 @@
 {
  "asof": "2026-12-04",
  "generated_by": "deepseek-chat",
- "generated_at": "2026-12-04T09:01+08:00",
+ "generated_at": "2026-12-04T10:34+08:00",
  "guard": {
   "url_dups_dropped": 0,
-  "cross_day_suppressed": 2,
+  "cross_day_suppressed": 0,
   "cluster_label": "",
   "cluster_dropped": [],
   "backfilled": 0
@@ -12,9 +12,9 @@
  "items": [
   {
    "cat": "macro",
-   "title": "特朗普称美联储会议前接到沃什来电",
-   "brief": "特朗普表示在美联储议息会议前接到沃什（Warsh）电话，市场解读为下任美联储主席人选信号，牵动利率路径预期。",
-   "chain": "美联储人事信号→利率路径与美元预期波动→美股高久期AI成长股贴现率敏感→A股算力链风险偏好",
+   "title": "特朗普称美联储会议前接到沃什电话",
+   "brief": "特朗普表示在美联储议息会议前接到沃什来电，市场解读为下任美联储主席人选与政策取向的又一信号。",
+   "chain": "美联储人事与政策预期扰动→美债利率与美元波动→美股AI高久期估值分母承压，映射A股算力链风险偏好",
    "impact": 8,
    "source": "CNBC World",
    "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
@@ -22,59 +22,69 @@
   },
   {
    "cat": "macro",
-   "title": "英镑兑美元跌至约20个月低位",
-   "brief": "英镑兑美元汇率徘徊在约20个月低点，反映美元强势与英国经济预期偏弱，非美货币承压。",
-   "chain": "美元走强→全球流动性偏紧、风险资产估值承压→美股AI高估值板块波动→A股算力链外资情绪",
-   "impact": 6,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcFJTZjZ6SEREajFocGFucmxWYjJxMXZKNUlmTlIzb1JnUkhIVkNPTG1LWHQ2WnFOZFR0OTl1YU8wRGhSNExjS21pVVMtaWt2RWpfd0JiWWVhQ2IyV1p0Q3lNY3hZV0lEdzBLbjd3clgwZDJwZHVtZVZZNGdkQkR4U3VDVU9NMjFrTGxpN3pfc2RTb1Fib0VVMEZR?oc=5",
-   "ts": "2026-12-03T13:39:20+00:00"
-  },
-  {
-   "cat": "geo",
-   "title": "胡塞武装袭击致叙利亚军官在沙特身亡",
-   "brief": "叙利亚官员称，胡塞武装袭击造成部署在沙特任务中的叙利亚军官死亡，中东代理冲突风险再度升温。",
-   "chain": "中东代理冲突升级→避险情绪与油价风险溢价上升→美股能源与防务板块受益、成长股承压→A股算力链情绪扰动",
-   "impact": 7,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMUZnLUY4LWVyM0xYMTdXZGkxekpNRUdqUkJfbTVGcE56VWU1UlFEdHpLTExaazE4TFNLd0JkZFNhLVJHYUtJTktLa0pUZy03N2tBTjdKeXdUbzd5QllwVkFCLU5xT3VSZzhkMTFpSk55NWx5RU1WaVhQX3F6RV9IbVNzYjRGMGhhU241a21aLW9hdXRTYXBOTlF2cy1raEJERnduaEhiWG4yWnRUSlJsT1VsNEIxeG9kYlJpdjdfeEdNaVZa?oc=5",
-   "ts": "2026-12-03T17:19:06+00:00"
-  },
-  {
-   "cat": "geo",
-   "title": "以色列艾森科特重获组阁势头挑战内塔尼亚胡",
-   "brief": "以色列政治人物艾森科特在短暂联盟波折后重回挑战内塔尼亚胡的轨道，以色列政局不确定性上升。",
-   "chain": "以色列政局变动→中东政策与冲突走向不确定→避险与油价波动→美股风险偏好→A股情绪",
-   "impact": 5,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNnBkVmFuTTZsdHBnZU1iRG1PVWdRWGpMaTJnWDVEd25tVmFQN1hrVkNlendtSUZhODNBZU9KdXVTU3pNM2VKeFJxSEhKS0htVW5mdDAzVEtYMUtkOU1maFBkQUo1RXl1UWotODh2ZWhEM04wekhmZFl5UFR3ZV81QlFKX0p6ekxNSjVUX1ZnWUZfSGwtanoxLUNPcnBrVGVrLUlpcS1FVE54WVJKcEtIU3V2azhaVTlmVGdIWXFLOGdnZUhBcFE?oc=5",
-   "ts": "2026-12-03T14:36:00+00:00"
-  },
-  {
-   "cat": "geo",
-   "title": "莫迪重划印度选举地图获议会批准",
-   "brief": "莫迪推动的选区重划获印度议会批准，反对派警告此举为权力扩张，印度政治风险受关注。",
-   "chain": "印度政治争议→新兴市场风险溢价与外资流向→美股影响有限→A股与新兴市场情绪联动",
+   "title": "巴菲特1580亿美元财富去向引关注",
+   "brief": "报道聚焦巴菲特巨额财富的最终归属与慈善安排，涉及伯克希尔股权结构与传承。",
+   "chain": "巨头资本配置与传承预期→伯克希尔持仓与美股风险偏好边际影响→对A股算力链传导有限",
    "impact": 4,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/03/what-will-happen-to-warren-buffetts-158-billion-fortune.html",
+   "ts": "Thu, 03 Dec 2026 12:59:57 GMT"
+  },
+  {
+   "cat": "macro",
+   "title": "巴菲特给普通投资者的最佳建议",
+   "brief": "复盘巴菲特面向个人投资者的经典建议，属常青理财内容，非当日宏观事件。",
+   "chain": "投资者行为与长期配置理念→对美股风格影响偏长期→A股算力链无直接传导",
+   "impact": 2,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/03/buffetts-best-advice-for-most-individual-investors.html",
+   "ts": "Thu, 03 Dec 2026 13:46:23 GMT"
+  },
+  {
+   "cat": "geo",
+   "title": "莫迪重划印度选举版图获议会批准",
+   "brief": "印度议会批准莫迪推动的选区重划，反对派警告此举为权力扩张，政治摩擦升温。",
+   "chain": "印度政治不确定性上升→外资对新兴市场风险偏好边际走弱→对A股算力链影响间接",
+   "impact": 5,
    "source": "CNBC World",
    "url": "https://www.cnbc.com/2026/12/03/india-modi-democracy-parliament-expansion.html",
    "ts": "Thu, 03 Dec 2026 10:51:31 GMT"
   },
   {
-   "cat": "oil",
-   "title": "BP设60亿美元基金了结漏油旧案",
-   "brief": "BP设立60亿美元投资美债的基金，为深水地平线漏油事件画上句号，重塑其资产负债表与资本配置。",
-   "chain": "BP财务包袱出清→资本开支与股东回报预期改善→国际油价影响中性→对莫桑比克东非油气竞争格局影响有限",
+   "cat": "geo",
+   "title": "特朗普借重磅协议扩大美在高加索影响",
+   "brief": "美国通过一系列协议扩大在高加索地区的影响力，涉及能源与地缘通道布局。",
+   "chain": "大国在高加索博弈→能源通道与欧亚供应格局微调→对美股能源板块偏中性，A股算力链无直接传导",
    "impact": 5,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUWRkd3JGczR0UzN3cVhEcXNTRVR0WWJNTlY3d2VhUFMzR3pST1EwSXZBRmlVREhnQmVoVWtFWF96QTJKMUd5ekdCMUVwVlg1SmVmTHVhUkt1ZVpFZ0VHRmlZczVHckdKU2theklYMjdCV2x0dmFXZ0M1UlFoS01RQmotVHM2T0wwQ2xpb0NobGpid2xPeWNuOUtTU2dxanJ2MEZnNHdsUEEtWm5maTVXblJkSGdPWGhmbVh4NHp3?oc=5",
-   "ts": "2026-12-03T21:21:01+00:00"
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Geopolitics/Asia/Trump-Expands-US-Influence-in-the-Caucasus-With-Landmark-Deals.html",
+   "ts": "Thu, 03 Dec 2026 13:00:00 -0600"
+  },
+  {
+   "cat": "oil",
+   "title": "OPEC+在供应过剩前争夺市场份额",
+   "brief": "OPEC+成员在预期供应过剩到来前就市场份额展开博弈，配额纪律面临考验。",
+   "chain": "OPEC+份额之争→若配额松动则Brent中期承压→莫桑比克LNG与东非油气项目售价与投资回报承压",
+   "impact": 7,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Energy/Crude-Oil/OPEC-Is-Fighting-Over-Market-Share-Before-the-Glut-Even-Arrives.html",
+   "ts": "Thu, 03 Dec 2026 19:00:00 -0600"
+  },
+  {
+   "cat": "oil",
+   "title": "英国拟禁止北海新油气开采许可",
+   "brief": "英国推动禁止发放新的北海油气开采许可证，欧洲上游投资进一步收缩。",
+   "chain": "欧洲上游供给收缩→中期支撑Brent价格中枢→对莫桑比克东非油气构成相对竞争力利好",
+   "impact": 6,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Energy/Energy-General/Britain-Moves-to-Ban-New-North-Sea-Oil-Licenses.html",
+   "ts": "Thu, 03 Dec 2026 17:00:00 -0600"
   },
   {
    "cat": "oil",
    "title": "丹格特拟建第三座大型炼厂",
-   "brief": "尼日利亚丹格特在评估建设第三座超大型炼厂，欧洲炼油商持续退出，非洲炼油版图加速重塑。",
-   "chain": "非洲炼能扩张→西非原油与成品油贸易流向改变→对东非/莫桑比克油气下游竞争与区域价差形成中期影响",
+   "brief": "丹格特集团考虑建设第三座超大型炼厂，而欧洲炼油商持续退出，全球炼能重心向非洲转移。",
+   "chain": "非洲炼能扩张→西非原油本地消化增加、成品油贸易流重塑→东非与莫桑比克油气贸易格局受影响",
    "impact": 5,
    "source": "OilPrice",
    "url": "https://oilprice.com/Latest-Energy-News/World-News/Dangote-Eyes-Third-Megarefinery-as-European-Refiners-Retreat.html",
@@ -82,59 +92,59 @@
   },
   {
    "cat": "oil",
-   "title": "英国拟禁止北海新油气开采许可",
-   "brief": "英国推动禁止发放北海新油气开采许可证，欧洲上游投资进一步收缩，长期供应预期趋紧。",
-   "chain": "欧洲上游投资收缩→中期原油边际供应趋紧、支撑Brent→莫桑比克LNG与东非油气长期议价环境偏有利",
+   "title": "二叠纪下一轮石油繁荣在更深层",
+   "brief": "报道称二叠纪盆地更深层系蕴藏下一轮增产潜力，美国页岩供给弹性仍存。",
+   "chain": "美国页岩深层增产预期→中期WTI供给上行压力→对莫桑比克油气价格环境偏空",
    "impact": 4,
    "source": "OilPrice",
-   "url": "https://oilprice.com/Energy/Energy-General/Britain-Moves-to-Ban-New-North-Sea-Oil-Licenses.html",
-   "ts": "Thu, 03 Dec 2026 17:00:00 -0600"
+   "url": "https://oilprice.com/Energy/Crude-Oil/The-Permians-Next-Oil-Boom-Lies-Deeper.html",
+   "ts": "Thu, 03 Dec 2026 18:00:00 -0600"
   },
   {
    "cat": "oil",
-   "title": "Lila Global称获美批准洽购受制裁油轮",
-   "brief": "航运集团Lila Global表示在美国批准下洽谈收购受制裁油轮，制裁下的原油航运格局出现松动。",
-   "chain": "受制裁油轮流转→原油航运成本与影子船队格局变化→油价影响中性偏空→东非进口燃料海运成本间接相关",
+   "title": "欧洲新能源安全计划难扛下轮危机",
+   "brief": "分析认为欧洲新出台的能源安全计划在下一次供应危机中可能难以奏效。",
+   "chain": "欧洲能源安全脆弱→气价与油价波动放大→东非LNG作为替代气源的战略价值上升",
    "impact": 4,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPXzhTZFRJU1FqSkZqblFvZmlKeTliRFMzTVNld0loWFJPM3dFbVFGM21nMlRGam9GV0g4RHNHZ3F4QVY2VkxrSHV1S1htWFlzUExLREVSbnlkbTFfc3BFTGUwRWY5bzYyRlRlbTl1LXFvQmhqakhhOXBHNV9FSzZQcTl5S0taVGNRRXJ4R3lXS2w2VFVHdmxvZXNPTFZNN1JfUGlUSGFUVXhGWGtSNU8wTHNBSV92THV1WmZMQ0oyZFNTLTNfM2FBT3dnNGE?oc=5",
-   "ts": "2026-12-03T13:20:47+00:00"
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Energy/Energy-General/Why-Europes-New-Energy-Security-Plan-May-Not-Survive-the-Next-Crisis.html",
+   "ts": "Thu, 03 Dec 2026 16:00:00 -0600"
   },
   {
-   "cat": "gas",
-   "title": "特朗普签署许可改革法加速能源项目",
-   "brief": "特朗普签署许可改革法案，加快能源项目审批、简化环境审查，利好美国LNG与油气基础设施建设。",
-   "chain": "美国审批提速→LNG与管道项目投产预期提前→全球气价中期承压→莫桑比克LNG面临更激烈美气竞争",
-   "impact": 6,
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
-   "ts": "Thu, 03 Dec 2026 20:59:41 GMT"
-  },
-  {
-   "cat": "tech",
-   "title": "美国对华管制重塑英伟达芯片市场",
-   "brief": "美国对华出口管制持续重塑英伟达芯片的市场格局，中国区收入与产品线被迫调整。",
-   "chain": "对华芯片管制→英伟达中国收入受限、国产替代加速→美股半导体分化→A股算力芯片与国产替代链受益",
-   "impact": 8,
-   "source": "CNBC Tech",
-   "url": "https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html",
-   "ts": "Thu, 03 Dec 2026 14:48:20 GMT"
+   "cat": "oil",
+   "title": "捷克炼厂将税务争端诉至布鲁塞尔",
+   "brief": "捷克炼油商把与本国政府的税务争议提交欧盟层面，欧洲炼油经营环境再添不确定性。",
+   "chain": "欧洲炼厂监管与税负风险→炼油利润与开工率承压→对莫桑比克油气经营影响间接",
+   "impact": 3,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Czech-Refiner-Takes-Its-Tax-Battle-to-Brussels.html",
+   "ts": "Thu, 03 Dec 2026 12:30:00 -0600"
   },
   {
    "cat": "tech",
-   "title": "英伟达CEO国会听证六大看点",
-   "brief": "英伟达CEO黄仁勋出席参议院听证，遭议员质问对华销售，AI芯片出口政策博弈白热化。",
-   "chain": "芯片出口政策博弈→英伟达合规与收入不确定性→美股AI硬件估值波动→A股算力链情绪与国产替代预期",
+   "title": "特斯拉与SpaceX传拟圣诞前宣布合并",
+   "brief": "消息称特斯拉与SpaceX目标在圣诞节前宣布合并，特斯拉董事长随后称尚未达成协议。",
+   "chain": "马斯克系资产整合预期→特斯拉估值与美股科技风险偏好波动→映射A股商业航天与算力链情绪",
    "impact": 7,
    "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
-   "ts": "Thu, 03 Dec 2026 22:08:09 GMT"
+   "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
+   "ts": "Thu, 03 Dec 2026 19:55:57 GMT"
+  },
+  {
+   "cat": "tech",
+   "title": "特斯拉董事长否认与SpaceX达成合并协议",
+   "brief": "特斯拉董事长Denholm表示公司尚未与SpaceX达成合并协议，回应此前市场传闻。",
+   "chain": "合并传闻被部分澄清→特斯拉股价波动收敛→对A股商业航天链情绪影响减弱",
+   "impact": 5,
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
+   "ts": "Thu, 03 Dec 2026 21:37:14 GMT"
   },
   {
    "cat": "tech",
    "title": "亚马逊向蓝色起源采购120次卫星发射",
-   "brief": "亚马逊与贝索斯旗下蓝色起源签约120次卫星发射，应对火箭运力紧张，加码卫星互联网布局。",
-   "chain": "卫星运力锁定→亚马逊太空与云基础设施扩张→美股科技资本开支上行→A股卫星互联网与商业航天链映射",
+   "brief": "亚马逊与贝索斯旗下蓝色起源签约120次卫星发射，应对火箭运力紧张。",
+   "chain": "卫星互联网运力扩张→美股航天与云基础设施资本开支上行→映射A股卫星互联网与算力链",
    "impact": 5,
    "source": "CNBC Tech",
    "url": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html",
@@ -142,63 +152,63 @@
   },
   {
    "cat": "tech",
-   "title": "特斯拉董事长称未与SpaceX达成合并协议",
-   "brief": "特斯拉董事长Denholm在股东会上称公司尚未与SpaceX就合并达成条款，回应市场合并传闻。",
-   "chain": "特斯拉-SpaceX合并传闻降温→美股特斯拉估值叙事波动→A股特斯拉产业链情绪扰动",
+   "title": "AI推动网络攻击激增，密码学现重大发现",
+   "brief": "报道称AI正助推网络攻击数量激增，一项密码学发现被形容为重大地震级事件。",
+   "chain": "AI驱动网络安全需求爆发→美股安全软件与加密板块受益→映射A股网络安全与信创链",
    "impact": 5,
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
-   "ts": "2026-12-03T21:37:14+00:00"
-  },
-  {
-   "cat": "tech",
-   "title": "韩国KOSPI较11月低点涨超20%入牛市",
-   "brief": "韩国KOSPI指数较11月低点上涨逾20%，有望进入技术性牛市，半导体权重股领涨。",
-   "chain": "韩股牛市→全球半导体风险偏好回暖→美股芯片股联动→A股算力与存储链情绪提振",
-   "impact": 5,
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/04/south-korea-kospi-bull-market-.html",
-   "ts": "Fri, 04 Dec 2026 00:56:01 GMT"
-  },
-  {
-   "cat": "ai",
-   "title": "亚马逊开源权重模型首秀、英伟达更新Nemotron",
-   "brief": "亚马逊发布开放权重AI模型，英伟达同步更新Nemotron，美国加码吸引全球开发者生态。",
-   "chain": "美系开源模型扩容→AI推理算力需求与生态竞争加剧→美股云与芯片受益→A股算力租赁与国产模型链映射",
-   "impact": 7,
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html",
-   "ts": "Thu, 03 Dec 2026 23:53:46 GMT"
-  },
-  {
-   "cat": "ai",
-   "title": "AI推动网络攻击激增，加密技术现重大地震",
-   "brief": "AI驱动网络攻击数量激增，密码学领域出现被称“大地震”的发现，安全与加密体系面临重置。",
-   "chain": "AI攻击升级→网络安全与加密改造需求爆发→美股安全软件股受益→A股网络安全与密码链映射",
-   "impact": 6,
    "source": "CNBC Tech",
    "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
    "ts": "Thu, 03 Dec 2026 23:47:56 GMT"
   },
   {
-   "cat": "ai",
-   "title": "Anthropic上市首日涨8%收于111.5美元上方",
-   "brief": "AI公司Anthropic上市首日上涨8%，收盘价高于111.50美元发行价，AI一级市场热度延续。",
-   "chain": "AI公司IPO走强→AI产业融资与估值锚抬升→美股AI板块情绪提振→A股AI应用与算力链风险偏好",
-   "impact": 6,
+   "cat": "tech",
+   "title": "Strategy股价暴跌，比特币跌破成本线",
+   "brief": "Michael Saylor旗下Strategy因安全事件股价重挫，比特币价格远低于公司持仓成本。",
+   "chain": "加密资产风险事件→美股加密概念股与风险偏好承压→对A股算力链情绪偏负面",
+   "impact": 4,
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html",
+   "ts": "Thu, 03 Dec 2026 21:48:58 GMT"
+  },
+  {
+   "cat": "tech",
+   "title": "达美航空重返新加坡加剧航司竞争",
+   "brief": "达美航空恢复新加坡航线，分析师认为将对新加坡航空的高端客源构成威胁。",
+   "chain": "亚太航空竞争加剧→美股航空股盈利预期分化→对A股算力链无直接传导",
+   "impact": 3,
    "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html",
-   "ts": "Thu, 03 Dec 2026 21:40:08 GMT"
+   "url": "https://www.cnbc.com/2026/12/04/delta-singapore-airlines-premium-threat.html",
+   "ts": "Fri, 04 Dec 2026 00:45:28 GMT"
   },
   {
    "cat": "ai",
-   "title": "网络安全股因AI新担忧大涨",
-   "brief": "受AI相关新型威胁担忧推动，CrowdStrike与Palo Alto等网络安全股大幅上涨，板块逻辑获强化。",
-   "chain": "AI威胁担忧→企业安全支出预期上调→美股网络安全股走强→A股网络安全与AI安全链映射",
-   "impact": 5,
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/03/cyber-stocks-soar-on-new-ai-fears-how-we-view-crowdstrike-palo-alto.html",
-   "ts": "2026-12-03T20:22:11+00:00"
+   "title": "黄仁勋国会听证六大看点",
+   "brief": "英伟达CEO黄仁勋出席参议院听证，围绕对华出口与国家安全承诺接受质询，交锋激烈。",
+   "chain": "AI芯片出口管制与国安审查升温→英伟达在华收入预期与美股AI链估值波动→映射A股算力链国产替代情绪",
+   "impact": 8,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+   "ts": "Thu, 03 Dec 2026 22:08:09 GMT"
+  },
+  {
+   "cat": "ai",
+   "title": "Anthropic按快速通道纳入纳斯达克100",
+   "brief": "Anthropic依据新上市公司快速纳入规则进入纳斯达克100指数，被动资金将随之配置。",
+   "chain": "AI龙头获指数化资金流入→美股AI板块估值与流动性支撑→映射A股AI应用与算力链情绪",
+   "impact": 7,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+   "ts": "Fri, 04 Dec 2026 01:49:17 GMT"
+  },
+  {
+   "cat": "ai",
+   "title": "亚马逊首发开放权重模型，英伟达更新Nemotron",
+   "brief": "亚马逊推出开放权重AI模型，英伟达同步更新Nemotron，被视为美国争夺开发者的举措。",
+   "chain": "美国开源模型生态扩张→美股云与AI基础设施需求上行→映射A股算力链与开源模型生态",
+   "impact": 6,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html",
+   "ts": "Thu, 03 Dec 2026 23:53:46 GMT"
   }
  ]
 }
