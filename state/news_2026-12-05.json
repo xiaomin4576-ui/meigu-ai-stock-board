@@ -1,30 +1,100 @@
 {
  "asof": "2026-12-05",
  "generated_by": "deepseek-chat",
- "generated_at": "2026-12-05T05:40+08:00",
+ "generated_at": "2026-12-05T15:34+08:00",
  "guard": {
   "url_dups_dropped": 0,
-  "cross_day_suppressed": 11,
+  "cross_day_suppressed": 8,
   "cluster_label": "",
   "cluster_dropped": [],
   "backfilled": 0
  },
  "items": [
   {
-   "cat": "macro",
-   "title": "美国11月非农就业意外疲弱",
-   "brief": "11月非农就业数据大幅低于预期，劳动力市场降温信号明显，市场对美联储降息路径重新定价。",
-   "chain": "就业走弱→降息预期升温、美债收益率下行→美股AI高久期成长股估值分母改善→A股算力链风险偏好回暖",
+   "cat": "geo",
+   "title": "美军F-16在伊朗附近被击落 飞行员状况良好",
+   "brief": "美军证实一架F-16在伊朗附近被击落，飞行员状况良好；美伊军事对峙持续升级。",
+   "chain": "美伊军事摩擦升级→避险情绪升温压制美股风险偏好→A股算力链短期承压",
    "impact": 9,
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/04/our-top-10-things-to-watch-in-the-stock-market-friday.html",
-   "ts": "2026-12-04T14:20:33+00:00"
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
+   "ts": "2026-12-05T06:00:09+00:00"
+  },
+  {
+   "cat": "geo",
+   "title": "伊朗总统称伊朗准备与美国对话",
+   "brief": "伊朗总统表态愿与美国对话，巴基斯坦总理提议在伊斯兰堡主办美伊会谈，外交窗口打开。",
+   "chain": "美伊外交缓和信号→油价地缘溢价回落、美股风险偏好修复→A股算力链情绪回暖",
+   "impact": 8,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMlVHUWZBQXhDTEttTXJJRUY5N050QnJaN3NEZXhKYVFjMUItSll1alo0MGRxQ25meG11R0ZycWlTRmJIVEhHX2paanZ0R2ljTnZONXk5OGFaVldmNXRoRWROSDBpa0VZbU5FR2lIUUZ4eHRDdUFnZFd0N3p1VXRDWmZZOEdZd3BYU0ZJNzdGUnptSXlDYXQ2Q2lpNmxOSHRsLXdlUUVuQlduQzBj?oc=5",
+   "ts": "2026-12-05T00:09:20+00:00"
+  },
+  {
+   "cat": "oil",
+   "title": "需求担忧盖过霍尔木兹风险 油价下挫",
+   "brief": "需求担忧压过霍尔木兹海峡地缘风险，国际油价大幅下挫。",
+   "chain": "需求担忧主导→油价下行→莫桑比克LNG项目经济性与东非油气收入承压",
+   "impact": 8,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Prices-Tumble-as-Demand-Fears-Overshadow-Hormuz-Risks.html",
+   "ts": "Fri, 04 Dec 2026 10:44:00 -0600"
+  },
+  {
+   "cat": "tech",
+   "title": "台积电亚利桑那追加1000亿美元芯片投资",
+   "brief": "台积电在特朗普讲话前宣布向亚利桑那州芯片制造追加1000亿美元投资。",
+   "chain": "台积电扩产美国产能→强化AI芯片供应链、利好设备与算力需求→映射A股半导体设备/算力链",
+   "impact": 8,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+   "ts": "Fri, 04 Dec 2026 22:03:36 GMT"
+  },
+  {
+   "cat": "ai",
+   "title": "OpenAI营收目标担忧拖累纳指期货",
+   "brief": "市场对OpenAI营收目标的担忧升温，纳指期货承压，AI板块估值受拷问。",
+   "chain": "OpenAI增长预期降温→美股AI龙头估值承压→A股算力链情绪与光模块/服务器链受拖累",
+   "impact": 8,
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html",
+   "ts": "Fri, 04 Dec 2026 15:19:13 GMT"
+  },
+  {
+   "cat": "ai",
+   "title": "英伟达延迟10-Q 调查前销售主管",
+   "brief": "英伟达延迟提交10-Q财报，并调查前销售主管与客户的关系，治理风险引发关注。",
+   "chain": "英伟达财报延迟+治理调查→美股AI核心标的波动加大→A股算力链跟随震荡",
+   "impact": 7,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+   "ts": "Sat, 05 Dec 2026 00:09:30 GMT"
+  },
+  {
+   "cat": "tech",
+   "title": "黄仁勋将于12月10日出席众议院闭门听证",
+   "brief": "美国众议院情报委员会称黄仁勋将于12月10日就相关议题出席闭门听证。",
+   "chain": "芯片出口管制听证→影响英伟达对华销售预期→映射A股国产算力替代链",
+   "impact": 7,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+   "ts": "Fri, 04 Dec 2026 22:49:55 GMT"
+  },
+  {
+   "cat": "tech",
+   "title": "参议员称黄仁勋对华过于亲近",
+   "brief": "参议员克拉默批评英伟达CEO黄仁勋对华立场过于亲近，芯片出口政策争议升温。",
+   "chain": "对华芯片政策争议→英伟达中国业务不确定性上升→A股国产算力链受益预期",
+   "impact": 6,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+   "ts": "Fri, 04 Dec 2026 13:39:52 GMT"
   },
   {
    "cat": "macro",
    "title": "政府停摆威胁或扰乱假日出行",
-   "brief": "若政府停摆，超半数有假日出行计划的美国人称将改变或取消行程，消费与航空链承压。",
-   "chain": "停摆风险→财政与消费预期扰动、避险情绪升温→美股消费/航空承压→A股内需与出行链情绪偏谨慎",
+   "brief": "政府停摆风险上升，超半数有假日出行计划的美国人称将改变或取消行程。",
+   "chain": "停摆风险→财政不确定性压制消费与风险偏好→美股承压、A股算力链情绪偏谨慎",
    "impact": 6,
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
@@ -32,79 +102,59 @@
   },
   {
    "cat": "macro",
-   "title": "先锋推含私募资产的目标日期基金",
-   "brief": "先锋与黑石合作开发面向401(k)的含私募资产目标日期投资，拓宽退休资金配置边界。",
-   "chain": "退休资金入私募→长期资金风险偏好与资产配置结构变化→美股资管/另类资产受益→A股长钱入市预期",
-   "impact": 4,
+   "title": "先锋集团开发含私募资产的401(k)目标日期基金",
+   "brief": "先锋集团联手黑石开发含私募资产的目标日期基金，面向401(k)储蓄者。",
+   "chain": "私募资产进入退休账户→长期资金配置结构变化→利好另类资管、对美股估值中性偏多",
+   "impact": 5,
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/04/vanguard-target-date-funds-private-equity-401k.html",
    "ts": "2026-12-04T17:36:40+00:00"
   },
   {
    "cat": "geo",
-   "title": "伊朗总统称愿与美国对话",
-   "brief": "伊朗总统表态伊朗准备好与美国对话，巴基斯坦总理另提议在伊斯兰堡主办美伊会谈。",
-   "chain": "美伊外交缓和信号→中东风险溢价回落→美股能源与防务板块降温→A股风险偏好边际改善",
-   "impact": 7,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMlVHUWZBQXhDTEttTXJJRUY5N050QnJaN3NEZXhKYVFjMUItSll1alo0MGRxQ25meG11R0ZycWlTRmJIVEhHX2paanZ0R2ljTnZONXk5OGFaVldmNXRoRWROSDBpa0VZbU5FR2lIUUZ4eHRDdUFnZFd0N3p1VXRDWmZZOEdZd3BYU0ZJNzdGUnptSXlDYXQ2Q2lpNmxOSHRsLXdlUUVuQlduQzBj?oc=5",
-   "ts": "2026-12-04T17:17:57+00:00"
-  },
-  {
-   "cat": "geo",
-   "title": "阿曼走私湾成伊朗袭船前线",
-   "brief": "阿曼一处走私者海湾成为伊朗打击航运的前沿地带，地区海上安全风险持续发酵。",
-   "chain": "海上袭扰升级→霍尔木兹航运风险溢价→美股能源与航运波动→A股油运/军工情绪扰动",
+   "title": "沙特称击落胡塞武装射向利雅得的弹道导弹",
+   "brief": "沙特表示摧毁了也门胡塞武装向利雅得地区发射的弹道导弹，红海局势紧张。",
+   "chain": "红海/也门冲突升温→中东航运与油价风险溢价→东非油气运输安全关注上升",
    "impact": 6,
    "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcUw1cHVNQVRLTlRtUGtuelFvYXd1ZnNsT0FkeExXWTFCVllDUmdSa0VwY3RhRkZOejNvZUtQeUZqLXd0dkVrYi1ISVlHSF8zQ1E4RXNkM3NyLVgwZXBmWXJ0MTFJcV9zSWR0WS1IQ3c3bkJIQlQwTnVkQUV2VDU1WVhZQmp1UFhacFZ5REFmRFR6ekdiaHFkOUVZeEhfNXZHU1k3TGxRNXZtTkxCMGZpOVNjSlRFc185d3c?oc=5",
-   "ts": "2026-12-04T12:22:02+00:00"
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX3F2LThWR2FYcXNKTjZlUVBXMUUxVjhURktGV0JDMEJKMUhwejF1ckVhZXFzU0FnaU9WQ19sY2RnWTdwYW1EMUpfNXE0TWROWXpQZURfT21wTU8xVzh3VEQ2eXNSb3M4ZkpyZ1daNkxYandWWHVDWFNfTUdHSTg0aXdrV29zNnZnQmJHWHI1MDZKZWhBVnRISmxzejd4OWljNDhUOVRyYlQ4cFZCM2xQYzV6WkY4T0RNb3dBcUJGbmxzdkIzV0VHaQ?oc=5",
+   "ts": "2026-12-04T23:00:32+00:00"
   },
   {
    "cat": "geo",
-   "title": "乌盟友拟制裁俄燃料运输",
-   "brief": "乌克兰盟友正权衡制裁以扰乱对俄燃料运输，进一步收紧俄能源出口通道。",
-   "chain": "制裁俄燃料→俄油出口受阻、油价获支撑→美股能源股偏强→A股油气与油运链受益",
-   "impact": 6,
+   "title": "以军称在叙南部击毙六名武装分子",
+   "brief": "以色列军方称在叙利亚南部击毙六名武装嫌疑人，中东多线冲突延续。",
+   "chain": "以叙冲突延续→中东地缘风险溢价→油价与美股风险偏好边际扰动",
+   "impact": 5,
    "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMXZJbm1oTW5qcGtHRlpHRHc0WnBqNmFSZDViOVZILU5aYk1TZENxeU04VVBLTFV0UW9uWEhydGZrVklKRm9seUlVZVRoYUxpUUo3X3BGSEdQbmdyWEQxUVJ3aHhOaUZEblhOMGVqbXJWVk5pbFNIdWo4SlFnbWRvVDdPNEdLLTU2ODFsTFdqQ1BIRFNHT0ZKNkVfYTJDcmRq?oc=5",
-   "ts": "2026-12-04T14:40:07+00:00"
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTEwxcExUQ0V6NHI4ZDEtaGpfUE9hX3hNXzRvaHNXRzdZX011VnpzUExpVEZBRTVDeTY5dGplTXM3QVgwQVRvckxEVDBwSkM0QkRPRjJ3X0RjTi00dU0yRTZVYlBqOERJZDNsZ01VT0sxemdjeXFxdm5nLUFkZVNlVGkxQnFIcm1xWWlIYmhONFJoQTVLR19oS21pR1VqYllRNTZPcU9QaGNWZkVjR3phX3BreUVNQQ?oc=5",
+   "ts": "2026-12-04T17:56:18+00:00"
   },
   {
    "cat": "geo",
-   "title": "北约就击落俄导弹分歧",
-   "brief": "北约内部对是否在乌克兰上空击落俄罗斯导弹存在分歧，俄乌局势外溢风险受关注。",
-   "chain": "北约分歧→俄乌冲突升级不确定性→美股防务走强、风险偏好受压→A股军工情绪升温",
+   "title": "武装分子袭击巴基斯坦金矿 劫持外国人质",
+   "brief": "武装分子袭击巴基斯坦巴里克金矿并劫持外国人质，安全局势恶化。",
+   "chain": "巴基斯坦安全事件→避险情绪与黄金买盘→美股风险偏好边际承压",
+   "impact": 5,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5",
+   "ts": "2026-12-05T01:45:44+00:00"
+  },
+  {
+   "cat": "oil",
+   "title": "美国油气钻机数持续低迷",
+   "brief": "美国石油与天然气钻机数量仍陷停滞，页岩供应扩张动能不足。",
+   "chain": "钻机数低迷→美国原油供给弹性受限→中期对油价构成支撑，利好东非油气开发预期",
    "impact": 5,
    "source": "OilPrice",
-   "url": "https://oilprice.com/Geopolitics/Europe/NATO-Divided-Over-Shooting-Down-Russian-Missiles-Over-Ukraine.html",
-   "ts": "Fri, 04 Dec 2026 09:00:00 -0600"
-  },
-  {
-   "cat": "oil",
-   "title": "需求担忧压过霍尔木兹风险 油价下挫",
-   "brief": "需求担忧盖过霍尔木兹地缘风险，国际油价大幅回落，市场聚焦供需基本面。",
-   "chain": "需求担忧主导→Brent/WTI走弱→莫桑比克油气售价与项目经济性承压，东非LNG长约谈判议价偏弱",
-   "impact": 8,
-   "source": "OilPrice",
-   "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Prices-Tumble-as-Demand-Fears-Overshadow-Hormuz-Risks.html",
-   "ts": "Fri, 04 Dec 2026 10:44:00 -0600"
-  },
-  {
-   "cat": "oil",
-   "title": "分析师：明年油价或跌至60美元",
-   "brief": "美国产量创纪录、南美能源复苏、OPEC增产及非OPEC供应共同施压，油价明年或探60美元。",
-   "chain": "供应过剩预期→油价中期下行→莫桑比克油气收入与Cabo Delgado项目回报承压，需锁定长协对冲",
-   "impact": 7,
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/04/brian-sullivan-why-oil-could-fall-to-60-a-barrel-next-year.html",
-   "ts": "2026-12-04T15:15:11+00:00"
+   "url": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Gas-Rig-Count-Still-Stuck-in-the-Mud.html",
+   "ts": "Fri, 04 Dec 2026 12:32:00 -0600"
   },
   {
    "cat": "oil",
    "title": "英国最大未开发油田再遇延期",
-   "brief": "英国最大未开发油田面临新一轮延期，欧洲上游开发进度与供应预期受影响。",
-   "chain": "上游开发延期→中期供应收紧预期→对油价形成边际支撑→莫桑比克项目可借势争取FID窗口",
+   "brief": "英国最大未开发油田项目面临新一轮延期，欧洲油气开发进度受阻。",
+   "chain": "欧洲油田开发延期→非OPEC供给增量放缓→中期油价支撑，对莫桑比克气田开发参照偏多",
    "impact": 4,
    "source": "OilPrice",
    "url": "https://oilprice.com/Energy/Energy-General/Britains-Biggest-Undeveloped-Oilfield-Faces-Fresh-Delays.html",
@@ -112,83 +162,53 @@
   },
   {
    "cat": "gas",
-   "title": "美国油气钻机数持续低迷",
-   "brief": "美国石油与天然气钻机数仍陷低谷，上游活动疲弱影响未来产量与气源供应预期。",
-   "chain": "钻机低迷→美国天然气产量增速放缓→Henry Hub气价获支撑→莫桑比克LNG对欧亚出口议价空间改善",
-   "impact": 5,
-   "source": "OilPrice",
-   "url": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Gas-Rig-Count-Still-Stuck-in-the-Mud.html",
-   "ts": "Fri, 04 Dec 2026 12:32:00 -0600"
+   "title": "中国碳排放全球最高 亦是最大绿色技术出口国",
+   "brief": "中国碳排放居全球之首，同时以压倒性优势成为全球最大绿色技术出口国。",
+   "chain": "绿能出口扩张→长期压制化石能源需求预期→对东非LNG长期需求前景构成结构性压力",
+   "impact": 4,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
+   "ts": "Sat, 05 Dec 2026 06:00:01 GMT"
   },
   {
    "cat": "tech",
-   "title": "台积电亚利桑那追加1000亿美元",
-   "brief": "台积电在特朗普讲话前宣布向亚利桑那芯片制造扩建追加1000亿美元投资。",
-   "chain": "台积电扩产→美国本土先进制程产能提升→美股半导体设备/材料受益→A股半导体设备与封测链映射",
-   "impact": 8,
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
-   "ts": "Fri, 04 Dec 2026 21:08:17 GMT"
+   "title": "印度香料航空因现金紧张停飞六天",
+   "brief": "印度香料航空因资金紧张暂停定期航班六天，航空业现金流压力显现。",
+   "chain": "航司停飞→航空燃油需求短期走弱→对油价需求端边际偏空",
+   "impact": 3,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNck9YWlRrazFDWURFMThhZklwTzR5bDdpVE5XQkdwalRYY2NKMTZOYklpbnRFUzhxYmF4aFdDakpXMHVhbWFERHRPUTlSSnRtNjFocG4tU0wxcWpLMGhGUmxaSTZCdjR6RkhTZ2xpelRnc0kwOERrV2lBYlhFTjJ1cVIxNzdOMjdhQjhrb1JzbFhXU01HcWtib0tiVU1mN2ZXNDF2bWJiUzltRzkxcFJVZno5ME5lQl9tUnBUTjZmNA?oc=5",
+   "ts": "2026-12-04T16:42:19+00:00"
   },
   {
-   "cat": "tech",
-   "title": "参议员称黄仁勋对华过于亲近",
-   "brief": "参议员克拉默指英伟达CEO黄仁勋对华“过于亲近”，芯片出口管制争议升温。",
-   "chain": "对华管制争议→英伟达中国业务不确定性→美股AI芯片承压→A股国产算力替代链情绪受益",
-   "impact": 7,
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
-   "ts": "Fri, 04 Dec 2026 13:39:52 GMT"
-  },
-  {
-   "cat": "tech",
-   "title": "特朗普称黄仁勋证词无犯罪",
-   "brief": "特朗普称在黄仁勋国会证词中“未见犯罪”，并希望国会尽快结束听证。",
-   "chain": "政治表态缓和→英伟达监管压力边际缓解→美股AI芯片情绪修复→A股算力链联动回暖",
-   "impact": 6,
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
-   "ts": "Fri, 04 Dec 2026 16:50:00 GMT"
-  },
-  {
-   "cat": "tech",
-   "title": "黄仁勋再离任英伟达传闻升温",
-   "brief": "黄仁勋国会作证后，市场对其再度离开英伟达的猜测升温，管理层稳定性受关注。",
-   "chain": "管理层不确定性→英伟达治理风险溢价→美股AI龙头波动→A股算力链情绪扰动",
-   "impact": 5,
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-   "ts": "Fri, 04 Dec 2026 20:45:30 GMT"
+   "cat": "macro",
+   "title": "CFTC敲定预测市场事件合约审查规则",
+   "brief": "美国CFTC敲定预测市场事件合约的审查框架，涵盖体育等合约类别。",
+   "chain": "预测市场监管框架落地→事件合约合规化→对美股金融科技与博彩板块偏中性",
+   "impact": 3,
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/cftc-prediction-market-event-contract-rule.html",
+   "ts": "2026-12-04T20:42:26+00:00"
   },
   {
    "cat": "ai",
-   "title": "OpenAI收入目标担忧拖累纳指期货",
-   "brief": "市场对OpenAI收入目标的担忧发酵，纳指期货承压，AI板块估值遭重新审视。",
-   "chain": "AI变现疑虑→美股AI成长股杀估值→A股算力/光模块链情绪承压",
-   "impact": 9,
-   "source": "CNBC Tech",
-   "url": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html",
-   "ts": "Fri, 04 Dec 2026 15:19:13 GMT"
-  },
-  {
-   "cat": "ai",
-   "title": "OpenAI告知员工须承受上市公司压力",
-   "brief": "OpenAI告知员工须“直面”成为上市公司所面临的压力，指向其治理与资本化路径。",
-   "chain": "OpenAI上市化预期→AI龙头资本结构与透明度变化→美股AI板块估值锚重塑→A股AI应用链情绪联动",
-   "impact": 6,
+   "title": "OpenAI告知员工须适应上市公司压力",
+   "brief": "OpenAI向员工表示必须“直面作为上市公司的压力”，IPO与治理预期升温。",
+   "chain": "OpenAI上市预期升温→AI一级市场估值锚变化→A股算力链情绪联动",
+   "impact": 5,
    "source": "CNBC World",
    "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
    "ts": "Fri, 04 Dec 2026 20:51:32 GMT"
   },
   {
-   "cat": "ai",
-   "title": "商界警告AI热潮或落下黑人群体",
-   "brief": "商界领袖警告AI繁荣可能使黑人群体落后，AI红利分配与治理议题升温。",
-   "chain": "AI公平性议题→监管与社会压力上升→美股AI企业合规成本预期→A股AI治理概念受关注",
-   "impact": 4,
-   "source": "CNBC Tech",
-   "url": "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html",
-   "ts": "Fri, 04 Dec 2026 21:24:04 GMT"
+   "cat": "geo",
+   "title": "巴基斯坦总理提议主办美伊会谈",
+   "brief": "巴基斯坦总理提出在伊斯兰堡主办伊朗与美国谈判，斡旋外交推进。",
+   "chain": "美伊斡旋推进→地缘溢价回落→油价与美股风险偏好边际改善",
+   "impact": 5,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONk9RakYwcUNZdXdYMlVKUmhiVV9WWnBxelVYX09qYllrRkFwcGZLZVh4LXJEZG04TnBPcmg2SGNLX2xnSUxuQ2IxYmpKLXNSMWQza3plOEN0dUZ5TGM5RGpwanBGWTF1X2VfY0QzOTRSQXZkRWpJTXBpSG50YzlFNmdZenE2WmRZQWlIbzZEZk4ycDA5c3NUTzI2ejZSMzRLc0pfSw?oc=5",
+   "ts": "2026-12-04T15:32:51+00:00"
   }
  ]
 }
