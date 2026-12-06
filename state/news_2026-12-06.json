@@ -1,10 +1,10 @@
 {
  "asof": "2026-12-06",
  "generated_by": "deepseek-chat",
- "generated_at": "2026-12-06T15:22+08:00",
+ "generated_at": "2026-12-06T17:29+08:00",
  "guard": {
   "url_dups_dropped": 0,
-  "cross_day_suppressed": 12,
+  "cross_day_suppressed": 11,
   "cluster_label": "",
   "cluster_dropped": [],
   "backfilled": 0
@@ -12,139 +12,29 @@
  "items": [
   {
    "cat": "geo",
-   "title": "富查伊拉外海油轮遭不明弹体袭击",
-   "brief": "英国UKMTO称阿联酋富查伊拉附近一油轮被不明弹体击中，霍尔木兹咽喉航运风险再起。",
-   "chain": "霍尔木兹航运风险→原油风险溢价与航运保费上行→美股能源板块波动→A股油气与航运链情绪",
+   "title": "富查伊拉外海油轮遭不明弹体击中",
+   "brief": "英国海事贸易组织称，一艘油轮在阿联酋富查伊拉附近海域遭不明弹体击中，霍尔木兹外围航运风险再度升温。",
+   "chain": "霍尔木兹外围航运受扰→原油风险溢价与航运保费上行→美股能源板块波动，映射A股油运与油气链情绪",
    "impact": 8,
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVkp6YUloV2poc0JUSW5KallveHFzMk5ZRS1TTkVPVThTbDdhaHJzSzliNnQ1ajdFWE9XQ0ZON0xUV0ZfdFFnWlpTd1FqYXRVRzEzMVAxME8wUnRTVDhxajJ6X25WZGdNelF4azVEdFE2dGVTLThkaDFoRmpMcmNjaC1wUXUxbHQ1bkFzcks3cFpsNksyUGNSRkJoNnFmaFlRUDZPMnFyZUx1WG4zVlVHMWtDcmZseGtCTGJlWVVPalo?oc=5",
    "ts": "2026-12-05T12:26:28+00:00"
   },
   {
-   "cat": "oil",
-   "title": "美官员称卢克石油交易或带来35亿美元",
-   "brief": "特朗普政府官员称一笔围绕卢克石油的特殊交易可为美国带来约35亿美元收益，细节未明。",
-   "chain": "俄油资产处置→俄油出口流向与油价预期扰动→莫桑比克东非油气资产估值参照",
-   "impact": 6,
-   "source": "OilPrice",
-   "url": "https://oilprice.com/Energy/Energy-General/Trump-Officials-Claim-US-Could-Get-35B-from-Bizarre-Lukoil-Deal.html",
-   "ts": "Sat, 05 Dec 2026 16:00:00 -0600"
-  },
-  {
-   "cat": "gas",
-   "title": "俄逼近第二条对华输气通道",
-   "brief": "欧洲市场关闭背景下，俄罗斯接近打通第二条对华天然气路线，全球气流向东移。",
-   "chain": "俄气东输扩容→TTF与亚洲LNG价差重构→东非LNG对亚洲买家的竞争压力上升",
+   "cat": "geo",
+   "title": "伊朗称美军F-16坠毁系友军误击",
+   "brief": "伊朗军方将美军F-16坠毁归因于友军误击，Mehr通讯社撤回“伊朗击落”说法，美伊紧张态势持续。",
+   "chain": "美伊军事摩擦延续→中东风险溢价支撑油价、压制风险偏好→美股承压，A股算力链情绪受抑",
    "impact": 7,
-   "source": "OilPrice",
-   "url": "https://oilprice.com/Energy/Natural-Gas/Russia-Nears-a-Second-Gas-Route-to-China-as-Europe-Closes-Its-Market.html",
-   "ts": "Sat, 05 Dec 2026 18:00:00 -0600"
-  },
-  {
-   "cat": "gas",
-   "title": "伊朗备战断电与天然气短缺之冬",
-   "brief": "伊朗面临冬季断电与天然气短缺，国内供需紧张或影响其出口与区域气价。",
-   "chain": "伊朗气源收紧→中东LNG/管道气供应预期偏紧→东非气源议价空间边际改善",
-   "impact": 5,
-   "source": "OilPrice",
-   "url": "https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html",
-   "ts": "Sat, 05 Dec 2026 14:00:00 -0600"
-  },
-  {
-   "cat": "macro",
-   "title": "特朗普签署加速能源项目审批法案",
-   "brief": "特朗普签署法律加快能源项目审批，涉及发电与输配等环节，对消费者与企业成本影响待观察。",
-   "chain": "审批提速→美国电力与能源资本开支预期上升→美股电力设备/公用事业→A股电网设备链",
-   "impact": 6,
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-   "ts": "Sat, 05 Dec 2026 16:58:33 GMT"
-  },
-  {
-   "cat": "macro",
-   "title": "印度央行调查：家庭通胀压力上升",
-   "brief": "印度央行调查显示家庭对物价上涨的预期升温，当前消费情绪仍稳健。",
-   "chain": "印度通胀预期升温→央行降息空间受限→新兴市场风险偏好与外资流向→A股外资敏感板块",
-   "impact": 4,
-   "source": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-04/indian-households-see-price-pressures-rising-rbi-survey-finds",
-   "ts": "2026-12-05T05:29:06+00:00"
-  },
-  {
-   "cat": "macro",
-   "title": "比特币跌破4.1万美元，一月腰斩",
-   "brief": "受AI加密担忧影响，比特币一个月内价格腰斩至4.1万美元下方，风险资产情绪承压。",
-   "chain": "加密资产急跌→风险偏好收缩→美股高贝塔成长股承压→A股算力链情绪受抑",
-   "impact": 6,
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
-   "ts": "Sat, 05 Dec 2026 15:23:35 GMT"
-  },
-  {
-   "cat": "tech",
-   "title": "英伟达因OpenAI担忧与10-Q延迟下挫",
-   "brief": "英伟达股价周五一度跌9.3%至136.51美元，OpenAI相关担忧与10-Q延迟加剧焦虑。",
-   "chain": "英伟达财报披露延迟→美股AI硬件龙头估值承压→A股算力链（光模块/服务器）情绪传导",
-   "impact": 9,
-   "source": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-slides-after-openai-fears-slow-10-q-weigh-on-investors",
-   "ts": "2026-12-05T05:56:45+00:00"
-  },
-  {
-   "cat": "tech",
-   "title": "网络安全股走强，英伟达续跌",
-   "brief": "网络安全板块延续涨势，英伟达再遭抛压，Salesforce业绩不及预期。",
-   "chain": "资金从AI硬件转向网络安全→美股科技内部轮动→A股网络安全与信创链相对受益",
-   "impact": 6,
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
-   "ts": "2026-12-05T19:16:29+00:00"
-  },
-  {
-   "cat": "tech",
-   "title": "美对华管制重塑英伟达芯片市场",
-   "brief": "美国对华出口管制持续重塑英伟达芯片的市场格局与销售结构（事件已发酵数日）。",
-   "chain": "对华芯片管制→英伟达中国收入预期下修→美股半导体承压→A股国产算力替代链受益",
-   "impact": 7,
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html",
-   "ts": "Thu, 03 Dec 2026 14:48:20 GMT"
-  },
-  {
-   "cat": "ai",
-   "title": "黄仁勋国会受挫令开源AI开发者不安",
-   "brief": "英伟达CEO黄仁勋在华盛顿遭遇质询，开源AI社区对其处境与政策走向感到担忧。",
-   "chain": "AI龙头监管风险升温→美股AI叙事与估值波动→A股开源模型与算力链情绪",
-   "impact": 7,
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
-   "ts": "2026-12-05T12:00:01+00:00"
-  },
-  {
-   "cat": "ai",
-   "title": "黄仁勋称记不清Megaspeed关键细节",
-   "brief": "闭门听证记录显示，黄仁勋向众议院议员表示无法回忆Megaspeed相关关键细节。",
-   "chain": "AI芯片流向审查升级→英伟达合规风险→美股AI硬件承压→A股算力链风险偏好",
-   "impact": 7,
-   "source": "CNBC Tech",
-   "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
-   "ts": "Sat, 05 Dec 2026 13:52:30 GMT"
-  },
-  {
-   "cat": "ai",
-   "title": "AI会议记录工具普及，法律风险上升",
-   "brief": "Otter、Zoom、Granola等AI记录工具在企业普及，同意与隐私等法律风险随之增加。",
-   "chain": "AI办公落地加速→企业软件合规需求上升→美股SaaS分化→A股AI应用与合规链",
-   "impact": 4,
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html",
-   "ts": "2026-12-05T14:00:01+00:00"
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaHhYU2NwVE90SDg5M2owU3EtRmRjZkhEaTVIc1JRQXlzNjhVa3AySVJuU1Y2WFNBRW9NODU0cFZKZEQ2cHY2MHJvWVhlRldXSE1wY0NOR253YzZXeG03ejlxSVpqZ1JkQ04tbEMtZkM2QXIwRFgzUjNZV1ZVa1VIM0J0dWpXa3MwbWxaM0tWbHdUeVF3MU9FYVhEZ3U1VnlTSmY2cWZnbllUTnAtdUJBeEZUU2JUTVVZRE03LTlDaE83OFNKWEoxYlQ5d1RLVldWTDUw?oc=5",
+   "ts": "2026-12-05T09:10:26+00:00"
   },
   {
    "cat": "geo",
    "title": "英军情六处警告AI风险与俄冲突",
-   "brief": "英国军情六处负责人警告AI带来的危险，并称与俄罗斯的冲突并非不可避免。",
-   "chain": "大国情报博弈与AI军备→地缘风险溢价→美股防务与网络安全→A股安全可控链",
+   "brief": "英国军情六处负责人警告AI带来安全风险，并称与俄罗斯的冲突并非“不可避免”，释放缓和与警惕并存信号。",
+   "chain": "大国情报博弈与AI安全议题→美股防务与网络安全板块受关注→映射A股网络安全与信创链",
    "impact": 5,
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
@@ -153,32 +43,122 @@
   {
    "cat": "geo",
    "title": "真主党领导人誓言再抗议黎政府",
-   "brief": "真主党领导人誓言继续针对黎巴嫩政府发起抗议，黎国内局势趋紧。",
-   "chain": "黎巴嫩政局动荡→中东风险溢价→油价与避险资产波动→A股能源与黄金链情绪",
+   "brief": "真主党领导人誓言发动更多针对黎巴嫩政府的抗议，黎国内政治紧张加剧，中东局势再添变数。",
+   "chain": "黎巴嫩政局动荡→中东地缘风险溢价抬升→美股风险偏好受压，A股情绪面偏谨慎",
    "impact": 4,
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTk9GS1IyVll2VHBTeUUwT282eHVnRHpWVzNjV2dEZUJSUzZxeDhMYVRQTUl0eWZUZlhwc2djTkFmSUNyZnJINDNnNkNxRFFhc29SNjdTV1Y1cE5JM1ZhV0lraDBONXJIWnl0a3g1N1VSMjVLdEc1dWI5X0d0d1ZCNVc5UlV3QXBEcVVxRGN2cTFndE9SdmNYWV9UYkdYOS1KQ1l0V3duVnRoUGdhb3RKaWI2T3hUck0?oc=5",
    "ts": "2026-12-05T19:36:54+00:00"
   },
   {
-   "cat": "geo",
-   "title": "卡塔尔埃米尔与特朗普谈地区外交",
-   "brief": "卡塔尔埃米尔与特朗普讨论地区外交、海上安全与加沙问题。",
-   "chain": "海湾外交斡旋→中东海上安全预期→油价风险溢价边际变化→东非航运与能源经营环境",
+   "cat": "macro",
+   "title": "印度央行调查：家庭通胀预期升温",
+   "brief": "印度央行调查显示家庭对物价上涨的预期增强，当前消费情绪仍稳健但通胀担忧抬头。",
+   "chain": "印度通胀预期升温→新兴市场利率与汇率承压→美股影响有限，映射A股出口与新兴市场链情绪",
    "impact": 4,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNXlzRzZhRzZLMWE4d0JfTnZuTHdwT1NkY25aQlVaOV9HRGFHMHBWbnBZb0tsTTR4N2xGR2EzUF9sMFh1Y0JRX2lTMktLN1RsSGpBWU91YkdkOHBKVUptNEpMVkdOQmlCcWU5VnRqektyVnFPN2JlbFJkalExa08tcjBhbGpaRFkzNWwzMXluckVvYkJCVTB5Y3p6bE56cC02WmNoZkpMYUplRllGSUl3R3oxZFpBcUpLOHFQTDRn?oc=5",
-   "ts": "2026-12-04T20:39:26+00:00"
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/indian-households-see-price-pressures-rising-rbi-survey-finds",
+   "ts": "2026-12-05T05:29:06+00:00"
   },
   {
-   "cat": "geo",
-   "title": "特朗普称不认为普京将出席G20",
-   "brief": "特朗普表示不认为普京会出席G20峰会，俄西互动前景仍不明朗。",
-   "chain": "俄西接触受限→制裁与能源格局延续→油价与欧洲气价→东非LNG竞争格局",
+   "cat": "oil",
+   "title": "特朗普官员称Lukoil交易或带来35亿美元",
+   "brief": "特朗普政府官员称一项与Lukoil相关的“奇特”交易或为美国带来35亿美元收益，涉及制裁资产处置。",
+   "chain": "俄油资产制裁处置→影响俄油出口与全球供应预期→油价短期偏空，对莫桑比克油气经营影响中性",
+   "impact": 5,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Energy/Energy-General/Trump-Officials-Claim-US-Could-Get-35B-from-Bizarre-Lukoil-Deal.html",
+   "ts": "Sat, 05 Dec 2026 16:00:00 -0600"
+  },
+  {
+   "cat": "oil",
+   "title": "伊朗备战断电与天然气短缺之冬",
+   "brief": "伊朗正为冬季断电和天然气短缺做准备，国内能源供应紧张或影响其出口与地区气源格局。",
+   "chain": "伊朗气源紧张→中东LNG/管道气供应预期收紧→气价获支撑，对东非LNG项目竞争格局偏中性",
    "impact": 4,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTmJRcG1NM051UGxJaEhTYnJDYnpFXzctWWdJWlNFa2U3VlAxS0tKV0ljaE9FeFpXTUczNndaVnRYVkFJU1ZhMVVsU3hSNDVPSXRETEJMb3BldXdkNzlucENBS3V6TFVBYkxReWpMcDh2clZSYWwzSTlkNjBfVGl3amhiSWNQNlppaVgxU0JsNjB5THZYZ2lEUlhtVDBCZ3Zl?oc=5",
-   "ts": "2026-12-04T21:56:30+00:00"
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html",
+   "ts": "Sat, 05 Dec 2026 14:00:00 -0600"
+  },
+  {
+   "cat": "gas",
+   "title": "俄逼近对华第二条天然气通道",
+   "brief": "随欧洲市场关闭，俄罗斯接近打通对华第二条天然气路线，全球气源流向加速东移。",
+   "chain": "俄气东输扩容→欧洲TTF与亚洲LNG价差重塑→对莫桑比克LNG长期议价与东非项目竞争加剧",
+   "impact": 6,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Energy/Natural-Gas/Russia-Nears-a-Second-Gas-Route-to-China-as-Europe-Closes-Its-Market.html",
+   "ts": "Sat, 05 Dec 2026 18:00:00 -0600"
+  },
+  {
+   "cat": "tech",
+   "title": "英伟达因OpenAI担忧与10-Q延迟下挫",
+   "brief": "受OpenAI相关担忧及10-Q延迟拖累，英伟达股价周五一度跌9.3%至136.51美元，创盘中最大跌幅。",
+   "chain": "英伟达财报披露延迟+AI需求疑虑→美股AI硬件估值承压→映射A股算力链（光模块/服务器）情绪",
+   "impact": 8,
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-slides-after-openai-fears-slow-10-q-weigh-on-investors",
+   "ts": "2026-12-05T05:56:45+00:00"
+  },
+  {
+   "cat": "tech",
+   "title": "黄仁勋向众议院称记不清Megaspeed细节",
+   "brief": "闭门听证记录显示，黄仁勋向众议院表示无法回忆Megaspeed相关关键细节，监管审查升温。",
+   "chain": "英伟达合规审查升温→美股AI芯片龙头风险溢价上升→映射A股算力链与国产替代情绪",
+   "impact": 7,
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+   "ts": "Sat, 05 Dec 2026 13:52:30 GMT"
+  },
+  {
+   "cat": "tech",
+   "title": "网络安全股走高、英伟达下挫、Salesforce失色",
+   "brief": "网络安全板块延续涨势，英伟达再遭抛压，Salesforce业绩未达预期，科技股分化明显。",
+   "chain": "科技股内部分化→资金从AI硬件转向网络安全/软件→映射A股网络安全与信创链相对占优",
+   "impact": 6,
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
+   "ts": "2026-12-05T19:16:29+00:00"
+  },
+  {
+   "cat": "tech",
+   "title": "美对华打压重塑英伟达芯片市场",
+   "brief": "美国对华管制持续重塑英伟达芯片的市场格局，出口限制改变其产品流向与收入结构。",
+   "chain": "对华芯片管制→英伟达中国收入受限→映射A股国产算力芯片替代链加速",
+   "impact": 6,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html",
+   "ts": "Thu, 03 Dec 2026 14:48:20 GMT"
+  },
+  {
+   "cat": "ai",
+   "title": "黄仁勋风波令开源AI开发者不安",
+   "brief": "英伟达CEO黄仁勋在华盛顿遭遇挫折，其力挺的开源AI社区对此感到担忧，监管氛围趋紧。",
+   "chain": "AI监管与开源政策不确定性→美股AI生态估值波动→映射A股开源模型与算力链情绪",
+   "impact": 6,
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
+   "ts": "2026-12-05T12:00:01+00:00"
+  },
+  {
+   "cat": "ai",
+   "title": "AI会议记录工具普及，法律风险上升",
+   "brief": "Otter、Zoom、Granola等AI记录工具在职场快速普及，同意、隐私与合规法律风险随之上升。",
+   "chain": "AI办公落地加速+合规风险→企业软件需求与监管成本并升→映射A股AI应用与数据合规链",
+   "impact": 4,
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html",
+   "ts": "2026-12-05T14:00:01+00:00"
+  },
+  {
+   "cat": "ai",
+   "title": "AI接手工程基础工作或缓解技能短缺",
+   "brief": "AI正改变工程领域的重复性基础工作，或有助于缓解行业技能短缺问题，落地场景扩展。",
+   "chain": "AI工程落地→企业效率提升预期→美股工业软件受益，映射A股AI+工业链",
+   "impact": 3,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+   "ts": "Sun, 06 Dec 2026 06:00:01 GMT"
   }
  ]
 }
