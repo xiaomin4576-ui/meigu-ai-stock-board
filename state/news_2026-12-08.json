@@ -1,0 +1,154 @@
+{
+ "asof": "2026-12-08",
+ "generated_by": "deepseek-chat",
+ "generated_at": "2026-12-08T04:17+08:00",
+ "guard": {
+  "url_dups_dropped": 0,
+  "cross_day_suppressed": 7,
+  "cluster_label": "",
+  "cluster_dropped": [],
+  "backfilled": 0
+ },
+ "items": [
+  {
+   "cat": "macro",
+   "title": "美股交易所启动23/5交易",
+   "brief": "美国主要交易所开始推行每周5天、每天23小时交易，向近乎连续交易的市场迈进。",
+   "chain": "延长交易时段→美股流动性与波动结构变化→A股算力链跨境交易节奏与情绪联动增强",
+   "impact": 6,
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+   "ts": "Sun, 06 Dec 2026 14:19:33 GMT"
+  },
+  {
+   "cat": "macro",
+   "title": "24/7交易对散户的风险",
+   "brief": "股票交易趋向全天候，分析指散户面临流动性稀薄、价差扩大与冲动交易风险。",
+   "chain": "全天候交易→散户交易成本与风险上升→美股风险偏好结构变化→A股情绪面间接传导",
+   "impact": 4,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
+   "ts": "Mon, 07 Dec 2026 14:51:53 GMT"
+  },
+  {
+   "cat": "geo",
+   "title": "万斯称国会应强化出口管制",
+   "brief": "万斯表示黄仁勋听证会说明国会应加强出口管制，指向对华芯片限制进一步收紧。",
+   "chain": "美强化芯片出口管制→英伟达等对华营收承压、美股半导体分化→A股算力链国产替代逻辑强化",
+   "impact": 8,
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
+   "ts": "Mon, 07 Dec 2026 19:41:33 GMT"
+  },
+  {
+   "cat": "geo",
+   "title": "司法部调查黄仁勋仍在进行",
+   "brief": "总检察长称无证据显示黄仁勋或英伟达犯罪，但调查仍在继续，事件持续发酵。",
+   "chain": "英伟达遭调查→美股AI龙头监管不确定性上升→A股算力链情绪受扰、国产链相对受益",
+   "impact": 6,
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+   "ts": "Sun, 06 Dec 2026 20:23:06 GMT"
+  },
+  {
+   "cat": "oil",
+   "title": "XRG与MidOcean拟联合竞购Santos",
+   "brief": "阿布扎比XRG与阿美支持的MidOcean考虑联合竞购澳洲油气商Santos。",
+   "chain": "油气资产并购升温→反映中东资本看多LNG/天然气长期需求→利好东非LNG项目估值与融资环境",
+   "impact": 5,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Abu-Dhabis-XRG-Aramco-Backed-MidOcean-Weigh-Joint-Bid-for-Santos.html",
+   "ts": "Mon, 07 Dec 2026 12:30:00 -0600"
+  },
+  {
+   "cat": "oil",
+   "title": "中亚谋划里海-阿拉伯海新通道",
+   "brief": "中亚国家寻求打通连接里海与阿拉伯海的新贸易走廊，重塑能源与货运路线。",
+   "chain": "新走廊降低对传统航线依赖→原油与LNG东向运输格局微调→对东非航运枢纽地位影响有限",
+   "impact": 4,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Geopolitics/Asia/Central-Asia-Eyes-New-Trade-Corridor-Linking-the-Caspian-and-Arabian-Seas.html",
+   "ts": "Mon, 07 Dec 2026 13:00:00 -0600"
+  },
+  {
+   "cat": "gas",
+   "title": "卡塔尔LNG新约嵌入特朗普新秩序",
+   "brief": "卡塔尔最新LNG协议被解读为嵌入美国主导的新地缘经济秩序，强化长期气源绑定。",
+   "chain": "卡塔尔锁定长期LNG买家→全球LNG供应格局固化、现货趋紧→东非莫桑比克LNG议价与窗口受挤压",
+   "impact": 6,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Geopolitics/Africa/How-Qatars-Latest-LNG-Deal-Fits-Into-Trumps-New-World-Order.html",
+   "ts": "Mon, 07 Dec 2026 13:00:00 -0600"
+  },
+  {
+   "cat": "tech",
+   "title": "美光成多空激辩的战场股",
+   "brief": "美光股价多空分歧加剧，市场围绕存储周期与AI需求前景展开争论。",
+   "chain": "存储芯片分歧→美股半导体情绪波动→A股存储与算力链跟随震荡",
+   "impact": 5,
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/investingclub/2026/12/07/micron-has-become-a-battleground-stock-whats-dividing-bulls-and-bears.html",
+   "ts": "Mon, 07 Dec 2026 20:05:24 GMT"
+  },
+  {
+   "cat": "tech",
+   "title": "AMD受中国审查但非另一个英伟达",
+   "brief": "AMD因对华业务受审视，分析认为其风险敞口与英伟达不同，冲击相对可控。",
+   "chain": "AMD对华审查→美股芯片板块分化→A股算力链关注国产GPU替代节奏",
+   "impact": 5,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
+   "ts": "Mon, 07 Dec 2026 19:34:51 GMT"
+  },
+  {
+   "cat": "tech",
+   "title": "奔驰员工同意加时不加薪保工厂",
+   "brief": "奔驰员工接受无额外报酬的更长工时以维持德国工厂运转，反映欧洲制造业压力。",
+   "chain": "欧洲车企降本保产→全球汽车产业链利润承压→A股汽车电子与出口链情绪偏弱",
+   "impact": 3,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/07/mercedes-mbg-deal-autos-germany-volkswagen.html",
+   "ts": "Mon, 07 Dec 2026 15:55:38 GMT"
+  },
+  {
+   "cat": "tech",
+   "title": "网络攻击威胁患者敏感数据",
+   "brief": "从药企到试管婴儿诊所，网络攻击使敏感医疗数据面临泄露风险。",
+   "chain": "医疗数据安全事件→美股医疗与网络安全板块分化→A股网络安全链受关注",
+   "impact": 3,
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
+   "ts": "Sun, 06 Dec 2026 06:00:01 GMT"
+  },
+  {
+   "cat": "ai",
+   "title": "英伟达下跌、比特币反弹",
+   "brief": "科技交易波动加剧，英伟达走低，比特币在逼近三年低位后反弹。",
+   "chain": "AI龙头回调→美股AI高久期估值承压→A股算力链情绪跟随降温",
+   "impact": 6,
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/2026/12/07/tech-trade-volatility-nvidia-falls-bitcoin-bounces-after-nearing-three-year-low.html",
+   "ts": "Mon, 07 Dec 2026 11:38:17 GMT"
+  },
+  {
+   "cat": "ai",
+   "title": "比特币反弹破4.8万美元",
+   "brief": "AI实验室缓解加密恐慌后比特币反弹突破4.8万美元，但预计后市震荡。",
+   "chain": "加密情绪修复→风险偏好边际回暖→对A股算力链情绪传导偏中性",
+   "impact": 4,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
+   "ts": "Mon, 07 Dec 2026 07:26:07 GMT"
+  },
+  {
+   "cat": "ai",
+   "title": "马斯克称SpaceX股份或入特朗普账户",
+   "brief": "马斯克表示SpaceX股份可能在一周内进入特朗普账户，涉及新型投资载体。",
+   "chain": "另类资产入市→美股散户资金分流预期→对A股算力链无直接传导",
+   "impact": 3,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html",
+   "ts": "Mon, 07 Dec 2026 13:32:35 GMT"
+  }
+ ]
+}
