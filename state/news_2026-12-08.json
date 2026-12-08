@@ -1,80 +1,80 @@
 {
  "asof": "2026-12-08",
  "generated_by": "deepseek-chat",
- "generated_at": "2026-12-08T04:17+08:00",
+ "generated_at": "2026-12-08T08:33+08:00",
  "guard": {
   "url_dups_dropped": 0,
-  "cross_day_suppressed": 7,
+  "cross_day_suppressed": 9,
   "cluster_label": "",
   "cluster_dropped": [],
   "backfilled": 0
  },
  "items": [
   {
-   "cat": "macro",
-   "title": "美股交易所启动23/5交易",
-   "brief": "美国主要交易所开始推行每周5天、每天23小时交易，向近乎连续交易的市场迈进。",
-   "chain": "延长交易时段→美股流动性与波动结构变化→A股算力链跨境交易节奏与情绪联动增强",
-   "impact": 6,
-   "source": "CNBC Tech",
-   "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
-   "ts": "Sun, 06 Dec 2026 14:19:33 GMT"
-  },
-  {
-   "cat": "macro",
-   "title": "24/7交易对散户的风险",
-   "brief": "股票交易趋向全天候，分析指散户面临流动性稀薄、价差扩大与冲动交易风险。",
-   "chain": "全天候交易→散户交易成本与风险上升→美股风险偏好结构变化→A股情绪面间接传导",
-   "impact": 4,
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
-   "ts": "Mon, 07 Dec 2026 14:51:53 GMT"
+   "cat": "geo",
+   "title": "伊朗称霍尔木兹海峡四艘油轮触雷起火",
+   "brief": "伊朗方面称四艘油轮在霍尔木兹海峡触雷起火，海峡航运安全风险骤升，美伊对峙持续发酵。",
+   "chain": "海峡通行风险上升→油价风险溢价与航运保费抬升→美股能源板块波动、风险偏好承压→A股算力链情绪受抑",
+   "impact": 9,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMTF4Wm9JVnVjMWJ4c3VBWm5UMzduMVpPMUkzRnZsVVRSbHlTTmg2S191cUJ1cXhSWnRXdGlscWxreFluMG1OSnRzWmtuaERRVUJkMzdsRGhCNm9mcjQ5dG9xX09ldGlfLWxfTjIwMlVvT1h5RHl0Zm83cXdoM1ZjTzBHdWpWRjNKbXIwRmtBcV9fMUVwYUhlLWhUdTVVSTY2ZS1DbWtmSQ?oc=5",
+   "ts": "2026-12-07T18:09:03+00:00"
   },
   {
    "cat": "geo",
-   "title": "万斯称国会应强化出口管制",
-   "brief": "万斯表示黄仁勋听证会说明国会应加强出口管制，指向对华芯片限制进一步收紧。",
-   "chain": "美强化芯片出口管制→英伟达等对华营收承压、美股半导体分化→A股算力链国产替代逻辑强化",
+   "title": "万斯称美未与伊朗处于大规模作战",
+   "brief": "美方就霍尔木兹附近击落飞行器表态，称美未与伊朗进入大规模作战，试图为局势降温。",
+   "chain": "美伊冲突降温表态→油价风险溢价回落→美股风险偏好修复→A股算力链情绪边际改善",
+   "impact": 7,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcVBFelBqcDlKaHg3Uk1DaHBnYndfYkZIQnZFTHBqdjE1NTJLazRCNnZ6ZE1kcm1WYlNnR0NsV2ZrSEFTQWVfN0Y3dXlvWDhCT0toV2djN2Z0blpBT3pnSjRQUGdkMU15dWIxWjNZZUpKU2lqWGs0RkprOXVoRlg0OWhBN0xEY2s2bkhjWHZpYm9Db2lDN3RUWVZvSXlvQUpUdU96Z2x0b3A4NGptNjRKWkNlX0VhSmhf?oc=5",
+   "ts": "2026-12-07T19:59:51+00:00"
+  },
+  {
+   "cat": "macro",
+   "title": "美联储加息在即，后续路径更棘手",
+   "brief": "报道称美联储即将加息，真正难点在于加息之后的政策路径与市场沟通。",
+   "chain": "加息预期升温→美股高久期成长股估值分母承压→A股算力链估值情绪受抑",
    "impact": 8,
-   "source": "CNBC Tech",
-   "url": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
-   "ts": "Mon, 07 Dec 2026 19:41:33 GMT"
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+   "ts": "Mon, 07 Dec 2026 20:42:19 GMT"
   },
   {
-   "cat": "geo",
-   "title": "司法部调查黄仁勋仍在进行",
-   "brief": "总检察长称无证据显示黄仁勋或英伟达犯罪，但调查仍在继续，事件持续发酵。",
-   "chain": "英伟达遭调查→美股AI龙头监管不确定性上升→A股算力链情绪受扰、国产链相对受益",
-   "impact": 6,
-   "source": "CNBC Tech",
-   "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
-   "ts": "Sun, 06 Dec 2026 20:23:06 GMT"
-  },
-  {
-   "cat": "oil",
-   "title": "XRG与MidOcean拟联合竞购Santos",
-   "brief": "阿布扎比XRG与阿美支持的MidOcean考虑联合竞购澳洲油气商Santos。",
-   "chain": "油气资产并购升温→反映中东资本看多LNG/天然气长期需求→利好东非LNG项目估值与融资环境",
+   "cat": "macro",
+   "title": "路透民调：特朗普支持率持稳，经济评分微升",
+   "brief": "路透/益普索民调显示特朗普总体支持率持稳，经济议题评分小幅走高。",
+   "chain": "支持率与经济评分企稳→政策不确定性边际下降→美股风险偏好中性偏暖→A股情绪间接受益",
    "impact": 5,
-   "source": "OilPrice",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Abu-Dhabis-XRG-Aramco-Backed-MidOcean-Weigh-Joint-Bid-for-Santos.html",
-   "ts": "Mon, 07 Dec 2026 12:30:00 -0600"
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRmJBTkNmUHE3bFZpbDNZdExwWTE5d2ZjVU11UFJoQ2JyVkxMZmN4TjU3TndPUnlUZjQ0U1RjYUZUTXJ2MTUyV0wwWlFGY0trZV85N1lYMG0wNWk4WVdOXzZpUEVGbTRSRDN4dWZvY19XYnNHdkJIM3JMVHp1ajZ6M3IyY3Y5aGFqdU93UElDU0xudnlKb2Q2R2d0YWZuc2tCSk5BTUpUM2p6QmlzQjlZT3NQVmROdTRxQzdqWVNKYm9qQQ?oc=5",
+   "ts": "2026-12-07T21:11:08+00:00"
+  },
+  {
+   "cat": "macro",
+   "title": "国会审议“超级法案”以避免政府停摆",
+   "brief": "国会就避免政府停摆的“超级法案”展开审议，涉及伊朗战争、食品券等多项议题。",
+   "chain": "停摆风险与财政谈判→美股风险偏好与美债利率波动→A股情绪间接传导",
+   "impact": 6,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcEtoT0xsb0RyNy1qQV9zZVJpME1fTmxBNHpCWEZKRzBQbDJUbkdGQVNhTWIxZjR2WURfYlpna0hXY3RWSzBaV0dhQTItM3puS2x2dVkyOENrVFhLMDRHTm9qcTlQNXVEckdGU2lHMmE2Mm9xczZrNHVOb1dGN3dqQU5MOGg0NUx1Q0lfOWpETEdtcktnRnZFSXRfN3FQSHNaVVA3Mzg5ZzkyZ2dKMWRpM3A0MTZmZTBhS2dsWUR3U1lMRnotN25CakROd18?oc=5",
+   "ts": "2026-12-07T22:24:50+00:00"
   },
   {
    "cat": "oil",
-   "title": "中亚谋划里海-阿拉伯海新通道",
-   "brief": "中亚国家寻求打通连接里海与阿拉伯海的新贸易走廊，重塑能源与货运路线。",
-   "chain": "新走廊降低对传统航线依赖→原油与LNG东向运输格局微调→对东非航运枢纽地位影响有限",
-   "impact": 4,
+   "title": "卡塔尔LNG供应紧张料延续至2029年",
+   "brief": "分析称卡塔尔LNG供应偏紧格局将延续至2029年，全球LNG市场维持紧平衡。",
+   "chain": "全球LNG紧平衡延续→气价中枢抬升→东非/莫桑比克LNG项目议价与出口窗口改善",
+   "impact": 7,
    "source": "OilPrice",
-   "url": "https://oilprice.com/Geopolitics/Asia/Central-Asia-Eyes-New-Trade-Corridor-Linking-the-Caspian-and-Arabian-Seas.html",
-   "ts": "Mon, 07 Dec 2026 13:00:00 -0600"
+   "url": "https://oilprice.com/Energy/Natural-Gas/Qatar-LNG-Squeeze-to-Extend-into-2029.html",
+   "ts": "Mon, 07 Dec 2026 18:00:00 -0600"
   },
   {
    "cat": "gas",
-   "title": "卡塔尔LNG新约嵌入特朗普新秩序",
-   "brief": "卡塔尔最新LNG协议被解读为嵌入美国主导的新地缘经济秩序，强化长期气源绑定。",
-   "chain": "卡塔尔锁定长期LNG买家→全球LNG供应格局固化、现货趋紧→东非莫桑比克LNG议价与窗口受挤压",
+   "title": "卡塔尔新LNG协议嵌入特朗普新秩序",
+   "brief": "报道分析卡塔尔最新LNG协议如何嵌入特朗普政府重塑的能源与地缘秩序。",
+   "chain": "LNG长协地缘化→全球气价与贸易流向重塑→莫桑比克/东非LNG面临竞争与机遇并存",
    "impact": 6,
    "source": "OilPrice",
    "url": "https://oilprice.com/Geopolitics/Africa/How-Qatars-Latest-LNG-Deal-Fits-Into-Trumps-New-World-Order.html",
@@ -82,73 +82,93 @@
   },
   {
    "cat": "tech",
-   "title": "美光成多空激辩的战场股",
-   "brief": "美光股价多空分歧加剧，市场围绕存储周期与AI需求前景展开争论。",
-   "chain": "存储芯片分歧→美股半导体情绪波动→A股存储与算力链跟随震荡",
+   "title": "Verizon以65亿美元收购光纤运营商Fidium",
+   "brief": "Verizon宣布以65亿美元收购光纤宽带运营商Fidium，加码固网宽带布局。",
+   "chain": "电信并购整合→美股通信板块资本开支预期→A股光通信/光纤链情绪传导",
    "impact": 5,
-   "source": "CNBC Tech",
-   "url": "https://www.cnbc.com/investingclub/2026/12/07/micron-has-become-a-battleground-stock-whats-dividing-bulls-and-bears.html",
-   "ts": "Mon, 07 Dec 2026 20:05:24 GMT"
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc2dqNUhHdUdpREJyXy1xWnpaVUp6dEEwQ0ZwOTY2aTJMa2JmVkVpZXo0WndNMGZUWVhPc2F3aFBrcVpuaXNNSlJGWXJIV0ZwTFdhTDZoMVIyeFR0TzhNQmNySm1WX2h4QUFESllzMEU3OWZmYXBSbXd2U2pEekMycW9oRXAtU08zTnVRRElLY0pLdWhQN3g4bXYzd0VvQkJvNkpfV1JlTTZDUnAwNHV1eg?oc=5",
+   "ts": "2026-12-07T18:45:55+00:00"
   },
   {
    "cat": "tech",
-   "title": "AMD受中国审查但非另一个英伟达",
-   "brief": "AMD因对华业务受审视，分析认为其风险敞口与英伟达不同，冲击相对可控。",
-   "chain": "AMD对华审查→美股芯片板块分化→A股算力链关注国产GPU替代节奏",
-   "impact": 5,
+   "title": "美光成多空战场，分析师分歧加剧",
+   "brief": "美光多空观点严重分化，华尔街对其存储景气持续性存在深度分歧。",
+   "chain": "存储景气分歧→美股半导体板块波动→A股存储/算力链情绪联动",
+   "impact": 6,
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/07/micron-has-become-a-battleground-stock-whats-dividing-bulls-and-bears.html",
+   "ts": "2026-12-07T18:09:44+00:00"
+  },
+  {
+   "cat": "tech",
+   "title": "AMD因中国业务受审视，但非另一个英伟达",
+   "brief": "AMD对华业务受到审视，分析师认为其风险敞口与英伟达不同，冲击相对可控。",
+   "chain": "对华出口审查→美股半导体估值扰动→A股算力链国产替代情绪升温",
+   "impact": 6,
    "source": "CNBC World",
    "url": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
    "ts": "Mon, 07 Dec 2026 19:34:51 GMT"
   },
   {
    "cat": "tech",
-   "title": "奔驰员工同意加时不加薪保工厂",
-   "brief": "奔驰员工接受无额外报酬的更长工时以维持德国工厂运转，反映欧洲制造业压力。",
-   "chain": "欧洲车企降本保产→全球汽车产业链利润承压→A股汽车电子与出口链情绪偏弱",
-   "impact": 3,
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/07/mercedes-mbg-deal-autos-germany-volkswagen.html",
-   "ts": "Mon, 07 Dec 2026 15:55:38 GMT"
+   "title": "蓝色起源首轮外部融资超100亿美元",
+   "brief": "蓝色起源完成首次外部融资，募资超100亿美元，估值达1400亿美元。",
+   "chain": "商业航天资本涌入→美股航天/卫星板块估值抬升→A股商业航天链情绪传导",
+   "impact": 5,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPS1ZYdmxINS1vMkg4TV9IaUxKeW81RUc0N0lDM3FHeWs5bGl6RFUyTGpXOXhzcjA4NnpIM3JEdFZxVjNmRnFaWlZLZ2c5ZDE3NGwzUWdiYlhpUzNFTDBXOFdhLWFBQkxiMkR6MGw0RmdDYXdMb0UtZlVnMWRUYmgzNjJfa09ZUl9MSGM3WlZXYnNUaTFCOTZKam5FSUlUUF9xTmlfekllU1MzbE9lYUw3NERkZkwzNVFRX1FXZ3N3UQ?oc=5",
+   "ts": "2026-12-07T18:22:47+00:00"
   },
   {
    "cat": "tech",
-   "title": "网络攻击威胁患者敏感数据",
-   "brief": "从药企到试管婴儿诊所，网络攻击使敏感医疗数据面临泄露风险。",
-   "chain": "医疗数据安全事件→美股医疗与网络安全板块分化→A股网络安全链受关注",
-   "impact": 3,
-   "source": "CNBC Tech",
-   "url": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
-   "ts": "Sun, 06 Dec 2026 06:00:01 GMT"
+   "title": "特斯拉增长承压，SpaceX合并谈判遇阻",
+   "brief": "特斯拉面临寻找新增长驱动力的压力，与SpaceX的合并谈判陷入僵局。",
+   "chain": "特斯拉增长叙事受挫→美股电动车与AI叙事估值波动→A股特斯拉产业链情绪承压",
+   "impact": 6,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html",
+   "ts": "Mon, 07 Dec 2026 23:36:15 GMT"
   },
   {
    "cat": "ai",
-   "title": "英伟达下跌、比特币反弹",
-   "brief": "科技交易波动加剧，英伟达走低，比特币在逼近三年低位后反弹。",
-   "chain": "AI龙头回调→美股AI高久期估值承压→A股算力链情绪跟随降温",
+   "title": "万斯：黄仁勋听证显示应强化出口管制",
+   "brief": "万斯称黄仁勋相关听证表明国会应加强出口管制，芯片对华限制议题升温。",
+   "chain": "出口管制强化预期→英伟达对华收入前景承压→A股算力链国产替代逻辑强化",
+   "impact": 8,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
+   "ts": "Mon, 07 Dec 2026 23:29:43 GMT"
+  },
+  {
+   "cat": "ai",
+   "title": "英伟达律师称Megaspeed审查无红旗",
+   "brief": "英伟达律师表示对客户Megaspeed的审查未发现“红旗”警示，回应合规质疑。",
+   "chain": "合规审查澄清→英伟达供应链风险缓和→美股AI芯片情绪修复→A股算力链联动",
+   "impact": 6,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOWdaZS1hdlZUWUNLdG1lTnpJbXUxV1FXWXJ6YTNLQUNYWHoyY2lEa1JpalFzSGQyLUVTY0s0WnA1ZHhMTXQ0U3hKQUtJZ2N3WGYzUTZKVF9jT2FKV21jREpzRHZvN0x4STFxc2k4OHR2bXF5czZ5RE1QbUtoaXA0NTk3LU5FTV9IR09YeG9vM1JldTVfbTZqSlAzRm9qV1FJMERJZDVhT3laeC1uaXdqdDNiM2d2bUVPbDVZ?oc=5",
+   "ts": "2026-12-07T23:11:50+00:00"
+  },
+  {
+   "cat": "ai",
+   "title": "检方称无证据黄仁勋英伟达犯罪，调查继续",
+   "brief": "美总检察长称暂无证据显示黄仁勋与英伟达犯罪，但相关调查仍在进行。",
+   "chain": "调查未定罪→英伟达短期法律风险缓和→美股AI龙头情绪企稳→A股算力链情绪修复",
    "impact": 6,
    "source": "CNBC Tech",
-   "url": "https://www.cnbc.com/2026/12/07/tech-trade-volatility-nvidia-falls-bitcoin-bounces-after-nearing-three-year-low.html",
-   "ts": "Mon, 07 Dec 2026 11:38:17 GMT"
+   "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+   "ts": "Sun, 06 Dec 2026 20:23:06 GMT"
   },
   {
    "cat": "ai",
-   "title": "比特币反弹破4.8万美元",
-   "brief": "AI实验室缓解加密恐慌后比特币反弹突破4.8万美元，但预计后市震荡。",
-   "chain": "加密情绪修复→风险偏好边际回暖→对A股算力链情绪传导偏中性",
+   "title": "中国用AI天气预报降低数据中心电耗",
+   "brief": "中国利用AI天气预报优化数据中心用电，降低算力基础设施电力成本。",
+   "chain": "AI降本增效→算力运营经济性改善→美股云厂商成本叙事→A股算力/IDC链受益",
    "impact": 4,
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
-   "ts": "Mon, 07 Dec 2026 07:26:07 GMT"
-  },
-  {
-   "cat": "ai",
-   "title": "马斯克称SpaceX股份或入特朗普账户",
-   "brief": "马斯克表示SpaceX股份可能在一周内进入特朗普账户，涉及新型投资载体。",
-   "chain": "另类资产入市→美股散户资金分流预期→对A股算力链无直接传导",
-   "impact": 3,
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html",
-   "ts": "Mon, 07 Dec 2026 13:32:35 GMT"
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Energy/Energy-General/China-Uses-AI-Weather-Forecasts-to-Cut-Data-Center-Power-Costs.html",
+   "ts": "Mon, 07 Dec 2026 17:00:00 -0600"
   }
  ]
 }
