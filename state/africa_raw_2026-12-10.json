@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-10",
- "fetched_at": "2026-12-10T05:47+08:00",
+ "fetched_at": "2026-12-10T09:32+08:00",
  "meta": {
   "counts": {
    "TechCabal": 10,
@@ -11,18 +11,28 @@
    "TechAfrica News": 12,
    "Condia": 25,
    "ITWeb Africa": 25,
-   "Club of Mozambique": 1,
+   "Club of Mozambique": 0,
    "Zimbabwe Situation": 1,
    "African Business": 4,
-   "非洲科技·聚合": 7,
-   "中非科技·聚合": 17
+   "非洲科技·聚合": 8,
+   "中非科技·聚合": 18
   },
   "total": 60,
-  "ai_flagged": 14,
+  "ai_flagged": 15,
   "aiinfra_flagged": 2,
-  "countries": 10
+  "countries": 8
  },
  "items": [
+  {
+   "title": "Stellantis Eyes Chinese Technology to Revive Ailing Maserati",
+   "brief": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNTEF4VUM2OFZ0NGhGYjNGSnN6aHYzeWRwZnhIa2xJU19BRGhZdjJ6TzgtNmNWZVhtd3hhVlNRQ0FqRk5fQmpVN1NSUy01ckZZTTFxZVFKaXl3eks3aWhNNmc4ZjBiZGJhTWRmbFREeUx6OURheDFoVkRJNFJjWj",
+   "source": "Bloomberg·聚合",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTEF4VUM2OFZ0NGhGYjNGSnN6aHYzeWRwZnhIa2xJU19BRGhZdjJ6TzgtNmNWZVhtd3hhVlNRQ0FqRk5fQmpVN1NSUy01ckZZTTFxZVFKaXl3eks3aWhNNmc4ZjBiZGJhTWRmbFREeUx6OURheDFoVkRJNFJjWjU2Ym82bVFQaHhEQ2JmczR1S0RqTXc5OXYtTlJSQjZ3Zm85dG0xOHF1Rk5LY1JjSS1zUjJYR2FFNXB3OXc?oc=5",
+   "date": "Wed, 09 Dec 2026 22:01:17 GMT",
+   "country": null,
+   "is_ai": true,
+   "is_aiinfra": false
+  },
   {
    "title": "Supreme Court moves election petition appeals online ahead of 2027 polls",
    "brief": "The Court grounds the platform in the Oaths Act and sections 6 and 7 of the Evidence (Amendment) Act 2023, which allow an affidavit to be sworn electronically.",
@@ -31,16 +41,6 @@
    "date": "Wed, 09 Dec 2026 18:54:25 +0000",
    "country": null,
    "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "A year at the Accra AI Community Centre and our first Applied AI Lab Demo Day",
-   "brief": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdmlRVVBtN2tBbEtSaE8yaHdwWDRtbFZKOVh0d3IwWU1lMXkwc0todkNuM2c0RFNtZUhxSWw2RWYteTktZ2RKRUNQMjFiZ21lbl9BTVBsYnRET1dQUm96WlBBeVVqWGs5MEs1elNwV2pqdndvckg2Yy0za3V3eV",
-   "source": "blog.google·聚合",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdmlRVVBtN2tBbEtSaE8yaHdwWDRtbFZKOVh0d3IwWU1lMXkwc0todkNuM2c0RFNtZUhxSWw2RWYteTktZ2RKRUNQMjFiZ21lbl9BTVBsYnRET1dQUm96WlBBeVVqWGs5MEs1elNwV2pqdndvckg2Yy0za3V3eVRndnVDeDZTcDQ5eHMxbzNfTjEwUnMwV1BhYTU4WnBWNFUzYWxocTEzVEZhMzdtZ2ZXLUR1RDlpX09YZDV2Y2NkRklhaFlzeFA2NUFfX0Rva3V4VVczU2d4N1pBUXh3RTlzalNWTFNZQQ?oc=5",
-   "date": "Wed, 09 Dec 2026 16:26:24 GMT",
-   "country": "🇬🇭 加纳",
-   "is_ai": true,
    "is_aiinfra": false
   },
   {
@@ -254,16 +254,6 @@
    "is_aiinfra": false
   },
   {
-   "title": "UNODC launches initiative to strengthen cyber resilience  among youth in Mozambique",
-   "brief": "The United Nations Office on Drugs and Crime (UNODC) has launched the Tether-sponsored SaferCyber Phase II, an initiative aimed at equipping young people with digital skills, promoting safe participation in the digital e",
-   "source": "Club of Mozambique",
-   "url": "https://clubofmozambique.com/news/unodc-launches-initiative-to-strengthen-cyber-resilience-among-youth-in-mozambique/",
-   "date": "Wed, 09 Dec 2026 10:03:51 +0000",
-   "country": "🇲🇿 莫桑比克",
-   "is_ai": true,
-   "is_aiinfra": false
-  },
-  {
    "title": "NHLS pilots digital system for diagnostic services",
    "brief": "The National Health Laboratory Service pilots its National Order Entry and Specimen Tracking system in two Gauteng healthcare facilities.",
    "source": "ITWeb Africa",
@@ -361,6 +351,16 @@
    "date": "Wed, 09 Dec 2026 08:36:59 +0000",
    "country": "🇳🇬 尼日利亚",
    "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "AI threats challenge Africa's cyber defences",
+   "brief": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQcGJGRHRPdnlMcEV3R21TbTV4eG5ZTkJhT0Z3TGlZdktqd3R1RGN2eGpwdGQ4VGFSckVIWXk0aUNMZ1RWUHpWMG1XeThMLUM1cEpNdHFtNXJxQ0dXYVJ2T0JMWHp2Y2NmMnFXd2d0dVB5TnVScF9qTHVjR3N5ZD",
+   "source": "ITWeb Africa·聚合",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcGJGRHRPdnlMcEV3R21TbTV4eG5ZTkJhT0Z3TGlZdktqd3R1RGN2eGpwdGQ4VGFSckVIWXk0aUNMZ1RWUHpWMG1XeThMLUM1cEpNdHFtNXJxQ0dXYVJ2T0JMWHp2Y2NmMnFXd2d0dVB5TnVScF9qTHVjR3N5ZDEwTEpxTVBCbzNvNHNpSmNMeG9PRUU?oc=5",
+   "date": "Wed, 09 Dec 2026 08:20:18 GMT",
+   "country": null,
+   "is_ai": true,
    "is_aiinfra": false
   },
   {
@@ -594,6 +594,16 @@
    "is_aiinfra": false
   },
   {
+   "title": "Kenya unveils layered policy framework for AI and digital growth",
+   "brief": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNTUhVWXRhVmw0YjV6RUZIR0VoOEtCLVZCTExMUUpHbXFJSk5BdTZNdTBuUWZ2MnpzNUY3RWUtdVJqRk9UVl9aUUZ4bWR0OEpBazczMWlxVWEyTGRWTmJIaEw4QUxwdEJRZXVfTktEQ3prekRZV21NTE1vcjVETm",
+   "source": "CNBC Africa·聚合",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTUhVWXRhVmw0YjV6RUZIR0VoOEtCLVZCTExMUUpHbXFJSk5BdTZNdTBuUWZ2MnpzNUY3RWUtdVJqRk9UVl9aUUZ4bWR0OEpBazczMWlxVWEyTGRWTmJIaEw4QUxwdEJRZXVfTktEQ3prekRZV21NTE1vcjVETm9ISDVWU3k5ZGpkWmdGNjlka0VJTkw0WTBVb09ObmtuSVFFaE1RLUNCbk9GcEhZdC05aw?oc=5",
+   "date": "Mon, 07 Dec 2026 10:31:03 GMT",
+   "country": "🇰🇪 肯尼亚",
+   "is_ai": true,
+   "is_aiinfra": false
+  },
+  {
    "title": "Shekel Mobility secures $40M to expand auto dealer financing in Nigeria, Kenya",
    "brief": "Shekel Mobility has secured $40 million in financing facilities from SixPoint Capital and regional lenders to expand inventory financing for automobile dealerships in Nigeria and Kenya.",
    "source": "Condia",
@@ -610,16 +620,6 @@
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5Zld2SUt3VUJObGM3MVRDT3VWbDZ3NnpoX1J4UXl2UnQybW1nX2oydDJ3Z01ad2ZvWThDejZEd3lFanREdUQwbF9zLVdSTVlBN1dZLXF0ZG5FbjlQV011WTNFZEszU2R2ZlRmU0k5bS1WZw?oc=5",
    "date": "Mon, 07 Dec 2026 09:04:08 GMT",
    "country": null,
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "What five African tech professionals learned from working abroad",
-   "brief": "A job title may be the same in Lagos and London, but the expectations are not. Five African tech professionals share what they had to rethink after working outside Nigeria.",
-   "source": "Condia",
-   "url": "https://thecondia.com/african-tech-professionals-lessons-working-abroad/",
-   "date": "Mon, 07 Dec 2026 08:31:31 +0000",
-   "country": "🇳🇬 尼日利亚",
    "is_ai": false,
    "is_aiinfra": false
   }
