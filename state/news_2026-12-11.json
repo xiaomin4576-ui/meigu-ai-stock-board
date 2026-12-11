@@ -1,160 +1,143 @@
 {
  "asof": "2026-12-11",
  "generated_by": "deepseek-chat",
- "generated_at": "2026-12-11T14:50+08:00",
+ "generated_at": "2026-12-11T22:59+08:00",
  "guard": {
   "url_dups_dropped": 0,
-  "cross_day_suppressed": 3,
-  "cluster_label": "",
-  "cluster_dropped": [],
+  "cross_day_suppressed": 2,
+  "cluster_label": "以色列/伊朗",
+  "cluster_dropped": [
+   "以色列新领导人向特朗普抛出外交空间",
+   "油价重挫逾5%，伊朗战争降温预期升温"
+  ],
   "backfilled": 0
  },
  "items": [
   {
+   "cat": "macro",
+   "title": "美元连续第七周走强，AI交易遭抛售",
+   "brief": "投资者对AI交易转趋悲观，美元指数将录得连续第七周上涨，资金流向避险资产。",
+   "chain": "AI交易降温→美元走强、风险偏好回落→美股AI高久期股承压→A股算力链情绪受抑",
+   "impact": 8,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQXV1Q3Q2R3JNLUpITFdVN05OTFJNcHVkOXdpV2VFNVFQTi1tVzhRVjBMaTgza3RnT3NsT3dKelNwdDBfdGFWbjRSbkZuSV96UExVcEctWnE0YmExOUdQdjBaSDF1ZUo2MmlYQjU4QXN4OGRNWThLTEZ0cy1HNmR5Zzlvb0VoR3dzclUxZFRqeFE?oc=5",
+   "ts": "2026-12-11T10:02:26+00:00"
+  },
+  {
+   "cat": "macro",
+   "title": "美参院将表决支出法案避免政府停摆",
+   "brief": "参议院准备通过临时支出法案，以避免联邦政府关门，时点临近停摆期限。",
+   "chain": "停摆风险缓和→财政不确定性下降→美股风险偏好边际改善→A股情绪间接提振",
+   "impact": 7,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5",
+   "ts": "2026-12-11T12:13:14+00:00"
+  },
+  {
+   "cat": "macro",
+   "title": "私募信贷1070亿美元再融资考验临近",
+   "brief": "利率上行背景下，私募信贷面临约1070亿美元再融资压力，违约风险受关注。",
+   "chain": "利率高企→私募信贷再融资承压→美股信用风险溢价上升→A股风险偏好受抑",
+   "impact": 6,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html",
+   "ts": "Fri, 11 Dec 2026 12:03:29 GMT"
+  },
+  {
+   "cat": "macro",
+   "title": "法国总理强推预算案过关",
+   "brief": "法国总理在挺过不信任投票后再次强行通过预算法案，财政政治风险持续。",
+   "chain": "法国财政僵局→欧元区政治风险溢价→美股欧股联动承压→A股影响有限",
+   "impact": 4,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZzJVTUpxZ2wxWk13MVNFallVb0JEaDFrUGJJMG9fTmM4VnJfdFRLYzZZd09xS3R0bUI5a3B4WmlzSjdkQk9CMk5uUS1BOU1EMk96dUE0b2xwQVBYa0VMSUlyYzVCWVlsN1pGRDNGUkRyck1sYVdsSERkdm1sZnRrSUVmNmx6aVVFa2JBdzR2OHB2eDFYWEl2MGdOQXN1RS1yRWdIRDFpbDF0eFN4RnkxcjFNQTRCMGtCdlMweVV1ZlFMbTg?oc=5",
+   "ts": "2026-12-11T11:21:20+00:00"
+  },
+  {
    "cat": "geo",
-   "title": "内塔尼亚胡下台 以色列政局生变",
-   "brief": "内塔尼亚胡失去权力、前途未卜，新领导人艾森科特上台，以政坛进入过渡期。",
-   "chain": "以政局更迭→中东风险溢价回落预期→美股风险偏好修复→A股算力链情绪面偏暖",
-   "impact": 8,
+   "title": "美众院通过决议寻求结束伊朗战争",
+   "brief": "美国众议院支持一项旨在结束伊朗战争的决议，叠加以色列政局变动，市场押注局势降温。",
+   "chain": "伊朗战争降温预期→地缘风险溢价回落→美股风险偏好回升→A股算力链情绪修复",
+   "impact": 9,
    "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLVV3MTkyNmFIWERXYV9yemNWMVZlUUJOMkZzZGF4dXhISnEwM1JSemxSNzNkUnMxYlZyQ1FacjdXRmdPN1hVMUg4TXdlZ2trZEcxdHdUdHBkdlZKZlFuY1dxMzlaR3hCRWx0N05TVGZ3OGhFOUtyMlo3SmV6YnozVy1TbDRmdklPa2JDUXJyajJ6YUEta1pvMXVR?oc=5",
-   "ts": "2026-12-10T22:02:29+00:00"
-  },
-  {
-   "cat": "oil",
-   "title": "美以政局变动 油价回落押注伊朗降温",
-   "brief": "美国众议院通过结束伊朗战争决议、以政局转向，市场押注中东局势降温，油价下滑。",
-   "chain": "伊朗战事降温预期→Brent风险溢价回吐、油价短期承压→东非油气采购成本与售价波动加大",
-   "impact": 8,
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
-   "ts": "Fri, 11 Dec 2026 04:27:10 GMT"
-  },
-  {
-   "cat": "macro",
-   "title": "美通胀仍高 汽油降价略缓压力",
-   "brief": "美国通胀维持高位，但汽油价格回落提供部分缓解，市场关注后续CPI数据。",
-   "chain": "通胀黏性→美联储降息路径受限→美股高久期AI股估值承压→A股算力链情绪受抑",
-   "impact": 7,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1NuTVZLaTlIcTVKTHl1NFB2TFBiU0k0M3psUmxhbi05OWIyR1Bmb0hVclZIMVB6NUFVdkdSa2FaTVItUFh4eUtFdWhjSlhwZjhBNl9HRFNjNGIwZ0thTThuZk1kSm5vazMyZDNiaFlNSmdrYmwzWEdUQ0J5cURKXzlOMWU4VTlYUS16eG5VZGRFU0pJSTlQU2ZVNmhPa0tuR0F6OS1ReFl1VzhyellfTldLSG1jejg?oc=5",
-   "ts": "2026-12-10T20:30:45+00:00"
-  },
-  {
-   "cat": "macro",
-   "title": "参院转向窄支出法案 政府停摆倒计时",
-   "brief": "参议院议员将焦点转向窄口径支出法案，政府停摆时钟逼近，财政不确定性上升。",
-   "chain": "停摆风险→财政与数据发布扰动→美股风险偏好承压→A股算力链情绪偏谨慎",
-   "impact": 7,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlhsZDNoaXdfVVdNdWpRenp3N19jVXhnZGRoMEVyRkFzdkxYd3psYzhTOWdEZkhGdnFQMXdzaWNfSS0xcFRYekdiZC1Wek5qTDNPSlVONVUxYjhma1c2QXdvNVBuSk00eUo5QTlNakstbURQZ292V011Tm1zaGtYOEZfSEpxTEg4S2c3eWVKMzI4WnNIZTgtZXkyVVNNOEJTZjRDeHRZZ29kdFZUc0t0WW0zUHB5Zw?oc=5",
-   "ts": "2026-12-11T02:13:05+00:00"
-  },
-  {
-   "cat": "macro",
-   "title": "白宫与库克律师就证据交换交锋",
-   "brief": "白宫与美联储理事库克律师在听证前就证据共享发生冲突，涉美联储独立性争议。",
-   "chain": "美联储独立性受扰→政策路径不确定性→美股估值分母波动→A股算力链情绪传导",
-   "impact": 6,
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
-   "ts": "Fri, 11 Dec 2026 00:22:24 GMT"
-  },
-  {
-   "cat": "macro",
-   "title": "黄金或创2013年来最差年度表现",
-   "brief": "金价正走向2013年以来最差年度，市场在寻找底部，实际利率与美元施压。",
-   "chain": "实际利率高企+美元强→金价承压、避险需求弱→美股AI高久期票估值分母偏高→A股算力链情绪中性偏冷",
-   "impact": 6,
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
-   "ts": "Thu, 10 Dec 2026 19:04:09 GMT"
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRTU1b1FsbnFMd0tGWk1XQ3RQem1yR0hyQ3BmOUZlX04ybXk1MURkbzVqbk1VLTFYSENlM29yOGtZWVR5Q0VwVDFQQ19mUnlaTk9JRlZvc1NKZ3hMVFZZN3lkY0JHOVFaaFMyUEJpTlJMOEtKY3RIcW5jdFROVnBpbkN1Y1hpcVotQXc4UE5fLTRxM3RSeUE?oc=5",
+   "ts": "2026-12-11T07:54:59+00:00"
   },
   {
    "cat": "geo",
    "title": "普京坚持乌克兰战争诉求",
-   "brief": "普京维持对乌战争既定要求，俄民众追问战事何时结束，和谈前景仍不明。",
-   "chain": "俄乌僵局延续→欧洲能源与风险溢价扰动→美股避险情绪→A股算力链情绪偏谨慎",
-   "impact": 7,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFBZamtTTEtLMkwtYjkzTkxsbXhTaTBPWTNIa212UXlpRjFYdGVKVVFVMFZ3aHlmVEgtQW9tMVh3V0FOcnVPNmZPX2wteXNKSm96emtzeURINVMyU0xaTzZVTVU5RTlCSzJiZkloT3otSkhob2ZhemZURlVvNnRocmIycW5Db2lvU3ZReFhJOEtiS2RubG01ZjNxVFkyRGxNLXhWVzNzVFE0WVk?oc=5",
-   "ts": "2026-12-10T22:36:29+00:00"
-  },
-  {
-   "cat": "geo",
-   "title": "俄军袭击基辅等多城 基础设施受损",
-   "brief": "俄军对基辅及乌克兰其他城市发动攻击，基础设施被击中，冲突烈度上升。",
-   "chain": "俄乌冲突升级→欧洲能源与避险情绪升温→美股风险偏好承压→A股算力链情绪偏冷",
-   "impact": 7,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORl9IdWhfSlpUdndLdmRmZU43eUtid3hvSjhLdjNSZ0MyN3k3VFhzTDZFU29NVjZfMGdmRGpfNkR2VVp5ZjNDRDB1bnZObk9HdFpfc0hpajlfbkdDV09DakpqYm02dktNRHdNUUpvR0lBS184WG9yN2pscEVzQzNrS0hrbkxCS3JaaDVSaFA2bkotU0M0ZEVoODdmdV9pVDQ1LXRLUlBDdFIzM0dsbG43MWVUaUVfT2lo?oc=5",
-   "ts": "2026-12-10T22:06:30+00:00"
-  },
-  {
-   "cat": "geo",
-   "title": "以色列新领导人向特朗普释对话信号",
-   "brief": "以色列新领导人就加沙与伊朗外交向特朗普释放开放姿态，中东外交窗口或开启。",
-   "chain": "中东外交缓和预期→地缘风险溢价回落→美股风险偏好修复→A股算力链情绪偏暖",
+   "brief": "普京在俄乌问题上维持原有要求，俄国内民众追问战争何时结束，和谈前景不明。",
+   "chain": "俄乌僵局延续→欧洲地缘风险持续→美股能源与防务板块受关注→A股影响偏中性",
    "impact": 6,
    "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUtfUENJRExISEpGdzBLcjlVbUM5ZHN0bDhfMDNXX19GcW9pUEpqNEhUOXgyNHR1R054OS0xdzBmcFBRUU1tR2VSREJlazNIcDN2MFBTak9uREpyQ2JjY216TjBRZlZ6ZzVPRDFmdURPS01TN1BmMVU2eEFsOTZCT3FRVG0zN3hhemJCZWt2azJUUFlicWpjU0pmandoTGEzVVV6ZVVQOWxVUFljUFdtX0dIMTg?oc=5",
-   "ts": "2026-12-11T05:47:00+00:00"
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFBZamtTTEtLMkwtYjkzTkxsbXhTaTBPWTNIa212UXlpRjFYdGVKVVFVMFZ3aHlmVEgtQW9tMVh3V0FOcnVPNmZPX2wteXNKSm96emtzeURINVMyU0xaTzZVTVU5RTlCSzJiZkloT3otSkhob2ZhemZURlVvNnRocmIycW5Db2lvU3ZReFhJOEtiS2RubG01ZjNxVFkyRGxNLXhWVzNzVFE0WVk?oc=5",
+   "ts": "2026-12-11T07:10:09+00:00"
   },
   {
    "cat": "geo",
-   "title": "冯德莱恩称不再寻求第三任期",
-   "brief": "欧盟委员会主席冯德莱恩表示不会寻求第三任期，欧盟领导层交接进入视野。",
-   "chain": "欧盟领导层变动→欧洲政策连续性存疑→美股欧股风险偏好扰动→A股算力链情绪中性",
-   "impact": 5,
+   "title": "习近平将出席佛州G20峰会",
+   "brief": "北京确认习近平将赴美出席在佛罗里达举行的G20峰会，中美高层互动预期升温。",
+   "chain": "中美高层会晤预期→贸易与科技摩擦缓和想象→美股半导体情绪改善→A股算力链受益",
+   "impact": 6,
    "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTjE5dXY3a0ZIRE1wazYwMktwVUx2STFVcmRuSzR1TVJDY1VHVHcyNjRnT2thLXFXaUdyX3NONWRfYS1kOENYMXlNNjVxOFMxNzJXWEVVUkVmX01uSnNlT2JtV1ZtRERQZzFLSExla0dhOUg5Ry15WVN2QVhQUElhd0JaSXpCd0ZsNjJZU25Oa1RxaHdGUldhWXVzMWVIQXB3bkVzU25SX1dyejBGUk9oUk5idw?oc=5",
-   "ts": "2026-12-10T19:25:59+00:00"
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV0VYNFRRMGlyMGl0UEFNYTl5eE9rVUt0akROT09aRXl2LV9OeTR1SEpDdW94QThJR0JmelllZ2ZIbGpxS01YclJMY0JwMlc0Vy1MSmhyMW51WUpHbG5WRE1leEhDeGg0RTZVdExHaHdWc0VVbldvem00NnMyazFvcWVMUWkxY3ExRjVzcDNIWFFjbFBTUVp6dV91am5nUEZJQjVLaFI1dDJzNW5iOERaR0pnRTc?oc=5",
+   "ts": "2026-12-11T07:31:20+00:00"
+  },
+  {
+   "cat": "geo",
+   "title": "基辅汽车爆炸致四人死亡",
+   "brief": "乌克兰首都基辅发生汽车爆炸事件，造成四人死亡，警方已介入调查。",
+   "chain": "乌境内安全事件→俄乌局势紧张延续→欧洲风险溢价→对美股A股传导有限",
+   "impact": 4,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNb1VTQVY1VldkSDVXQ2dUYTF6YWRkNXZ6VXVnREk1UzVtOUVzS21FT1VOMWRySzlMSnNzWnVTczl5c0pidWhDeGtacTk2aXNuaDhBN2k4MFoyd2s4OUhiMVdFOWRKekZjNEtQbW1fUDF6cnRUajYzTUs3eVpPRGVscnNBSEZEM3Nxa2ZpNnJkZw?oc=5",
+   "ts": "2026-12-11T09:58:08+00:00"
   },
   {
    "cat": "oil",
-   "title": "油价下滑 市场押注中东供应恢复",
-   "brief": "市场押注中东供应恢复，油价走低，交易员评估地缘降温后的供需平衡。",
-   "chain": "中东供应恢复预期→Brent/WTI走弱→莫桑比克油气售价与项目经济性承压",
-   "impact": 7,
-   "source": "OilPrice",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slide-as-Markets-Bet-on-a-Middle-East-Supply-Recovery.html",
-   "ts": "Fri, 11 Dec 2026 00:15:00 -0600"
+   "title": "IEA下调2027年石油供应反弹预期",
+   "brief": "油轮遇袭威胁复苏，IEA调降对2027年石油供应回升的预期，供需格局趋紧。",
+   "chain": "供应反弹预期下调→中期油价获支撑→东非油气开发窗口与售价预期边际改善",
+   "impact": 6,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
+   "ts": "Fri, 11 Dec 2026 10:32:28 GMT"
   },
   {
    "cat": "oil",
-   "title": "渣打：战略储备或为2027油价托底",
-   "brief": "渣打称战略储备补库或为2027年油价提供底部支撑，长期供需仍偏宽松。",
-   "chain": "战略补库预期→中期油价获支撑、短期仍弱→东非油气中长期售价预期改善",
+   "title": "海湾出口恢复，油价承压下滑",
+   "brief": "海湾地区原油出口逐步恢复，缓解供应担忧，推动油价进一步走低。",
+   "chain": "海湾出口恢复→原油供应担忧缓解→油价下行→莫桑比克油气售价与项目收益预期承压",
    "impact": 5,
    "source": "OilPrice",
-   "url": "https://oilprice.com/Energy/Crude-Oil/Standard-Chartered-Strategic-Stockpiling-Putting-a-Floor-Under-Oil-in-2027.html",
-   "ts": "Thu, 10 Dec 2026 19:00:00 -0600"
+   "url": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Slide-as-Recovering-Gulf-Exports-Ease-Supply-Fears.html",
+   "ts": "Fri, 11 Dec 2026 06:30:00 -0600"
   },
   {
-   "cat": "oil",
-   "title": "美天然气管道热潮吸引数十亿投资",
-   "brief": "美国天然气管道建设热潮带动数十亿美元新投资，中游基建扩张加速。",
-   "chain": "美管道扩容→天然气外输能力提升→全球LNG供应格局变化→东非LNG竞争加剧",
-   "impact": 5,
+   "cat": "gas",
+   "title": "欧洲气价下滑，LNG进口逼近纪录",
+   "brief": "欧洲天然气价格走低，LNG进口量接近历史高位，供应充裕压制气价。",
+   "chain": "欧洲LNG进口创新高→TTF气价走弱→全球LNG竞争加剧→莫桑比克LNG出口定价与买家谈判承压",
+   "impact": 6,
    "source": "OilPrice",
-   "url": "https://oilprice.com/Energy/Natural-Gas/US-Gas-Pipeline-Boom-Fuels-Billions-in-New-Investment.html",
-   "ts": "Thu, 10 Dec 2026 18:00:00 -0600"
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Europes-Gas-Prices-Slide-as-LNG-Imports-Near-Record-Highs.html",
+   "ts": "Fri, 11 Dec 2026 06:30:00 -0600"
+  },
+  {
+   "cat": "gas",
+   "title": "南非以矿产与LNG采购向美示好",
+   "brief": "南非提出对美矿产合作并采购LNG，以修复双边关系，涉及天然气贸易流向。",
+   "chain": "南非增购LNG→全球LNG贸易流向调整→东非气源潜在买家格局变化→莫桑比克项目竞争与机会并存",
+   "impact": 4,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQanBiNGtiUGcwdU1rUlJ0aS1RVGpkbHotN0NIb1NCcS1xTk1OeHpXWkxaYUJNRG53ejZuUEFld1dCbk9Dek9HcjJYVjh3YlAtRkxQMERlVGdHQ28yRDZYLS1lb2ZwVmZrMVZNbW1DQzNhWm5lUjRMblZjRDJxeHZaVU5LeWFWTTlXX0o3OEo4OExHYm9EMTl1V1MtV1BzbmdMTEpwblNHRExHdjBiMTR3dTh5ZWJkNHNWWGNz?oc=5",
+   "ts": "2026-12-11T05:21:34+00:00"
   },
   {
    "cat": "tech",
-   "title": "英伟达股价跌破黄仁勋回归前水平",
-   "brief": "英伟达股价跌至黄仁勋上月意外回归前下方，市场对AI交易热情降温。",
-   "chain": "英伟达走弱→美股AI硬件链回调→A股算力链（光模块/服务器）情绪承压",
-   "impact": 8,
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html",
-   "ts": "2026-12-10T18:56:07+00:00"
-  },
-  {
-   "cat": "tech",
-   "title": "芯片出口管制法案受阻 众院未推进",
-   "brief": "众议院未能推进国防授权法案，芯片出口管制相关立法陷入停滞。",
-   "chain": "出口管制立法受阻→对华芯片限制短期难落地→美股半导体情绪缓和→A股算力链国产替代逻辑受关注",
+   "title": "芯片出口管制法案受阻",
+   "brief": "众议院未能推进国防授权法案，附带的芯片出口管制立法前景受挫。",
+   "chain": "出口管制立法受阻→对华芯片限制短期难加码→美股半导体情绪缓和→A股算力链压力减轻",
    "impact": 7,
    "source": "CNBC Tech",
    "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
@@ -162,19 +145,9 @@
   },
   {
    "cat": "tech",
-   "title": "英伟达中国难题：起诉案路线图",
-   "brief": "梳理英伟达在华相关起诉案脉络，凸显其对华业务面临的合规与法律风险。",
-   "chain": "英伟达中国合规风险→美股半导体对华收入预期扰动→A股算力链国产替代情绪升温",
-   "impact": 6,
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
-   "ts": "Thu, 10 Dec 2026 17:31:32 GMT"
-  },
-  {
-   "cat": "tech",
-   "title": "议员抨击英伟达CEO闭门听证后",
-   "brief": "议员在闭门听证后公开抨击英伟达CEO黄仁勋，监管与政治压力上升。",
-   "chain": "英伟达政治压力→美股AI芯片龙头风险溢价→A股算力链情绪偏谨慎",
+   "title": "议员在闭门听证后抨击黄仁勋",
+   "brief": "英伟达CEO黄仁勋闭门听证后遭议员批评，被指“重现金轻国家”，芯片政策争议升温。",
+   "chain": "英伟达政策争议→AI芯片对华销售不确定性→美股半导体波动→A股算力链情绪扰动",
    "impact": 6,
    "source": "CNBC World",
    "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
@@ -182,33 +155,53 @@
   },
   {
    "cat": "tech",
-   "title": "得州电网否决18个数据中心项目",
-   "brief": "得州电网运营商审查后取消18个数据中心项目，AI算力电力瓶颈显现。",
-   "chain": "数据中心供电受限→美股AI基建扩张放缓→A股算力链（电力/IDC）预期受抑",
+   "title": "得州电网取消18个数据中心项目资格",
+   "brief": "得州电网运营商审查后取消18个数据中心项目资格，AI算力供电瓶颈显现。",
+   "chain": "数据中心供电受限→AI基础设施扩张放缓→美股算力硬件需求预期调整→A股电力与算力链分化",
    "impact": 6,
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaUsza3l1QUpEY0VCYnpDSXcyTzVGOTg1UmNsem5SXzhPUFdRenpGZUZiUlBQMGxUbGxVdDFWVEFmN3I4M0dDZ2pjNjk5T01idzlQaDVxcGw4MlNUREJsbURTTldGNlp6eWp5cUM0TEhNbjN0dUVYSUVUeUdJRTNCVUladGpZWTV0dFRyNVBKWkhtaUpOOTFJU3hsZmk2UWlPT2s2U2hxaGFXRkh6?oc=5",
    "ts": "2026-12-11T01:19:56+00:00"
   },
   {
-   "cat": "ai",
-   "title": "AI崩塌中心个股松动 期权交易员涌入",
-   "brief": "CoreWeave等neocloud股价下挫，期权交易员大举押注，AI交易现裂痕。",
-   "chain": "neocloud走弱→美股AI算力租赁链承压→A股算力链（IDC/租赁）情绪受抑",
-   "impact": 7,
+   "cat": "tech",
+   "title": "日产在美投资14亿美元建混动产线",
+   "brief": "日产将向美国两州工厂投资14亿美元，生产新一代混动SUV与皮卡。",
+   "chain": "车企加码美国混动产能→关税与本土化布局→美股汽车链分化→A股零部件出口影响有限",
+   "impact": 4,
    "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/the-stock-at-the-center-of-the-ai-collapse-is-cracking-options-traders-are-pouncing.html",
-   "ts": "2026-12-10T19:47:19+00:00"
+   "url": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
+   "ts": "2026-12-11T09:00:01+00:00"
   },
   {
    "cat": "ai",
-   "title": "AI股拖累美股抛售 债券获避险买盘",
-   "brief": "AI相关股票领跌引发美股抛售，资金转向债券避险，风险偏好降温。",
-   "chain": "AI股抛售→美股风险偏好回落→A股算力链情绪承压、资金偏防御",
-   "impact": 7,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PbVRRbzZDZXZrUXNNOVNteFhjMDZlejdqMFREclFDS3V4cGtyQjVSWXlIVUJLVlk1Sk10MmRYZFVsV0hCX0VGR2VSbWQ2WDVZbmVfZVd0ZGdwOHVOWVNTVVVVRTdRSEFqN2o0OGxQTHpUUzBUellvZmZVaw?oc=5",
-   "ts": "2026-12-10T23:00:59+00:00"
+   "title": "英伟达系Nscale签千亿美元AI协议急寻融资",
+   "brief": "获英伟达支持的Nscale已签署约1000亿美元AI协议，正紧急筹措资金以支撑扩张。",
+   "chain": "AI基建订单激增→融资需求与杠杆风险上升→美股AI算力链估值分化→A股算力链情绪联动",
+   "impact": 8,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+   "ts": "Fri, 11 Dec 2026 12:42:27 GMT"
+  },
+  {
+   "cat": "ai",
+   "title": "盖茨警告AI普及下网络攻击将每周发生",
+   "brief": "比尔·盖茨警告随AI扩散网络攻击将“每周发生”，业界呼吁加强AI监管。",
+   "chain": "AI安全风险升温→监管预期加强→美股AI软件与安全板块分化→A股AI安全概念受关注",
+   "impact": 5,
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+   "ts": "2026-12-11T11:34:51+00:00"
+  },
+  {
+   "cat": "ai",
+   "title": "欧洲拟立法禁止AI裁员",
+   "brief": "欧洲可能很快立法禁止以AI为由解雇员工，AI治理与劳工保护议题升温。",
+   "chain": "欧洲AI用工监管趋严→企业AI落地成本上升→美股AI应用板块预期调整→A股AI治理概念联动",
+   "impact": 4,
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html",
+   "ts": "Thu, 10 Dec 2026 13:28:56 GMT"
   }
  ]
 }
