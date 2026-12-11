@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-12",
- "fetched_at": "2026-12-12T01:08+08:00",
+ "fetched_at": "2026-12-12T03:51+08:00",
  "meta": {
   "counts": {
    "TechCabal": 10,
@@ -15,14 +15,44 @@
    "Zimbabwe Situation": 1,
    "African Business": 4,
    "非洲科技·聚合": 7,
-   "中非科技·聚合": 17
+   "中非科技·聚合": 15
   },
   "total": 60,
-  "ai_flagged": 16,
+  "ai_flagged": 15,
   "aiinfra_flagged": 1,
   "countries": 4
  },
  "items": [
+  {
+   "title": "UK doubles Skilled Worker settlement wait to 10 years from 2027",
+   "brief": "Tech workers whose pay clears £50,271 are among the least exposed.",
+   "source": "Condia",
+   "url": "https://thecondia.com/uk-skilled-worker-settlement-wait-10-years/",
+   "date": "Fri, 11 Dec 2026 19:27:16 +0000",
+   "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Top NMG executives bow out as over 90 staff take voluntary retirement offer",
+   "brief": "More than 90 employees of Nation Media Group (NMG) opted for the company’s voluntary early retirement programme by the December 8 deadline",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/11/top-nmg-execs-90-staff-retire-offer/",
+   "date": "Fri, 11 Dec 2026 18:38:48 +0000",
+   "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Bamboo issues second security alert in two months after account breach",
+   "brief": "The latest breach affected accounts on Bamboo’s own platform, where customers buy and sell shares, and withdraw money. It comes as the firm expands access to Nigeria’s stock market.",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/11/bamboo-fintech-data-breach/",
+   "date": "Fri, 11 Dec 2026 18:36:11 +0000",
+   "country": "🇳🇬 尼日利亚",
+   "is_ai": false,
+   "is_aiinfra": false
+  },
   {
    "title": "MTN’s Telkom Talks Put Openserve’s Fibre at the Centre",
    "brief": "As data traffic climbs and capital intensity rises, South Africa’s major operators face sharp choices over owning fixed access networks rather than relying solely on ......",
@@ -80,6 +110,16 @@
    "url": "https://techafricanews.com/2026/12/11/visa-partners-oura-to-offer-wellness-benefits-to-infinite-cardholders-in-uae-and-saudi-arabia/",
    "date": "Fri, 11 Dec 2026 13:14:36 +0000",
    "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Cyber Criminals Poke Holes Across South Africa’s Economy",
+   "brief": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOa2xtd1daUHBNN21vRkpvWl9UVUdtaGlYWTZZLVYzVVZUT0JsVldMUFFiOGY3RkI2dVhGWHFfbTFrUTFCWUxIVC15Rmg5N0s5cl9MZDZtbmtWSkI4cVl1MmJJVlFRUF83UkxyY2I3QWZ3WXFieTIxNnFMRTBJRE",
+   "source": "Bloomberg.com·聚合",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa2xtd1daUHBNN21vRkpvWl9UVUdtaGlYWTZZLVYzVVZUT0JsVldMUFFiOGY3RkI2dVhGWHFfbTFrUTFCWUxIVC15Rmg5N0s5cl9MZDZtbmtWSkI4cVl1MmJJVlFRUF83UkxyY2I3QWZ3WXFieTIxNnFMRTBJREoxeVFyb1FpOG9XNFZIQ0szMnMxb0QwaGVnUUtVQlpabTFFV1lnTDBvVlpwbGtr?oc=5",
+   "date": "Fri, 11 Dec 2026 13:00:31 GMT",
+   "country": "🇿🇦 南非",
    "is_ai": false,
    "is_aiinfra": false
   },
@@ -484,16 +524,6 @@
    "is_aiinfra": false
   },
   {
-   "title": "From CorelDRAW to iOS apps: How Runor Jiroma turns curiosity into craft",
-   "brief": "Runor Jiroma can get excited about an idea long before he knows where it will lead. Sometimes, the thrill lies in seeing if he can make it real. Following that instinct has pushed the designer and visual artist to experi",
-   "source": "TechCabal",
-   "url": "https://techcabal.com/2026/12/09/runor-jiroma-turns-curiosity-into-craft/",
-   "date": "Wed, 09 Dec 2026 16:05:02 +0000",
-   "country": null,
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
    "title": "ClearBank agrees to buy Inmar Services to enter the US market",
    "brief": "ClearBank will buy Inmar Services, a US-based subsidiary of Inmar Inc., to enter the American market with 48 state money transmitter licences.",
    "source": "Condia",
@@ -520,16 +550,6 @@
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ2djMUhKRW9MamN4QWItMEt1RmIwU25WaGYwS3R2MWtBNy1Fb0o2R3NlRE1GRFRDdF9nVjVqbVRTcUdLbm92aWpwSWxBeXZPaXV3amNTZGhXYk4yZUl5QTJkVENMZTVLSGctX0tGa1VvN2g0R1QwdGgtcS1hN2YySjBraTNnS0ZmUlB2TWIzRTFsd0FFLTlIVFotR21DOXl1Z1dn?oc=5",
    "date": "Wed, 09 Dec 2026 12:04:00 GMT",
    "country": "🇰🇪 肯尼亚",
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "BLord, Tinubu and Dangote: Nigeria’s most-searched people of 2026",
-   "brief": "A businessman caught in a public dispute over his phone business, a president preparing to seek a second term and an industrialist opening his refinery to public investors were among the Nigerians who drew heavy search i",
-   "source": "TechCabal",
-   "url": "https://techcabal.com/2026/12/09/blord-tinubu-dangote-nigeria-2026/",
-   "date": "Wed, 09 Dec 2026 11:17:35 +0000",
-   "country": "🇳🇬 尼日利亚",
    "is_ai": false,
    "is_aiinfra": false
   },
@@ -574,16 +594,6 @@
    "is_aiinfra": false
   },
   {
-   "title": "AI threats challenge Africa's cyber defences",
-   "brief": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQcGJGRHRPdnlMcEV3R21TbTV4eG5ZTkJhT0Z3TGlZdktqd3R1RGN2eGpwdGQ4VGFSckVIWXk0aUNMZ1RWUHpWMG1XeThMLUM1cEpNdHFtNXJxQ0dXYVJ2T0JMWHp2Y2NmMnFXd2d0dVB5TnVScF9qTHVjR3N5ZD",
-   "source": "ITWeb Africa·聚合",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcGJGRHRPdnlMcEV3R21TbTV4eG5ZTkJhT0Z3TGlZdktqd3R1RGN2eGpwdGQ4VGFSckVIWXk0aUNMZ1RWUHpWMG1XeThMLUM1cEpNdHFtNXJxQ0dXYVJ2T0JMWHp2Y2NmMnFXd2d0dVB5TnVScF9qTHVjR3N5ZDEwTEpxTVBCbzNvNHNpSmNMeG9PRUU?oc=5",
-   "date": "Wed, 09 Dec 2026 08:20:18 GMT",
-   "country": null,
-   "is_ai": true,
-   "is_aiinfra": false
-  },
-  {
    "title": "Make or break executive AI decisions",
    "brief": "The problem is not that directors know too little about AI. It is that nothing in the boardroom is designed to show them how little they know.",
    "source": "ITWeb Africa",
@@ -610,16 +620,6 @@
    "url": "https://www.itweb.co.za/article/intersystems-promotes-alex-macleod-to-vice-president-healthcare-solutions/RgeVDMPR2kZvKJN3",
    "date": "Tue, 08 Dec 2026 17:00:00 +0200",
    "country": null,
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Payaza taps ex-LemFi executive for Americas expansion",
-   "brief": "Payaza appoints former LemFi executive Philip Daniel to lead growth and expansion in the Americas as the Nigerian fintech scales its international payments business.",
-   "source": "Condia",
-   "url": "https://thecondia.com/payaza-appoints-former-lemfi-executive-philip-daniel-americas-expansion/",
-   "date": "Tue, 08 Dec 2026 14:30:54 +0000",
-   "country": "🇳🇬 尼日利亚",
    "is_ai": false,
    "is_aiinfra": false
   }
