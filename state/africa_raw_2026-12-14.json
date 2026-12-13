@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-14",
- "fetched_at": "2026-12-14T02:02+08:00",
+ "fetched_at": "2026-12-14T06:20+08:00",
  "meta": {
   "counts": {
    "TechCabal": 10,
@@ -12,15 +12,15 @@
    "Condia": 25,
    "ITWeb Africa": 25,
    "Club of Mozambique": 0,
-   "Zimbabwe Situation": 1,
+   "Zimbabwe Situation": 0,
    "African Business": 4,
-   "非洲科技·聚合": 6,
+   "非洲科技·聚合": 5,
    "中非科技·聚合": 12
   },
   "total": 60,
-  "ai_flagged": 19,
+  "ai_flagged": 18,
   "aiinfra_flagged": 2,
-  "countries": 4
+  "countries": 3
  },
  "items": [
   {
@@ -30,16 +30,6 @@
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10WHExNGFyUHhLWUQ3NHBXQ0p3YzRvSUIxcE0tQUcwWFNEcXpGbjA0ZVJjSUhiVDcyT2lxYWpfZnh1Sm56Rm5GT1FIV1hXQTZOZ0hxYWRaNThzNG1YaU5US1otUTNVQW1YMEtfZHZNUllVdlEyTURsWWc5RQ?oc=5",
    "date": "Sun, 13 Dec 2026 06:57:33 GMT",
    "country": "🇿🇦 南非",
-   "is_ai": true,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Zim signs air services deals with nine countries",
-   "brief": "Freeman Razemba Senior Reporter ZIMBABWE has concluded air services agreements and memoranda of understanding with nine countries, including the United States, in a major push to expand international air connectivity, at",
-   "source": "Zimbabwe Situation",
-   "url": "https://www.zimbabwesituation.com/news/zim-signs-air-services-deals-with-nine-countries/",
-   "date": "Sun, 13 Dec 2026 04:22:28 +0000",
-   "country": "🇿🇼 津巴布韦",
    "is_ai": true,
    "is_aiinfra": false
   },
@@ -231,16 +221,6 @@
    "date": "Fri, 11 Dec 2026 13:41:40 +0200",
    "country": null,
    "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Africa adopts new commitments on AI and decent work",
-   "brief": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE1pQ1AyUVYxeDg1dElDaC1FUWFYM1JQSFZaRGN1NXFiV01icE43V2hfU3dfMTFXalhHZjNlRkRMRXdjSU1WSjlOMXo2WUIwaXk2cGpubmZwTk13LWh6elprLUF1ZzhCUHBuU3MwamxyNEZTVElzZHVn?oc=5\" tar",
-   "source": "Digital Watch Observatory·聚合",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1pQ1AyUVYxeDg1dElDaC1FUWFYM1JQSFZaRGN1NXFiV01icE43V2hfU3dfMTFXalhHZjNlRkRMRXdjSU1WSjlOMXo2WUIwaXk2cGpubmZwTk13LWh6elprLUF1ZzhCUHBuU3MwamxyNEZTVElzZHVn?oc=5",
-   "date": "Fri, 11 Dec 2026 10:56:44 GMT",
-   "country": null,
-   "is_ai": true,
    "is_aiinfra": false
   },
   {
@@ -621,6 +601,26 @@
    "date": "Wed, 09 Dec 2026 09:12:00 GMT",
    "country": null,
    "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "INEC launches downloadable PVC portal ahead of 2027 elections: How to get yours",
+   "brief": "INEC has opened its downloadable PVC portal to voters with eligible card replacement, transfer or voter information update requests ahead of the 2027 general elections. Here's how the service works and how to access it.",
+   "source": "Condia",
+   "url": "https://thecondia.com/inec-downloadable-pvc-portal/",
+   "date": "Wed, 09 Dec 2026 08:55:56 +0000",
+   "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Make or break executive AI decisions",
+   "brief": "The problem is not that directors know too little about AI. It is that nothing in the boardroom is designed to show them how little they know.",
+   "source": "ITWeb Africa",
+   "url": "https://www.itweb.co.za/article/make-or-break-executive-ai-decisions/GxwQDM1DN317lPVo",
+   "date": "Wed, 09 Dec 2026 08:44:21 +0200",
+   "country": null,
+   "is_ai": true,
    "is_aiinfra": false
   }
  ]
