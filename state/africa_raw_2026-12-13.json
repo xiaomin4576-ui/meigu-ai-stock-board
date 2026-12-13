@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-13",
- "fetched_at": "2026-12-13T13:25+08:00",
+ "fetched_at": "2026-12-13T21:16+08:00",
  "meta": {
   "counts": {
    "TechCabal": 10,
@@ -12,17 +12,37 @@
    "Condia": 25,
    "ITWeb Africa": 25,
    "Club of Mozambique": 0,
-   "Zimbabwe Situation": 0,
+   "Zimbabwe Situation": 1,
    "African Business": 4,
-   "非洲科技·聚合": 4,
-   "中非科技·聚合": 13
+   "非洲科技·聚合": 6,
+   "中非科技·聚合": 12
   },
   "total": 60,
-  "ai_flagged": 17,
+  "ai_flagged": 19,
   "aiinfra_flagged": 2,
-  "countries": 3
+  "countries": 4
  },
  "items": [
+  {
+   "title": "South Africa and OpenAI discuss collaboration on AI",
+   "brief": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE10WHExNGFyUHhLWUQ3NHBXQ0p3YzRvSUIxcE0tQUcwWFNEcXpGbjA0ZVJjSUhiVDcyT2lxYWpfZnh1Sm56Rm5GT1FIV1hXQTZOZ0hxYWRaNThzNG1YaU5US1otUTNVQW1YMEtfZHZNUllVdlEyTURsWWc5RQ?oc=",
+   "source": "Digital Watch Observatory·聚合",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10WHExNGFyUHhLWUQ3NHBXQ0p3YzRvSUIxcE0tQUcwWFNEcXpGbjA0ZVJjSUhiVDcyT2lxYWpfZnh1Sm56Rm5GT1FIV1hXQTZOZ0hxYWRaNThzNG1YaU5US1otUTNVQW1YMEtfZHZNUllVdlEyTURsWWc5RQ?oc=5",
+   "date": "Sun, 13 Dec 2026 06:57:33 GMT",
+   "country": "🇿🇦 南非",
+   "is_ai": true,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Zim signs air services deals with nine countries",
+   "brief": "Freeman Razemba Senior Reporter ZIMBABWE has concluded air services agreements and memoranda of understanding with nine countries, including the United States, in a major push to expand international air connectivity, at",
+   "source": "Zimbabwe Situation",
+   "url": "https://www.zimbabwesituation.com/news/zim-signs-air-services-deals-with-nine-countries/",
+   "date": "Sun, 13 Dec 2026 04:22:28 +0000",
+   "country": "🇿🇼 津巴布韦",
+   "is_ai": true,
+   "is_aiinfra": false
+  },
   {
    "title": "A case for asking: Adesuwa Omoruyi on making opportunities for herself",
    "brief": "At just two months into her marketing career, Adesuwa Omoruyi asked to become a co-founder. It was only the beginning of her unlikely journey.",
@@ -211,6 +231,16 @@
    "date": "Fri, 11 Dec 2026 13:41:40 +0200",
    "country": null,
    "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Africa adopts new commitments on AI and decent work",
+   "brief": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE1pQ1AyUVYxeDg1dElDaC1FUWFYM1JQSFZaRGN1NXFiV01icE43V2hfU3dfMTFXalhHZjNlRkRMRXdjSU1WSjlOMXo2WUIwaXk2cGpubmZwTk13LWh6elprLUF1ZzhCUHBuU3MwamxyNEZTVElzZHVn?oc=5\" tar",
+   "source": "Digital Watch Observatory·聚合",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1pQ1AyUVYxeDg1dElDaC1FUWFYM1JQSFZaRGN1NXFiV01icE43V2hfU3dfMTFXalhHZjNlRkRMRXdjSU1WSjlOMXo2WUIwaXk2cGpubmZwTk13LWh6elprLUF1ZzhCUHBuU3MwamxyNEZTVElzZHVn?oc=5",
+   "date": "Fri, 11 Dec 2026 10:56:44 GMT",
+   "country": null,
+   "is_ai": true,
    "is_aiinfra": false
   },
   {
@@ -589,36 +619,6 @@
    "source": "Japan Wire by Kyodo News·聚合",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10V2F3dW9sUGlhQzEyTGFxTnJ0bVJXeDJpN2hyQVUyMzRoYS16azkyQ0VZb3Bqd2FBSmFBT0dDQ2diNXJ4WXEtZXBBR29MdFl1QUtHdl95S2tVUQ?oc=5",
    "date": "Wed, 09 Dec 2026 09:12:00 GMT",
-   "country": null,
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "INEC launches downloadable PVC portal ahead of 2027 elections: How to get yours",
-   "brief": "INEC has opened its downloadable PVC portal to voters with eligible card replacement, transfer or voter information update requests ahead of the 2027 general elections. Here's how the service works and how to access it.",
-   "source": "Condia",
-   "url": "https://thecondia.com/inec-downloadable-pvc-portal/",
-   "date": "Wed, 09 Dec 2026 08:55:56 +0000",
-   "country": null,
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Make or break executive AI decisions",
-   "brief": "The problem is not that directors know too little about AI. It is that nothing in the boardroom is designed to show them how little they know.",
-   "source": "ITWeb Africa",
-   "url": "https://www.itweb.co.za/article/make-or-break-executive-ai-decisions/GxwQDM1DN317lPVo",
-   "date": "Wed, 09 Dec 2026 08:44:21 +0200",
-   "country": null,
-   "is_ai": true,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Zuri Health buys back early investors’ stakes",
-   "brief": "Profitable digital health startup Zuri Health buys back 2022 SAFE stakes from early investors using cash flow amid tough African VC exit conditions.",
-   "source": "Condia",
-   "url": "https://thecondia.com/zuri-health-buys-back-early-investors-stakes/",
-   "date": "Tue, 08 Dec 2026 15:24:27 +0000",
    "country": null,
    "is_ai": false,
    "is_aiinfra": false
