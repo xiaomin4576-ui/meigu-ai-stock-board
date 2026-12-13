@@ -1,40 +1,50 @@
 {
  "asof": "2026-12-13",
  "generated_by": "deepseek-chat",
- "generated_at": "2026-12-13T06:48+08:00",
+ "generated_at": "2026-12-13T10:53+08:00",
  "guard": {
   "url_dups_dropped": 0,
-  "cross_day_suppressed": 12,
+  "cross_day_suppressed": 11,
   "cluster_label": "",
   "cluster_dropped": [],
   "backfilled": 0
  },
  "items": [
   {
-   "cat": "macro",
-   "title": "特朗普拟G20签越南贸易协议并会晤习近平",
-   "brief": "特朗普预计在G20峰会期间与越南签署贸易协议，并与中国国家主席习近平会晤，市场关注中美贸易缓和信号。",
-   "chain": "中美高层会晤预期升温→风险偏好修复利好美股科技成长→映射A股出口链与算力硬件情绪",
+   "cat": "geo",
+   "title": "胡塞武装称袭击吉达港与沙特石油管道",
+   "brief": "胡塞武装宣称对沙特吉达港及石油管道发动袭击，红海与沙特能源设施风险再度升温。",
+   "chain": "红海航运与沙特出口风险上升→避险情绪压制美股风险偏好→A股算力链短期承压",
    "impact": 8,
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
-   "ts": "2026-12-12T20:28:14+00:00"
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEg1YVNyOFJfMjJSbEZFaHZtb2JLV0txOFUxVFFHOGNKR1cwemt4ZjBCWWt5d1hTaEtkcHlUZUxzQTZMc3FzOWE1b0FGaTBSS1RHSXplSzU0VGhCTkxmd1lFTzBmZGpEanlVbXlFQkhxRWZTWjNRdEJSY0t0QndnMUNtckY5d0haUGptVnV3cWdCYTBWQ2FZb0E0M3Myb2NOaXFiTFdobC01Mm1nNThQeFBQNA?oc=5",
+   "ts": "2026-12-12T20:54:19+00:00"
+  },
+  {
+   "cat": "oil",
+   "title": "科技抛售拖累全球股市 油价跌至数月低点",
+   "brief": "科技股抛售蔓延至全球股市，同时原油价格跌至数月低位，风险资产同步走弱。",
+   "chain": "需求担忧叠加风险资产抛售→Brent/WTI跌至数月低点→东非油气项目售价与现金流承压",
+   "impact": 7,
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/2026/12/11/briefing-room-tech-selloff-stocks.html",
+   "ts": "Fri, 11 Dec 2026 11:51:30 GMT"
   },
   {
    "cat": "macro",
-   "title": "特朗普将在G20峰会末设宴招待习近平",
-   "brief": "白宫确认特朗普将在G20峰会结束时为习近平设晚宴，为中美经贸磋商提供高层对话窗口。",
-   "chain": "元首外交缓和预期→美股风险溢价回落→A股外资偏好与科技板块情绪受益",
-   "impact": 7,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeFdRSDFvQUs0Rjl6Vzd2TGxrLU5WNm1veXZlUUVEUldTdnBlMHR5OFA5N3JXWUpVZkJhdmV0SkpGMjlnMkJvMXhadndyWFVXNDRYSF9YSkNYaTdRLWRvWDdlUEdZMW1heEEzcXBBWUZfemdvTTFBV2Z3VjliOHdBTWNHVkpleEJYSEQtcg?oc=5",
-   "ts": "2026-12-12T16:23:57+00:00"
+   "title": "AI融资担忧叠加鹰派美联储 重挫美股",
+   "brief": "市场担忧AI相关融资过热，叠加美联储偏鹰表态，美股承压，机构调仓并择机买入。",
+   "chain": "鹰派美联储抬升贴现率+AI融资担忧→美股AI高久期股承压→A股算力链情绪受抑",
+   "impact": 8,
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
+   "ts": "2026-12-12T15:33:14+00:00"
   },
   {
    "cat": "macro",
    "title": "特朗普签署拨款法案避免政府停摆",
-   "brief": "特朗普签署临时拨款法案，避免联邦政府关门，短期消除财政不确定性对市场的扰动。",
-   "chain": "停摆风险解除→美债与美元波动收敛→A股风险偏好边际改善",
+   "brief": "特朗普签署临时拨款法案，避免联邦政府关门，短期消除财政不确定性。",
+   "chain": "政府停摆风险解除→美股风险偏好边际修复→A股算力链情绪偏稳",
    "impact": 6,
    "source": "CNBC World",
    "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
@@ -42,120 +52,70 @@
   },
   {
    "cat": "macro",
-   "title": "AI融资担忧叠加鹰派美联储重挫美股",
-   "brief": "市场担忧AI相关融资过热，叠加美联储偏鹰表态，美股承压，机构调仓并择机买入部分标的。",
-   "chain": "鹰派美联储抬升贴现率+AI融资担忧→美股高久期AI股承压→A股算力链估值情绪受抑",
+   "title": "IMF完成最终审查 埃及获23亿美元资金",
+   "brief": "IMF完成对埃及的最终审查，埃及获得23亿美元融资，缓解其外部融资压力。",
+   "chain": "新兴市场融资压力缓解→美元与风险偏好边际改善→对东非区域能源投资环境偏正面",
+   "impact": 5,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZUJSOWhubEFSdEw2d21uZWFsQm5VYjZUTnpFbThBZy1ZaVRpVm1zZXJFS21wWldwY1JaVXJ5Qm1SdkFjZXNJbmVBdWwyWmJXSE5KSmJ5RHJpNnV2WjJaOEhZUTFSdFRWQWp2aVpSZjFYWVp5cHluTXU3SmRGSlVDU0FybzVraUdmSkJ3UWJONVNHa19ldXZrU1J6clBGQXpHYmZRaDJIbS1qTnlZcEdEMWVB?oc=5",
+   "ts": "2026-12-12T15:26:16+00:00"
+  },
+  {
+   "cat": "geo",
+   "title": "特朗普拟G20签越南贸易协议并会晤习近平",
+   "brief": "特朗普预计在G20峰会与越南签署贸易协议，并同中国国家主席习近平会晤。",
+   "chain": "贸易缓和预期→美股风险偏好改善→A股算力链与出口链情绪修复",
    "impact": 7,
    "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
-   "ts": "2026-12-12T15:33:14+00:00"
+   "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+   "ts": "2026-12-12T20:28:14+00:00"
   },
   {
-   "cat": "macro",
-   "title": "Janus Henderson警告牛市风险增长担忧升温",
-   "brief": "Janus Henderson发布牛市警告，称增长担忧上升但尚非需“躲到桌下”的极端情形。",
-   "chain": "增长担忧升温→美股周期与成长分化→A股顺周期与算力链情绪分化",
+   "cat": "geo",
+   "title": "美方：沙特承认以色列前不签核协议",
+   "brief": "美国表示在沙特承认以色列之前不会敲定沙特核电协议，中东外交与能源博弈延续。",
+   "chain": "中东外交进展受制→油价地缘溢价与美股能源板块波动→东非气价联动有限",
    "impact": 5,
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-   "ts": "Sat, 12 Dec 2026 18:00:01 GMT"
-  },
-  {
-   "cat": "geo",
-   "title": "沙特空袭也门拘留设施致数十人死亡",
-   "brief": "胡塞方面称沙特对也门一处拘留设施发动空袭，造成数十人死亡，红海与也门局势再度紧张。",
-   "chain": "也门冲突升级→中东地缘风险溢价上升→美股能源与防务板块波动，A股情绪偏防御",
-   "impact": 7,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXhENGNzdFZ6dDI0X0VRdk5fNTdFRS12Xzd3a3RUMmpLc2NBOThfWUpqWmVNRzBBa0g1cVBGa2JjcEdnM1BMa25HeW5IVE03UVRGRmMzN3NKZksxUW1UaFZkV2ZzUVVjTEtfZVV6QXVYZnRQcHBzNnRralIzb19zbE9TMDNTT21wY3dCVzgzN002M0E2TnRfUTRNQVBCMUN6ckh4bWxjOE9Mdk5hdG5ONVFn?oc=5",
-   "ts": "2026-12-12T18:34:20+00:00"
-  },
-  {
-   "cat": "geo",
-   "title": "美方称沙特承认以色列前不签核协议",
-   "brief": "美国表示在沙特承认以色列之前不会敲定沙特民用核协议，将核合作与地区外交正常化挂钩。",
-   "chain": "美沙以三方博弈→中东格局重塑预期→影响美股能源与防务，A股影响有限",
-   "impact": 6,
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa2dMMmNTcTAwNXlSQUNVaU9Kdk9ZQl85d3NSWGF0dEdNSnUwSzV2eTh0c2RlcXVwcDR1ZEFFNjd5SU5ZQ3lTWnQ2VUVzczUzX3A2a1lvNzh6NTVuMGgtTVR2MVA5S0hyalhTUGNxeHNrYk91WlJwS2RmbEl1Y19zN0FFMUZkVzFPbHVVMVJzdkhCVzk3dG80TFREZ0QtZXVDc2FIVWxRc0dYc3d6MVpBWFlNVjRfYzVrWnRmSWtHZlgwUGJm?oc=5",
    "ts": "2026-12-12T16:44:31+00:00"
   },
   {
-   "cat": "geo",
-   "title": "伊朗最高领袖拒绝出任什叶派最高权威",
-   "brief": "哈梅内伊拒绝承担什叶派最高宗教权威角色，伊朗内部与地区宗教影响力格局存变数。",
-   "chain": "伊朗权力结构信号→中东不确定性延续→油价风险溢价与美股能源板块敏感",
-   "impact": 5,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUlhzZzN0aHF2dmJJMDVtWElUQ1NnTXQzd3oxLXlNSVlKNEh2bVNQRGw1VFVOY1V3cGNseUpvM0VvYTFyYlZOZ1ZoT1EtLU1NV2xGVUxqUmVzSWo2SmZDVUI0RlNsa0ljMXZEMHA0RThNQ0tMWXhrQUFYN2h2am9aalFVM3Q0ZEd1aC1NVlJzX0MxN0FYdU9OanFERV9IVUxYSFc5U0tBNHpVYWZfdHdDekNtSVpSTjJwR2ZlMGp6ZzhpcFRRcXpubDNUSVU5WjA?oc=5",
-   "ts": "2026-12-12T16:50:49+00:00"
-  },
-  {
-   "cat": "geo",
-   "title": "加泰罗尼亚分离主义者普伊格德蒙特返西",
-   "brief": "普伊格德蒙特结束流亡返回西班牙，誓言重启独立运动，西班牙政治风险上升。",
-   "chain": "西班牙政治风险升温→欧元区资产波动→对美股与A股传导有限",
-   "impact": 4,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTUQxY0RzbW45d25JYzlyMU10NEI4ckFQeklnZnBYMExMS2phaTFsSC1CSFNDR2pMTmRld0tYTHJWeXkyeGNHazEyZEtwaVNEMXJmS0VaTkxZWEVZenpNdGEzTDhqT3c4R2duLTFYRDZfeENtZUxIdzVWTVNDTXV3dzgyWUpGNjBkQk5IU1MxeW9VeFRTeG1zZWpJR00wUFhYUGhSeVFfMTVPNEZTSkd0Smt5cm5oRlE?oc=5",
-   "ts": "2026-12-12T14:03:49+00:00"
-  },
-  {
-   "cat": "oil",
-   "title": "科技股抛售拖累全球股市 油价跌至数月低点",
-   "brief": "科技股抛售波及全球股市，同时原油价格跌至数月低位，市场风险偏好与能源需求预期同步走弱。",
-   "chain": "科技抛售+油价跌至数月低点→Brent/WTI走弱→莫桑比克油气售价与项目经济性承压",
-   "impact": 8,
-   "source": "CNBC Tech",
-   "url": "https://www.cnbc.com/2026/12/11/briefing-room-tech-selloff-stocks.html",
-   "ts": "Fri, 11 Dec 2026 11:51:30 GMT"
-  },
-  {
-   "cat": "oil",
-   "title": "油价下跌推动美股多数收高、债券上涨",
-   "brief": "油价回落带动美股多数收涨、债券走强，能源价格走软缓解通胀与利率压力。",
-   "chain": "油价回落→通胀预期降温利好债市→莫桑比克油气收入端承压但融资环境改善",
-   "impact": 6,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5",
-   "ts": "2026-12-11T23:32:38+00:00"
-  },
-  {
-   "cat": "oil",
-   "title": "美国石油钻机数微升之际油价大跌",
-   "brief": "美国石油钻机数量小幅增加，而油价同期大幅下挫，供需与资本开支信号背离。",
-   "chain": "钻机数微升+油价下跌→美国供给弹性仍在→全球油价中枢承压，东非项目回报受抑",
-   "impact": 5,
-   "source": "OilPrice",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Oil-Drilling-Inches-Up-Just-as-Prices-Crash.html",
-   "ts": "Fri, 11 Dec 2026 13:30:00 -0600"
-  },
-  {
-   "cat": "oil",
+   "cat": "gas",
    "title": "委内瑞拉石油复苏背后的严峻经济账",
-   "brief": "分析委内瑞拉石油产量回升的经济可行性，制裁与投资不足仍是主要制约。",
-   "chain": "委内瑞拉供给回归预期→边际增加全球原油供给→对莫桑比克油气价格形成温和压制",
+   "brief": "分析委内瑞拉石油产量回升的经济现实与制约，全球重质原油供应格局生变。",
+   "chain": "重质原油供应增加→全球油价与LNG替代需求边际变化→东非气价竞争格局需跟踪",
    "impact": 4,
    "source": "OilPrice",
    "url": "https://oilprice.com/Energy/Energy-General/The-Harsh-Economics-Behind-Venezuelas-Oil-Comeback.html",
    "ts": "Fri, 11 Dec 2026 17:00:00 -0600"
   },
   {
-   "cat": "gas",
-   "title": "中国与欧洲引领全球电气化浪潮",
-   "brief": "中国和欧洲推动全球电气化进程加速，电力需求结构变化影响天然气与LNG长期需求。",
-   "chain": "电气化加速→天然气发电需求结构分化→影响全球LNG长期需求，莫桑比克LNG买家结构受关注",
+   "cat": "oil",
+   "title": "廉价对冲到期 航空公司燃油支出增18%",
+   "brief": "航空公司的低价燃油对冲陆续到期，燃油支出预计上升18%，航油需求与成本承压。",
+   "chain": "航油成本上升→原油需求端边际走弱→东非油气销售价格弹性受限",
+   "impact": 4,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Energy/Energy-General/Airlines-Face-18-Higher-Fuel-Spending-as-Cheap-Hedges-Expire.html",
+   "ts": "Sat, 12 Dec 2026 18:00:00 -0600"
+  },
+  {
+   "cat": "oil",
+   "title": "油价暴跌之际 美国石油钻机数小幅回升",
+   "brief": "美国原油钻机数在油价大跌背景下仍小幅增加，供应端韧性对油价构成压力。",
+   "chain": "美国供应韧性+油价下行→Brent/WTI承压→莫桑比克LNG项目经济性受考验",
    "impact": 5,
    "source": "OilPrice",
-   "url": "https://oilprice.com/Energy/Energy-General/China-and-Europe-Lead-a-Global-Push-for-Electrification.html",
-   "ts": "Sat, 12 Dec 2026 14:00:00 -0600"
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Oil-Drilling-Inches-Up-Just-as-Prices-Crash.html",
+   "ts": "Fri, 11 Dec 2026 13:30:00 -0600"
   },
   {
    "cat": "tech",
    "title": "OpenAI设立首个中国大陆子公司",
-   "brief": "OpenAI在中国大陆设立首家子公司，标志其在中国市场布局出现新动向，引发合规与监管关注。",
-   "chain": "OpenAI入华布局→中美AI竞争与合规博弈→映射A股AI应用与算力链情绪",
-   "impact": 7,
+   "brief": "OpenAI在中国大陆设立首家子公司，标志其对中国市场的布局出现新动向。",
+   "chain": "OpenAI落地中国→中美AI竞争与合规格局变化→A股算力链与AI应用链情绪波动",
+   "impact": 6,
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON0JPblJjX09SX1NXRnVsdDNiY00xSTFUV0owdElWQWl0TzdMU3A0S0JsSEpET1ZlbFFGX2taQXlINGtTazdxRmZMTjJmY1FDa3c0M3BRVUJsWElCU2dVaG5aLVRyVnRSdW5OM1JWeUpPRTVFZFJaWnAxTEFDenE2cUZCbVF6RUZwcERHa2RueEhSU1ViR18wZkNB?oc=5",
    "ts": "2026-12-12T03:13:23+00:00"
@@ -163,18 +123,18 @@
   {
    "cat": "tech",
    "title": "纳斯达克与Cboe加速推进代币化证券",
-   "brief": "纳斯达克和Cboe加快布局代币化证券，推动华尔街交易基础设施向链上迁移。",
-   "chain": "代币化证券推进→美股金融基础设施升级→映射A股金融科技与区块链概念",
+   "brief": "纳斯达克与Cboe加快布局代币化证券，华尔街交易基础设施数字化提速。",
+   "chain": "代币化证券推进→美股金融科技与交易所估值重估→A股区块链与金融IT链受关注",
    "impact": 5,
    "source": "CNBC Tech",
    "url": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
    "ts": "Thu, 10 Dec 2026 20:59:16 GMT"
   },
   {
-   "cat": "tech",
+   "cat": "ai",
    "title": "亚马逊Fauna拟造“人人可用”机器人",
-   "brief": "亚马逊旗下Fauna Robotics称目标是让机器人进入每个家庭，但人形机器人仍处早期阶段。",
-   "chain": "人形机器人落地预期→美股机器人产业链情绪→映射A股机器人零部件与算力链",
+   "brief": "亚马逊旗下Fauna Robotics称目标是让机器人进入每个家庭，人形机器人仍有距离。",
+   "chain": "人形机器人落地预期→美股AI硬件与机器人板块→A股机器人及算力链映射",
    "impact": 5,
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
@@ -182,13 +142,33 @@
   },
   {
    "cat": "ai",
-   "title": "16岁少年通宵做AI副业单日入2.3万美元",
-   "brief": "一名16岁少年用AI搭建副业，单日收入2.3万美元，凸显AI降低创业门槛的双面效应。",
-   "chain": "AI应用变现案例→强化AI落地预期→映射A股AI应用与算力需求情绪",
+   "title": "16岁少年通宵做AI副业 单日入账2.3万美元",
+   "brief": "一名16岁少年用AI搭建副业，单日收入达2.3万美元，显示AI创业门槛下降。",
+   "chain": "AI应用变现案例增多→美股AI应用层情绪→A股AI应用与算力需求预期",
    "impact": 3,
    "source": "CNBC",
    "url": "https://www.cnbc.com/make-it/2026/12/12/evan-coxon-ride-fx-ai-side-hustle.html",
    "ts": "2026-12-12T13:00:01+00:00"
+  },
+  {
+   "cat": "macro",
+   "title": "Janus Henderson发牛市警告 增长担忧升温",
+   "brief": "Janus Henderson就牛市发出警告，称增长担忧上升，但并非“躲到桌下”的极端情形。",
+   "chain": "增长担忧升温→美股风险偏好与AI高久期股估值承压→A股算力链情绪偏谨慎",
+   "impact": 5,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+   "ts": "Sat, 12 Dec 2026 18:00:01 GMT"
+  },
+  {
+   "cat": "geo",
+   "title": "亲商市长搅动法国总统选情",
+   "brief": "一位亲商派市长正在改变法国总统选战格局，欧洲政治不确定性上升。",
+   "chain": "法国政治变数→欧洲风险偏好与欧元波动→对东非能源融资环境间接影响",
+   "impact": 4,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html",
+   "ts": "Sat, 12 Dec 2026 11:17:34 GMT"
   }
  ]
 }
