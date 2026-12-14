@@ -1,40 +1,50 @@
 {
  "asof": "2026-12-14",
  "generated_by": "deepseek-chat",
- "generated_at": "2026-12-14T10:31+08:00",
+ "generated_at": "2026-12-14T12:37+08:00",
  "guard": {
   "url_dups_dropped": 0,
-  "cross_day_suppressed": 20,
+  "cross_day_suppressed": 14,
   "cluster_label": "",
   "cluster_dropped": [],
   "backfilled": 0
  },
  "items": [
   {
+   "cat": "geo",
+   "title": "伊朗称霍尔木兹海峡水雷击中五艘油轮",
+   "brief": "伊朗称霍尔木兹海峡有水雷击中五艘油轮，美方否认任何船只被击中，双方说法矛盾，海峡通航风险升温。",
+   "chain": "海峡通航风险升温→油价地缘溢价与航运保费上行→美股能源板块获支撑、成长股承压→A股算力链风险偏好受抑",
+   "impact": 9,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVVUTDR5ckRsMlczQTJzTlY4RGItVEo5Zm5CeUdfUVViN2hzU2xjbEgxbUN6U2RmbDlUMW5FS0ZrQ2VLZ1lWTFVDeTRhUlNteF9tQmdzZ1hKZTc4b1FNM1JtQTRlTkVUUkVxaDRpTWQwV2pFdTBES3YzbGFiSS1GZ2ZfV01pOWJOMHpMZnpDYkZ1M1U1ejZ1a0VRN2EyTWdKSVFINngzc0pNdw?oc=5",
+   "ts": "2026-12-14T01:27:21+00:00"
+  },
+  {
+   "cat": "oil",
+   "title": "胡塞袭击担忧推动油价自四个月低点反弹",
+   "brief": "受胡塞武装可能再度袭击红海航运的担忧推动，油价从四个月低点反弹，市场重估中东供应与运输风险。",
+   "chain": "红海航运风险→Brent/WTI自低位反弹→东非近海油气项目经济性改善，但运费与保险成本上升需纳入莫桑比克LNG外运成本测算",
+   "impact": 8,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFlmTG1pZkViOENRS1BubGd1S1d2RkRFNm5sbFdYRTdhSVI1Q0RwbHJ1SkZVUGJ4T1luZnFVbkdoWUMtdXdIR3kxbndIM1dPMjd3MjFQOFR2LXpBUFRMekFqckxGNUNydGZtRkFrVW1DNHplbHJvOHZGU2VWREtwZDBzY2ZQT2pSdnBmY3JUTWcwQThIZTE4Z0l1WXAyWnBDMkRlZzlrZ3A?oc=5",
+   "ts": "2026-12-14T01:56:53+00:00"
+  },
+  {
    "cat": "gas",
-   "title": "埃克森美孚将批准莫桑比克大型LNG项目",
-   "brief": "据FT报道，埃克森美孚即将批准莫桑比克与巴布亚新几内亚的大型LNG项目，标志东非液化天然气开发提速。",
-   "chain": "新增LNG供给预期→全球气价与东非出口格局重塑→直接利好莫桑比克Cabo Delgado气源开发与Union当地油气经营",
+   "title": "埃克森美孚将批准莫桑比克与巴新大型LNG项目",
+   "brief": "据FT报道，埃克森美孚即将批准莫桑比克与巴布亚新几内亚的大型LNG项目，标志东非液化产能进入最终投资决策阶段。",
+   "chain": "莫桑比克LNG获FID→全球LNG中期供给增加、气价承压→对Union在莫桑比克油气经营构成直接竞争与配套服务机会",
    "impact": 9,
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmkyUHRaVWU4UkVYVHBVVkhHTVJObjlLcTdZR253MVh6RTluWkhpdGt1VXZCakNNWmxHWDBnWmJpME12S0N5QWVDOTN6NVFwbjBXbWhHQ29MdzhUSVJkMi1QM0RYdnF6a0g4RmlGeGVoNzBseHlwYnIzSHEzdjNPNjFmQ083Tjlfb3pxeVBGaW1uU1hHNU9MQmRDNnhISHJiblpfVkFORGllMHc4enQzUGs1bktVbU5keTRNd1N3?oc=5",
    "ts": "2026-12-14T01:32:38+00:00"
   },
   {
-   "cat": "geo",
-   "title": "伊朗称霍尔木兹海峡水雷击中五艘油轮",
-   "brief": "伊朗称水雷在霍尔木兹海峡击中五艘油轮，美方否认有船只被击中，双方说法矛盾、局势紧张。",
-   "chain": "海峡风险溢价上升→美股能源与航运板块波动、避险情绪抬头→A股算力链受风险偏好压制",
-   "impact": 9,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVVUTDR5ckRsMlczQTJzTlY4RGItVEo5Zm5CeUdfUVViN2hzU2xjbEgxbUN6U2RmbDlUMW5FS0ZrQ2VLZ1lWTFVDeTRhUlNteF9tQmdzZ1hKZTc4b1FNM1JtQTRlTkVUUkVxaDRpTWQwV2pFdTBES3YzbGFiSS1GZ2ZfV01pOWJOMHpMZnpDYkZ1M1U1ejZ1a0VRN2EyTWdKSVFINngzc0pNdw?oc=5",
-   "ts": "2026-12-13T20:31:12+00:00"
-  },
-  {
    "cat": "macro",
-   "title": "沃什终结“美联储看跌期权”",
-   "brief": "CNBC评论称沃什扼杀了美联储看跌期权，市场对政策托底的预期改变，股票策略需调整。",
-   "chain": "政策托底预期消失→美股高估值成长股承压、贴现率上行→A股算力链估值情绪受抑",
+   "title": "沃什终结“美联储看跌期权”，股市策略需调整",
+   "brief": "CNBC评论指出，美联储主席沃什的政策立场已终结市场依赖的“美联储看跌期权”，股票投资框架需相应调整。",
+   "chain": "美联储不再托底→美股高估值成长股贴现率与风险溢价重估→A股算力链估值情绪承压",
    "impact": 8,
    "source": "CNBC",
    "url": "https://www.cnbc.com/investingclub/2026/12/13/cramer-warsh-killed-the-fed-put-how-that-changes-our-approach-to-stocks.html",
@@ -42,143 +52,143 @@
   },
   {
    "cat": "macro",
-   "title": "美墨贸易协议G20难达成，关税施压升级",
-   "brief": "华盛顿加大关税压力，美墨在G20期间达成贸易协议的可能性下降，贸易摩擦升温。",
-   "chain": "关税升级→美股跨国与制造链承压、通胀预期扰动→A股出口链与算力硬件供应链情绪受压",
+   "title": "沃什或难再回避库克理事案",
+   "brief": "CNBC报道称，美联储主席沃什可能无法长期回避涉及理事库克的案件，美联储人事与独立性争议持续发酵。",
+   "chain": "美联储人事与独立性争议→政策路径不确定性上升→美股利率敏感板块波动→A股算力链风险偏好受抑",
    "impact": 7,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeDdyRnJWYk9NM3h5ZFpJRmlydVBHdUg2SWhJQWpoU3VWN1djYWp4R3pYT0lNR3YxN1ZoZk5jSTlzcWUyZGNZNnV1eVUzcmwyYW42dDlIcjI5b3p4ZDFnalFNSTNKaDd3anZZQ0RORHB0ZUhYNUt6OFhFeDJyTHR3MWpyRlhJTE1nbXphTFFid0ZMQ20tbGdQU0V5OU5aZGxQYlZXMUg3cFZQWWN2amtFODdlQ1FGcXZKWUxMMlRVVk5LUzN5YVRUV1hVM2k2c2gtRWNXUVZ3VmZDdw?oc=5",
-   "ts": "2026-12-13T00:25:17+00:00"
-  },
-  {
-   "cat": "macro",
-   "title": "特朗普将在G20与越南签署贸易协议",
-   "brief": "白宫称特朗普将在G20峰会期间与越南签署贸易协议，贸易布局再落一子。",
-   "chain": "贸易协议落地→美股供应链转移受益、风险偏好改善→A股电子与算力硬件转单链受关注",
-   "impact": 6,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDdNMFZERGx5dlZmcXltem10cUVrWW5lbUNrNzRFbk5SOVRsaU9HZU01MTFEbFpfTWRGQTd5YXl1THA2VHE3WVBUOFIxR0RKNjBBX00ta2FpZkFqT18zTEhfS0VXSGJybk9jUHg0c0hESjBTLTNwejdRN1Iwa0hlckstQ3ZOYnpjWm44UV9RLXVPRU1qTWt4QzBDVnBNbU5aRmNwWFNQakZwNGpfX2tGa1dRaS1YVEVN?oc=5",
-   "ts": "2026-12-12T20:00:32+00:00"
-  },
-  {
-   "cat": "macro",
-   "title": "加拿大与印度达成贸易协议",
-   "brief": "加印敲定贸易协议，含农产品关税让步与投资承诺，双边经贸关系回暖。",
-   "chain": "贸易缓和→美股相关出口与资源板块情绪改善→A股农产品与制造链间接传导",
-   "impact": 5,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5",
-   "ts": "2026-12-12T22:12:00+00:00"
-  },
-  {
-   "cat": "geo",
-   "title": "泽连斯基促盟友勿忽视俄攻击升级",
-   "brief": "泽连斯基呼吁盟友不要忽视俄罗斯日益加剧的攻击，俄乌局势持续紧张。",
-   "chain": "俄乌冲突升级→美股能源与防务板块获支撑、避险升温→A股算力链风险偏好受扰",
-   "impact": 7,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWZSU09WRXdlc2VmbVNvemxjem1jNnYwWFFEUmxGUGQwTC15dG1qTWMzbHRmUlNudEJiMmRIWFF2Yk1fWWpacGpyd05zaEtWRjJ1X3hWWWdjSEJRcGRjNTE1aDcyNVFLRXVVT2R6VkxrLTZVMnVfOFBlZ1YySi1QX182OWNXcHhLX2VibDV0MTROSk9LaEMxSkktLWFFZ1AzTzhj?oc=5",
-   "ts": "2026-12-13T17:21:53+00:00"
-  },
-  {
-   "cat": "geo",
-   "title": "内塔尼亚胡称“才刚开始”，抗议演成暴力",
-   "brief": "以色列抗议活动演变为暴力后，内塔尼亚胡称“我们才刚开始”，国内局势趋紧。",
-   "chain": "以色列内政动荡→中东地缘风险溢价、美股避险情绪→A股算力链情绪间接承压",
-   "impact": 5,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSjFWWVFXYlJ5R0E5U3ZuSHA3d01VUVdSQWtkR040cUxmMjg2MW5KUG9CdUZWNnB5bWUyTEFSa3U0YjBFOFMwUHRoS1pmbzNpbXQxQWNCMnRfN0txeEtLbzR5UWs0RDZtVkg5cFlGZUlCbVhGQ3FfNjNNcmlZYlN5SzNKNF91T0lsd29rQnlleUpBOUJISzVKS2dXUWRLdkNUQXJoVWpfamw2OGl0UGZsQ21nUTZTOEhl?oc=5",
-   "ts": "2026-12-13T14:24:07+00:00"
-  },
-  {
-   "cat": "oil",
-   "title": "埃克森圭亚那产量达110万桶/日",
-   "brief": "埃克森在圭亚那产量升至110万桶/日，但最新区块开发陷入停滞。",
-   "chain": "非OPEC增产→中期油价供给端承压→莫桑比克油气项目需关注全球供给宽松对气价油价的拖累",
-   "impact": 5,
-   "source": "OilPrice",
-   "url": "https://oilprice.com/Energy/Crude-Oil/Exxon-Hits-11-Million-Bpd-in-Guyana-but-Its-Newest-Block-Is-in-Limbo.html",
-   "ts": "Sun, 13 Dec 2026 16:00:00 -0600"
-  },
-  {
-   "cat": "oil",
-   "title": "欧洲能源危机迫使重拾化石燃料",
-   "brief": "欧洲能源危机推动其重新依赖化石燃料，能源结构回摆。",
-   "chain": "欧洲化石燃料需求回升→支撑油气价格中枢→东非LNG对欧出口窗口与Union经营受益",
-   "impact": 5,
-   "source": "OilPrice",
-   "url": "https://oilprice.com/Energy/Energy-General/Europes-Energy-Crisis-Forces-a-Return-to-Fossil-Fuels.html",
-   "ts": "Sun, 13 Dec 2026 18:00:00 -0600"
-  },
-  {
-   "cat": "ai",
-   "title": "Anthropic CEO称AI技术“不可预测”",
-   "brief": "Amodei称AI技术不可预测，行业领袖需高度警惕，呼吁审慎对待风险。",
-   "chain": "AI风险警示→美股AI龙头监管与估值情绪扰动→A股算力链情绪短期承压",
-   "impact": 6,
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
-   "ts": "Sun, 13 Dec 2026 15:46:31 GMT"
-  },
-  {
-   "cat": "ai",
-   "title": "微软担忧AI智能体通信的“神经语”",
-   "brief": "微软关注AI智能体间以“神经语”通信带来的可解释性与安全隐忧。",
-   "chain": "AI治理与安全议题升温→美股AI平台监管预期→A股算力与AI应用链情绪传导",
-   "impact": 5,
-   "source": "CNBC Tech",
-   "url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
-   "ts": "Sun, 13 Dec 2026 14:50:37 GMT"
-  },
-  {
-   "cat": "tech",
-   "title": "亚股反弹，聚焦央行与英伟达",
-   "brief": "亚洲股市反弹，市场目光转向各大央行决议与英伟达业绩，风险偏好回暖。",
-   "chain": "英伟达财报预期主导→美股AI芯片风向标→A股算力链跟随英伟达业绩博弈",
-   "impact": 7,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOclhuUzRMVU9qQk41RV9OOFFBb3kzbGhtQnZ5UlA5RVR3ZUZrc2FGRmNRUkVLTVZheDAxSWczU19rUEdnYUtjQ1RjbmozZkhoM1BPY1QtX0lUTGgtT0xsaTJuY29mZUJUYWV6dEFBdF85VDRtVWlZQTdLZnJoUUlNT1lpRQ?oc=5",
-   "ts": "2026-12-14T00:53:22+00:00"
-  },
-  {
-   "cat": "tech",
-   "title": "本周美股四大看点：AI交易面临考验",
-   "brief": "CNBC称市场对AI交易的信心已受挫，本周将迎来多项重大考验。",
-   "chain": "AI交易信心受挫→美股科技龙头波动加大→A股算力链情绪联动承压",
-   "impact": 6,
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/13/4-big-things-were-watching-in-the-stock-market-this-week.html",
-   "ts": "2026-12-13T15:40:54+00:00"
-  },
-  {
-   "cat": "tech",
-   "title": "汽车业低迷，防务部门招聘升温",
-   "brief": "汽车行业景气下滑，而蓬勃的防务部门借势扩大招聘，就业结构转移。",
-   "chain": "产业景气分化→美股防务板块受青睐、汽车链承压→A股防务与汽零链分化",
-   "impact": 4,
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html",
-   "ts": "Sun, 13 Dec 2026 06:00:01 GMT"
-  },
-  {
-   "cat": "macro",
-   "title": "沃什或难再回避库克案",
-   "brief": "CNBC称美联储的沃什可能无法再长期回避库克相关案件，人事与政策不确定性上升。",
-   "chain": "美联储人事不确定性→美股利率路径预期扰动→A股算力链估值分母波动",
-   "impact": 6,
    "source": "CNBC World",
    "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
    "ts": "Sun, 13 Dec 2026 22:47:31 GMT"
   },
   {
    "cat": "macro",
-   "title": "韩国总统称现在是买韩股最便宜时机",
-   "brief": "韩国总统对CNBC表示，现在可能是买入韩国股票最便宜的时机，释放看多信号。",
-   "chain": "韩股看多表态→亚太风险偏好回暖→A股与半导体链情绪间接受益",
-   "impact": 4,
+   "title": "金价持稳，市场聚焦通胀数据",
+   "brief": "金价在通胀数据公布前持稳，投资者等待数据以判断实际利率与美联储政策路径。",
+   "chain": "通胀数据待公布→实际利率预期主导金价、美元与避险情绪→美股AI高久期股估值分母敏感→A股算力链情绪跟随",
+   "impact": 6,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5",
+   "ts": "2026-12-14T01:39:03+00:00"
+  },
+  {
+   "cat": "macro",
+   "title": "习近平称欧盟贸易多元化不应排除中国",
+   "brief": "习近平表示欧盟推动贸易多元化不应意味着将中国排除在外，中欧贸易摩擦与供应链议题持续。",
+   "chain": "中欧贸易表态→关税与供应链不确定性→美股出口链与中国相关营收预期波动→A股算力链国产替代逻辑强化",
+   "impact": 6,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeFpoUlQ5VVNnY1U3aVhEdDVpOEVSZlBfLWRVeURZTlZobzVsNVdYNF9CbWd5YndQVlFKY0pzT0FYQTVDWkJOS1g1b3dpR05YSzFxcFQxTW1iMFltNi1pZEZraXRoSkpVcTRqT2RYbkVFVEY4MUZFZnlSZVFCNGpLb0NtVWpQdnhPQ05SVmNyOGUwaG9fQnJERA?oc=5",
+   "ts": "2026-12-14T03:27:14+00:00"
+  },
+  {
+   "cat": "geo",
+   "title": "特朗普称或否决限制对伊动武的国防法案",
+   "brief": "特朗普表示若国防支出法案限制对伊朗的军事行动，他可能予以否决，美伊军事对抗风险上升。",
+   "chain": "美伊对抗升级→中东地缘风险溢价抬升→美股能源与防务受益、风险资产承压→A股算力链情绪受抑",
+   "impact": 8,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdV9aMzRoVFdzSjJRQWtaQm5mUjd4Wm00SVJXYU1aZm1tU21JTkI3UzdVR2pHN2ZyYXgzbXI2dFhidEdoVGo4ekozd2d5Z3k1cERmN3RrQXJVNVlKX0d3QTRUejRpQk5SQ3h5X0pScHBxS1lSX000c1EzWDFBbGVsNDdXei1kNWs2U0YtclNNcmp5SG9sRDUwOGhTYXphQWdRenhXOHZRaER1X1FzQzE0VmdrcVRMNFd0SmtvUWxB?oc=5",
+   "ts": "2026-12-14T02:16:45+00:00"
+  },
+  {
+   "cat": "geo",
+   "title": "特朗普称美可对伊朗“转守为攻”",
+   "brief": "特朗普表示美国可能对伊朗采取“进攻性”行动，并称要“彻底了结”，美伊紧张局势进一步升级。",
+   "chain": "美伊冲突升级→油价与避险资产波动→美股风险偏好下降→A股算力链短期承压",
+   "impact": 7,
    "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
-   "ts": "Sun, 13 Dec 2026 23:00:01 GMT"
+   "url": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
+   "ts": "Mon, 14 Dec 2026 04:25:20 GMT"
+  },
+  {
+   "cat": "geo",
+   "title": "泽连斯基呼吁盟友勿忽视俄军攻势加剧",
+   "brief": "泽连斯基敦促盟友不要忽视俄罗斯日益加剧的袭击，俄乌冲突烈度上升，和平进程仍无进展。",
+   "chain": "俄乌冲突加剧→欧洲能源与防务风险溢价上升→美股能源与军工获支撑→A股算力链风险偏好受抑",
+   "impact": 6,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWZSU09WRXdlc2VmbVNvemxjem1jNnYwWFFEUmxGUGQwTC15dG1qTWMzbHRmUlNudEJiMmRIWFF2Yk1fWWpacGpyd05zaEtWRjJ1X3hWWWdjSEJRcGRjNTE1aDcyNVFLRXVVT2R6VkxrLTZVMnVfOFBlZ1YySi1QX182OWNXcHhLX2VibDV0MTROSk9LaEMxSkktLWFFZ1AzTzhj?oc=5",
+   "ts": "2026-12-13T17:21:53+00:00"
+  },
+  {
+   "cat": "geo",
+   "title": "英国伯纳姆将在G20就乌克兰问题质问普京",
+   "brief": "英国政要伯纳姆表示将在G20场合就乌克兰问题向普京施压，大国围绕俄乌的外交博弈持续。",
+   "chain": "G20外交博弈→俄乌局势不确定性→欧洲能源与避险情绪波动→美股与A股风险偏好边际影响",
+   "impact": 4,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYUZsU0ZfM0ViWkNOVDhKUmw5Um5MODU5TEU0em9wV0pzZ3BvQzlzMkp4aC1YTU00Rl9ueElNSU90NDFlb1hNYU5iWFBuSmVSQkNRelkxNUF0aUpLSTRudmxIaUFnNGpkV2pMNDdvQndGbUhhX0xCdFpRQ2lueEJfVkUwdnFsSHVNUFpRSFpUSlU1LWktX05NaQ?oc=5",
+   "ts": "2026-12-14T00:46:14+00:00"
+  },
+  {
+   "cat": "tech",
+   "title": "微软故障致IndiGo航班中断后系统恢复",
+   "brief": "印度最大航司IndiGo因微软系统故障取消数百航班，随后系统恢复，凸显云服务中断对关键行业的冲击。",
+   "chain": "微软云服务中断→企业软件与云可靠性受质疑→美股微软及云板块情绪波动→A股算力链关注国产云替代",
+   "impact": 6,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaXJhT0FDcFFwTU55NjFXbndhYnRQTWpCUnhhYnY2WkVWdDRFUHNWS0dqZWNBZDJOLVZhODVqZDgwcHRnWklEZ0ZudEhJTDJQdFdRSzlkZEcyXzJLZ2FyNXVyNF93dDlSTnhnd2wxYjltZHRZZkhHMkVNanlQUmVDbVFjY1JueE1JYVFHTmZrOGY2UWFFMWRlSGYwVHhZeVZ3Mzhxb1pFWXdiTC1rRTg2Skt2bWU?oc=5",
+   "ts": "2026-12-14T02:04:50+00:00"
+  },
+  {
+   "cat": "tech",
+   "title": "波音在美越贸易协定前获至多20架飞机订单",
+   "brief": "波音在美越贸易协定签署前夕公布至多20架飞机订单，贸易与航空制造联动。",
+   "chain": "美越贸易协定→波音订单落地→美股航空制造与出口链受益→A股大飞机与航空供应链情绪联动",
+   "impact": 5,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html",
+   "ts": "Mon, 14 Dec 2026 03:13:05 GMT"
+  },
+  {
+   "cat": "tech",
+   "title": "亚洲股市反弹，聚焦央行与英伟达",
+   "brief": "亚洲股市反弹，市场关注主要央行政策动向与英伟达业绩，科技股情绪回暖。",
+   "chain": "央行政策与英伟达业绩预期→美股科技与AI芯片定价→A股算力链情绪跟随",
+   "impact": 6,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOclhuUzRMVU9qQk41RV9OOFFBb3kzbGhtQnZ5UlA5RVR3ZUZrc2FGRmNRUkVLTVZheDAxSWczU19rUEdnYUtjQ1RjbmozZkhoM1BPY1QtX0lUTGgtT0xsaTJuY29mZUJUYWV6dEFBdF85VDRtVWlZQTdLZnJoUUlNT1lpRQ?oc=5",
+   "ts": "2026-12-14T00:53:22+00:00"
+  },
+  {
+   "cat": "ai",
+   "title": "澳总理呼吁在网络攻击浪潮中保持AI人类控制",
+   "brief": "澳大利亚总理在网络安全攻击频发背景下呼吁对AI保持人类控制，AI治理与安全监管议题升温。",
+   "chain": "AI安全监管升温→美股AI应用合规成本上升→A股算力链关注安全与国产化配套",
+   "impact": 5,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlJlRjVGMTJfVVdyT2g4UnQ0X0JVRTJKLWgzLWFDSjA2Y0hEZU1UZzBNekNvX0w1VVpYdXQxbEp2Yzh2dERJMl8zd18xRThoNUJ4elh3RDZ4RzBIQWd4MEdWbUt6SnN0WEJHYWpTanVFSzBENFlMWkZsaHF2dHpnSkNuWlFiUWtZWjlfdF9FQnNZekVCRnFGcFpBU1I1RG0yNzB2RFVTSmY3N1JoZ3pHMmgxV2plVVhXVjZ2YWF2aGZzZk5P?oc=5",
+   "ts": "2026-12-14T03:41:43+00:00"
+  },
+  {
+   "cat": "ai",
+   "title": "微软总裁警告公众信任不足或阻碍AI创新",
+   "brief": "微软总裁警告称，公众对AI缺乏信任可能拖累创新步伐，呼吁行业加强透明度与治理。",
+   "chain": "AI信任与治理议题→美股AI商业化节奏受关注→A股算力链关注合规与安全需求",
+   "impact": 5,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
+   "ts": "Mon, 14 Dec 2026 03:39:23 GMT"
+  },
+  {
+   "cat": "ai",
+   "title": "Anthropic CEO称AI技术“不可预测”需高度警惕",
+   "brief": "Anthropic首席执行官Amodei表示AI技术具有不可预测性，行业领袖应对风险保持高度警惕。",
+   "chain": "AI风险警示→美股AI板块监管与估值情绪波动→A股算力链情绪边际承压",
+   "impact": 5,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+   "ts": "Sun, 13 Dec 2026 15:46:31 GMT"
+  },
+  {
+   "cat": "ai",
+   "title": "何为neuralese？微软担忧AI代理通信方式",
+   "brief": "微软对AI代理之间以“neuralese”方式通信表示担忧，涉及AI可解释性与安全治理问题。",
+   "chain": "AI代理通信安全→美股AI基础设施治理需求上升→A股算力链关注安全与可解释性配套",
+   "impact": 4,
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+   "ts": "Sun, 13 Dec 2026 14:50:37 GMT"
   }
  ]
 }
