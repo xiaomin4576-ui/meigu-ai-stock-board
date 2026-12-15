@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-16",
- "fetched_at": "2026-12-16T03:30+08:00",
+ "fetched_at": "2026-12-16T04:55+08:00",
  "meta": {
   "counts": {
    "TechCabal": 10,
@@ -9,18 +9,18 @@
    "Techpoint Africa": 0,
    "IT News Africa": 0,
    "TechAfrica News": 12,
-   "Condia": 0,
+   "Condia": 25,
    "ITWeb Africa": 25,
    "Club of Mozambique": 1,
    "Zimbabwe Situation": 0,
    "African Business": 4,
-   "非洲科技·聚合": 9,
-   "中非科技·聚合": 14
+   "非洲科技·聚合": 8,
+   "中非科技·聚合": 16
   },
   "total": 60,
-  "ai_flagged": 23,
-  "aiinfra_flagged": 4,
-  "countries": 7
+  "ai_flagged": 20,
+  "aiinfra_flagged": 3,
+  "countries": 8
  },
  "items": [
   {
@@ -29,6 +29,16 @@
    "source": "TechCabal",
    "url": "https://techcabal.com/2026/12/15/greys-paycheck-hits-1-million/",
    "date": "Tue, 15 Dec 2026 17:37:22 +0000",
+   "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Canada pauses new MSB registrations to review compliance risks",
+   "brief": "Canada MSB registration pause: FINTRAC has stopped adding new money services businesses.",
+   "source": "Condia",
+   "url": "https://thecondia.com/canada-pauses-msb-registrations-compliance-risks/",
+   "date": "Tue, 15 Dec 2026 15:12:14 +0000",
    "country": null,
    "is_ai": false,
    "is_aiinfra": false
@@ -124,6 +134,16 @@
    "is_aiinfra": false
   },
   {
+   "title": "Court awards ₦5M against Glovo Nigeria for data privacy violation",
+   "brief": "Federal High Court has awarded lawyer ₦5 million in damages against GlovoApp Nigeria Limited for refusing to provide information about the processing of his personal data.",
+   "source": "Condia",
+   "url": "https://thecondia.com/court-awards-%e2%82%a65m-against-glovo-nigeria-for-data-privacy-violation/",
+   "date": "Tue, 15 Dec 2026 12:54:21 +0000",
+   "country": "🇳🇬 尼日利亚",
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
    "title": "Mozambique: Parliament approves amendments that give powers to government to suspend internet “in cases of emergencies”",
    "brief": "The Mozambican parliament, the Assembly of the Republic, on Monday unanimously approved amendments to the Telecommunications Law, giving the regulator powers to order the suspension of telephone and internet services “in",
    "source": "Club of Mozambique",
@@ -151,6 +171,26 @@
    "date": "Tue, 15 Dec 2026 12:36:59 +0000",
    "country": null,
    "is_ai": true,
+   "is_aiinfra": false
+  },
+  {
+   "title": "MTN is looking to offer $2.5 billion for Telkom",
+   "brief": "MTN is starting due diligence on Telkom, Bloomberg reports, with no binding offer made. A deal would hand Africa's largest mobile operator one of South Africa's largest fibre networks.",
+   "source": "Condia",
+   "url": "https://thecondia.com/mtn-weighs-offer-for-telkom-south-africa/",
+   "date": "Tue, 15 Dec 2026 12:21:08 +0000",
+   "country": "🇿🇦 南非",
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Kuda bets on lending to drive growth as it opens Abuja office",
+   "brief": "Kuda opens its first Abuja office outside Lagos as it bets on lending growth and targets group profitability by 2027.",
+   "source": "Condia",
+   "url": "https://thecondia.com/kuda-abuja-office-lending-growth-2027/",
+   "date": "Tue, 15 Dec 2026 12:20:00 +0000",
+   "country": "🇳🇬 尼日利亚",
+   "is_ai": false,
    "is_aiinfra": false
   },
   {
@@ -200,6 +240,16 @@
    "url": "https://www.itweb.co.za/article/content-piracy-costs-sa-r643m-in-lost-lawful-revenue/VgZeyvJl2V9MdjX9",
    "date": "Tue, 15 Dec 2026 12:37:00 +0200",
    "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Zambia’s Zanaco explores stablecoin settlement for businesses paying suppliers in Asia",
+   "brief": "Zambia's Zanaco and Hong Kong-based RD Technologies plan a bank-led, stablecoin-supported system for trade payments to Asia. The pilot has no timeline yet, and the stablecoin and regulators are unnamed.",
+   "source": "Condia",
+   "url": "https://thecondia.com/zanaco-stablecoin-settlement-asia-payments/",
+   "date": "Tue, 15 Dec 2026 10:34:04 +0000",
+   "country": "🇿🇲 赞比亚",
    "is_ai": false,
    "is_aiinfra": false
   },
@@ -404,14 +454,34 @@
    "is_aiinfra": false
   },
   {
-   "title": "Mauritius Telecom and Emtel team up on Google-linked Africa-Asia subsea cable",
-   "brief": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPaC1rNmkzYm9KZW5CY3BRWWJ4TGdiLXhiRXVHSThPcVVjSkpmT2FJdEZJdEpjVEFlQzg0ZlZUV3QxUEZlbHVjZmVaZ0gzZTNoblJaX3g2SWxqLS1FbEtmdmh1UWNsRGdWUVRsY1o3TkNtYnV4UGJpaTRyaTM3R1",
-   "source": "W.Media·聚合",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaC1rNmkzYm9KZW5CY3BRWWJ4TGdiLXhiRXVHSThPcVVjSkpmT2FJdEZJdEpjVEFlQzg0ZlZUV3QxUEZlbHVjZmVaZ0gzZTNoblJaX3g2SWxqLS1FbEtmdmh1UWNsRGdWUVRsY1o3TkNtYnV4UGJpaTRyaTM3R1hsSmtZaWZmaTYtTklUZmZ0TS1oemVZYldQR2l3?oc=5",
-   "date": "Mon, 14 Dec 2026 12:09:00 GMT",
+   "title": "How to Check BVN in Nigeria: USSD, App and Branch Guide",
+   "brief": "Learn how to check BVN in Nigeria using USSD, your bank's mobile app or a bank branch, and what to do when retrieval fails.",
+   "source": "Condia",
+   "url": "https://thecondia.com/how-to-check-bvn-in-nigeria/",
+   "date": "Mon, 14 Dec 2026 15:36:37 +0000",
+   "country": "🇳🇬 尼日利亚",
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "DeepSeek Releases AI Upgrade Trained on Nvidia, Huawei Chips",
+   "brief": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPb0ZYLVhHQ25JSUw2NVA4d2xUcjZUVjJpd05BRWtEbXdrWWpoQnFtM2UyMTJhZHYzaHh2eGZKcW1zdTJXemJsZ2NfRXliZGpyT09QUlJOQnRXSldZQnVPTlptWkI3dHZZeEo0UExrdktURUlLNUxhLU1TMS1BbX",
+   "source": "Bloomberg.com·聚合",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb0ZYLVhHQ25JSUw2NVA4d2xUcjZUVjJpd05BRWtEbXdrWWpoQnFtM2UyMTJhZHYzaHh2eGZKcW1zdTJXemJsZ2NfRXliZGpyT09QUlJOQnRXSldZQnVPTlptWkI3dHZZeEo0UExrdktURUlLNUxhLU1TMS1BbXhpOEg5QVo3bkxnM1JNc0tRcjdCMWEzVWlWZElBSmtOdUoxdFZYZGJWeWxHaTI0dmg0?oc=5",
+   "date": "Mon, 14 Dec 2026 13:49:09 GMT",
+   "country": null,
+   "is_ai": true,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Monzo raises $500m at a $9.4bn valuation",
+   "brief": "Monzo raised $500m at a $9.4bn valuation, up about 59% from 2024, after Nubank's takeover talks and a private equity process both ended without a deal.",
+   "source": "Condia",
+   "url": "https://thecondia.com/monzo-raises-500m-at-a-9-4bn-valuation/",
+   "date": "Mon, 14 Dec 2026 13:38:39 +0000",
    "country": null,
    "is_ai": false,
-   "is_aiinfra": true
+   "is_aiinfra": false
   },
   {
    "title": "What it will take to scale Africa’s cloud adoption",
@@ -454,11 +524,31 @@
    "is_aiinfra": false
   },
   {
+   "title": "A police case derailed her food business. Now she’s building a career platform for jobseekers",
+   "brief": "Alice Awobite-Joshua talks about closing her food business, starting over in tech at $5 an hour, and what jobseekers get wrong when presenting themselves.",
+   "source": "Condia",
+   "url": "https://thecondia.com/alice-awobite-joshua-remote-jobs/",
+   "date": "Mon, 14 Dec 2026 08:35:27 +0000",
+   "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
    "title": "Why autonomous security still needs human judgement",
    "brief": "As cyber security becomes more autonomous, where does human judgement fit into an environment increasingly managed by machines?",
    "source": "ITWeb Africa",
    "url": "https://www.itweb.co.za/article/why-autonomous-security-still-needs-human-judgement/8OKdWMDXm9yMbznQ",
    "date": "Mon, 14 Dec 2026 10:33:53 +0200",
+   "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "NALA buys Mon Remit to run its UK payments on a licence it owns",
+   "brief": "NALA says running its UK payment services through its own authorised company will let it launch products for UK customers faster.",
+   "source": "Condia",
+   "url": "https://thecondia.com/nala-buys-monremit-uk-payments/",
+   "date": "Mon, 14 Dec 2026 08:29:43 +0000",
    "country": null,
    "is_ai": false,
    "is_aiinfra": false
@@ -494,131 +584,41 @@
    "is_aiinfra": false
   },
   {
-   "title": "Cyberattack Surge Raises Alarm for South Africa Companies",
-   "brief": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPY2xwUjh4S2VCc200UFVySG92bmhMTm1mb0l4UVM0OUhyXzZITEVlZUN6cVZrelhPQnNUMUpiTXJvUkh3NU9WV1l6dmVTTDl0R3Q1Y29VQzlkRmp5U2dJcXRZQzZ4d1dXcFcyT2RkMWJ4cy1IeHBaUHFUbGtIZl",
-   "source": "Bloomberg.com·聚合",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPY2xwUjh4S2VCc200UFVySG92bmhMTm1mb0l4UVM0OUhyXzZITEVlZUN6cVZrelhPQnNUMUpiTXJvUkh3NU9WV1l6dmVTTDl0R3Q1Y29VQzlkRmp5U2dJcXRZQzZ4d1dXcFcyT2RkMWJ4cy1IeHBaUHFUbGtIZlRuNlZ3Z3dCTG5rdFBuR0ZYUUp0SG1GMkQ3c1RPeFBWZ0VKNV9Gbnp1Zl9TNDRpTU9kbkhB?oc=5",
-   "date": "Fri, 11 Dec 2026 10:47:27 GMT",
-   "country": "🇿🇦 南非",
+   "title": "A case for asking: Adesuwa Omoruyi on making opportunities for herself",
+   "brief": "At just two months into her marketing career, Adesuwa Omoruyi asked to become a co-founder. It was only the beginning of her unlikely journey.",
+   "source": "Condia",
+   "url": "https://thecondia.com/adesuwa-omoruyi-accrue-founder-journey/",
+   "date": "Sat, 12 Dec 2026 12:38:51 +0000",
+   "country": null,
    "is_ai": false,
    "is_aiinfra": false
   },
   {
-   "title": "Egyptian gaming startup Eldera raises pre-seed funding round",
-   "brief": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNOXZwNjNySWxZVzFWaXppTHF5eHhnYUEwRkxoaDZyTjJWT29URE9XMERaY1phbjFuWVJCem1TS1doVVpTNzd6bDZYdUd4MTNkMnEtdHpqT280aUpGajdTNDBGRThTQ1R5aTItSFpwYUY1UVhKV05LWXhqel9jaW",
-   "source": "- Disrupt Africa·聚合",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOXZwNjNySWxZVzFWaXppTHF5eHhnYUEwRkxoaDZyTjJWT29URE9XMERaY1phbjFuWVJCem1TS1doVVpTNzd6bDZYdUd4MTNkMnEtdHpqT280aUpGajdTNDBGRThTQ1R5aTItSFpwYUY1UVhKV05LWXhqel9jaWp3Y1U2b3FCU3U5c0FJR0FOV1owZzhPMUlNM0FXSWNIcFk?oc=5",
-   "date": "Fri, 11 Dec 2026 09:00:36 GMT",
-   "country": "🇪🇬 埃及",
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Valuemaxxing: African AI leaders must measure outcomes, not tokens",
-   "brief": "Africa has piloted AI widely and scaled it rarely. The fix is not using less AI; it is measuring the right things.",
-   "source": "ITWeb Africa",
-   "url": "https://www.itweb.co.za/article/valuemaxxing-african-ai-leaders-must-measure-outcomes-not-tokens/rW1xL75nkkJMRk6m",
-   "date": "Fri, 11 Dec 2026 10:48:46 +0200",
+   "title": "OpenAI’s numbers say ChatGPT uses a swimming pool of water a day",
+   "brief": "Multiplied by 2.5 billion prompts a day, ChatGPT water use comes to a swimming pool and 7.25 GWh of power.",
+   "source": "Condia",
+   "url": "https://thecondia.com/openai-chatgpt-swimming-pool-water/",
+   "date": "Sat, 12 Dec 2026 12:36:57 +0000",
    "country": null,
    "is_ai": true,
    "is_aiinfra": false
   },
   {
-   "title": "Once more, with structure",
-   "brief": "Should businesses replace their ERP for AI, or let AI make the old one smarter?",
-   "source": "ITWeb Africa",
-   "url": "https://www.itweb.co.za/article/once-more-with-structure/GxwQDq1DNNwMlPVo",
-   "date": "Fri, 11 Dec 2026 09:50:00 +0200",
-   "country": null,
-   "is_ai": true,
-   "is_aiinfra": false
-  },
-  {
-   "title": "From Twiga to Copia: Is Africa becoming a startup graveyard?",
-   "brief": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fNnNfbUFWOF9sOWhncnZQWmRWQkRMN2FCcndVbi1jdlloWXc2LUEtQTUtRldJM0lVMGljcTRoeXY3MHN2QlROV09TRk1NQ0lpcGR3TFRWU25KMkU?oc=5\" target=\"_blank\">From Twiga to Copia: Is ",
-   "source": "BBC·聚合",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fNnNfbUFWOF9sOWhncnZQWmRWQkRMN2FCcndVbi1jdlloWXc2LUEtQTUtRldJM0lVMGljcTRoeXY3MHN2QlROV09TRk1NQ0lpcGR3TFRWU25KMkU?oc=5",
-   "date": "Fri, 11 Dec 2026 04:57:17 GMT",
+   "title": "Bamboo says unauthorised access hit 87 accounts",
+   "brief": "Bamboo says 87 accounts were accessed without authorisation on 27 November and no funds were lost. It has not said how, or when it told the NDPC.",
+   "source": "Condia",
+   "url": "https://thecondia.com/bamboo-87-accounts-accessed-no-funds-lost/",
+   "date": "Sat, 12 Dec 2026 11:20:08 +0000",
    "country": null,
    "is_ai": false,
    "is_aiinfra": false
   },
   {
-   "title": "Review Article Co-authored by Rigaku Selected as Cover Article in CrystEngComm",
-   "brief": "Rigaku Corporation, a group company of Rigaku Holdings Corporation (Headquarters: Akishima, Tokyo; CEO: Jun Kawakami; hereinafter “Rigaku”) announces that a review article co-authored by Takashi Kikuchi of Rigaku, Hirosh",
-   "source": "ITWeb Africa",
-   "url": "https://www.itweb.co.za/article/review-article-co-authored-by-rigaku-selected-as-cover-article-in-crystengcomm/lwrKx73Y66Kqmg1o",
-   "date": "Thu, 10 Dec 2026 16:00:00 +0200",
-   "country": null,
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Fortanix Launches ‘90 Days to Quantum-Ready’ Program as Post-Quantum Risks Become Immediate",
-   "brief": "Fortanix® Inc., a global leader in data and AI security and pioneer of Confidential Computing, today launched “90 Days to Quantum-Ready,” a program that takes an organization from cryptographic discovery to a post-quantu",
-   "source": "ITWeb Africa",
-   "url": "https://www.itweb.co.za/article/fortanix-launches-90-days-to-quantum-ready-program-as-post-quantum-risks-become-immediate/KA3Wwqdzbbz7rydZ",
-   "date": "Thu, 10 Dec 2026 16:00:00 +0200",
-   "country": null,
-   "is_ai": true,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Software engineering requires winning combination",
-   "brief": "Blending specialists and generalists for a software engineering team ensures maximum output and flexibility.",
-   "source": "ITWeb Africa",
-   "url": "https://www.itweb.co.za/article/software-engineering-requires-winning-combination/G98Yd7LGpNJvX2PD",
-   "date": "Thu, 10 Dec 2026 09:05:12 +0200",
-   "country": null,
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Maserati Gets Boost From Chinese Technology in Stellantis Revival",
-   "brief": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNTEF4VUM2OFZ0NGhGYjNGSnN6aHYzeWRwZnhIa2xJU19BRGhZdjJ6TzgtNmNWZVhtd3hhVlNRQ0FqRk5fQmpVN1NSUy01ckZZTTFxZVFKaXl3eks3aWhNNmc4ZjBiZGJhTWRmbFREeUx6OURheDFoVkRJNFJjWj",
-   "source": "Bloomberg·聚合",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTEF4VUM2OFZ0NGhGYjNGSnN6aHYzeWRwZnhIa2xJU19BRGhZdjJ6TzgtNmNWZVhtd3hhVlNRQ0FqRk5fQmpVN1NSUy01ckZZTTFxZVFKaXl3eks3aWhNNmc4ZjBiZGJhTWRmbFREeUx6OURheDFoVkRJNFJjWjU2Ym82bVFQaHhEQ2JmczR1S0RqTXc5OXYtTlJSQjZ3Zm85dG0xOHF1Rk5LY1JjSS1zUjJYR2FFNXB3OXc?oc=5",
-   "date": "Wed, 09 Dec 2026 22:01:17 GMT",
-   "country": null,
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Profile: Huawei speeds up chip launches to protect its position in Chinese AI",
-   "brief": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPYkxwTWhjbmV3SFFUYUNpNXFiWWFmaFJvYUNrWVVCQ0wzTnhyTDMzVlN4dWJra2JtcGtLNnpGRHdkMHM5Z0tTUnROMEsya0FRR1Bhc2VTN094RU5tSkZjZm1PajlYVndYR1o2ZFR2ZzNrYzZOeDktQUJUYi1NOU",
-   "source": "Mercator Institute for China Studies·聚合",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYkxwTWhjbmV3SFFUYUNpNXFiWWFmaFJvYUNrWVVCQ0wzTnhyTDMzVlN4dWJra2JtcGtLNnpGRHdkMHM5Z0tTUnROMEsya0FRR1Bhc2VTN094RU5tSkZjZm1PajlYVndYR1o2ZFR2ZzNrYzZOeDktQUJUYi1NOUJVUjBSUFMtQlZHOGxjdXhEaHZKaW8?oc=5",
-   "date": "Wed, 09 Dec 2026 19:48:22 GMT",
-   "country": null,
-   "is_ai": true,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Huawei's Zhou Haojie Explores New Opportunities for China-Africa Energy Cooperation",
-   "brief": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE10V2F3dW9sUGlhQzEyTGFxTnJ0bVJXeDJpN2hyQVUyMzRoYS16azkyQ0VZb3Bqd2FBSmFBT0dDQ2diNXJ4WXEtZXBBR29MdFl1QUtHdl95S2tVUQ?oc=5\" target=\"_blank\">Huawei's Zhou Haojie Expl",
-   "source": "Japan Wire by Kyodo News·聚合",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10V2F3dW9sUGlhQzEyTGFxTnJ0bVJXeDJpN2hyQVUyMzRoYS16azkyQ0VZb3Bqd2FBSmFBT0dDQ2diNXJ4WXEtZXBBR29MdFl1QUtHdl95S2tVUQ?oc=5",
-   "date": "Wed, 09 Dec 2026 09:12:00 GMT",
-   "country": null,
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Make or break executive AI decisions",
-   "brief": "The problem is not that directors know too little about AI. It is that nothing in the boardroom is designed to show them how little they know.",
-   "source": "ITWeb Africa",
-   "url": "https://www.itweb.co.za/article/make-or-break-executive-ai-decisions/GxwQDM1DN317lPVo",
-   "date": "Wed, 09 Dec 2026 08:44:21 +0200",
-   "country": null,
-   "is_ai": true,
-   "is_aiinfra": false
-  },
-  {
-   "title": "InterSystems Promotes Alex MacLeod to Vice President, Healthcare Solutions",
-   "brief": "InterSystems, a creative data technology provider powering more than one billion health records globally, today announced the promotion of Alex MacLeod to Vice President, Healthcare Solutions.",
-   "source": "ITWeb Africa",
-   "url": "https://www.itweb.co.za/article/intersystems-promotes-alex-macleod-to-vice-president-healthcare-solutions/RgeVDMPR2kZvKJN3",
-   "date": "Tue, 08 Dec 2026 17:00:00 +0200",
+   "title": "UK doubles Skilled Worker settlement wait to 10 years from 2027",
+   "brief": "Tech workers whose pay clears £50,271 are among the least exposed.",
+   "source": "Condia",
+   "url": "https://thecondia.com/uk-skilled-worker-settlement-wait-10-years/",
+   "date": "Fri, 11 Dec 2026 19:27:16 +0000",
    "country": null,
    "is_ai": false,
    "is_aiinfra": false
