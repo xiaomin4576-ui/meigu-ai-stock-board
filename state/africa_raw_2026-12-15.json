@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-15",
- "fetched_at": "2026-12-15T10:47+08:00",
+ "fetched_at": "2026-12-15T16:40+08:00",
  "meta": {
   "counts": {
    "TechCabal": 10,
@@ -12,17 +12,137 @@
    "Condia": 25,
    "ITWeb Africa": 25,
    "Club of Mozambique": 0,
-   "Zimbabwe Situation": 1,
+   "Zimbabwe Situation": 0,
    "African Business": 4,
    "非洲科技·聚合": 7,
-   "中非科技·聚合": 13
+   "中非科技·聚合": 14
   },
   "total": 60,
-  "ai_flagged": 16,
-  "aiinfra_flagged": 1,
-  "countries": 7
+  "ai_flagged": 18,
+  "aiinfra_flagged": 3,
+  "countries": 8
  },
  "items": [
+  {
+   "title": "Mauritania Launches Digital HR System to Improve Health Workforce Management",
+   "brief": "Mauritania has launched a Human Resource Management Information System (HRMIS) for its Ministry of Health to improve workforce planning, personnel management and the distribution of ......",
+   "source": "TechAfrica News",
+   "url": "https://techafricanews.com/2026/12/15/mauritania-digital-hr-system-health-workforce-management/",
+   "date": "Tue, 15 Dec 2026 08:26:48 +0000",
+   "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "South Africa’s AI policy ambitions face a funding question",
+   "brief": "South Africa’s revised National AI Policy is heading to Cabinet in March 2027, with funding, implementation costs and institutional responsibilities still to be spelled out. The government wants to back local AI startups",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/15/sa-ai-policy-march-2027-cabinet-deadline/",
+   "date": "Tue, 15 Dec 2026 08:20:21 +0000",
+   "country": "🇿🇦 南非",
+   "is_ai": true,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Southern Africa’s digital expansion collides with high mobile data costs",
+   "brief": "Zimbabwe’s mobile data costs $5.10 per GB, compared with $0.99 in Africa’s 10 cheapest markets. As governments and telecoms operators pour money into network infrastructure, the region faces a bigger test: making interne",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/15/zimbabwe-data-price-africa-internet-gap/",
+   "date": "Tue, 15 Dec 2026 08:16:46 +0000",
+   "country": "🇿🇼 津巴布韦",
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Africa is building data centres faster than it can staff them",
+   "brief": "Billions of dollars in AI and cloud data centre projects are sweeping across Nigeria, South Africa, Kenya, and Egypt—but building facilities is only half the battle. Industry leaders from Rack Centre, Africa Data Centres",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/15/african-data-centres-talent-gap/",
+   "date": "Tue, 15 Dec 2026 08:15:33 +0000",
+   "country": "🇿🇦 南非",
+   "is_ai": true,
+   "is_aiinfra": true
+  },
+  {
+   "title": "Uber brings hotel bookings into South African app",
+   "brief": "The e-hailer launches Expedia-powered hotel bookings in South Africa, its first African market.",
+   "source": "ITWeb Africa",
+   "url": "https://www.itweb.co.za/article/uber-brings-hotel-bookings-into-south-african-app/raYAyqorLnDMJ38N",
+   "date": "Tue, 15 Dec 2026 10:13:00 +0200",
+   "country": "🇿🇦 南非",
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Top ICT tenders: GPW prepares for biometric e-passports",
+   "brief": "The Government Printing Works is calling for a new production system with embedded security chips.",
+   "source": "ITWeb Africa",
+   "url": "https://www.itweb.co.za/article/top-ict-tenders-gpw-prepares-for-biometric-e-passports/WnpNgq21D8RMVrGd",
+   "date": "Tue, 15 Dec 2026 10:05:00 +0200",
+   "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "MTN MoMo Uganda Hands Over Renovated Bugolobi Main Market to KCCA",
+   "brief": "MTN MoMo Uganda  has handed over the renovated Bugolobi Main Market to the Kampala Capital City Authority (KCCA), following improvements to sanitation facilities, drainage systems, ......",
+   "source": "TechAfrica News",
+   "url": "https://techafricanews.com/2026/12/15/mtn-momo-uganda-renovated-bugolobi-main-market-kcca/",
+   "date": "Tue, 15 Dec 2026 07:58:50 +0000",
+   "country": "🇺🇬 乌干达",
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Omantel Leads $1.5 Billion AI Data Centre Project in Oman",
+   "brief": "Omantel  has announced plans to develop a 150-megawatt (MW) artificial intelligence (AI) data centre in Salalah, Dhofar Governorate, Oman, through a consortium involving local investment ......",
+   "source": "TechAfrica News",
+   "url": "https://techafricanews.com/2026/12/15/omantel-1-5-billion-ai-data-centre-project-oman/",
+   "date": "Tue, 15 Dec 2026 07:21:24 +0000",
+   "country": null,
+   "is_ai": true,
+   "is_aiinfra": true
+  },
+  {
+   "title": "Ericsson Appoints Sean Cryan as Head of EMEA Market Area",
+   "brief": "Ericsson  announces the appointment of Sean Cryan as its new Head of Market Area Europe, Middle East and Africa (EMEA) and Senior Vice President. Cryan ......",
+   "source": "TechAfrica News",
+   "url": "https://techafricanews.com/2026/12/15/ericsson-appoints-sean-cryan-head-emea-market-area/",
+   "date": "Tue, 15 Dec 2026 07:14:56 +0000",
+   "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "TikTok boosts teen safety tools",
+   "brief": "TikTok has expanded parental controls and launched school digital-literacy resources ahead of the summer holidays.",
+   "source": "ITWeb Africa",
+   "url": "https://www.itweb.co.za/article/tiktok-boosts-teen-safety-tools/wbrpOqg249VMDLZn",
+   "date": "Tue, 15 Dec 2026 09:13:03 +0200",
+   "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "AI acceleration paradox: When tech moves faster than society",
+   "brief": "The defining challenge of the AI revolution may not be how quickly we can build intelligence, but how quickly society can learn to live with it.",
+   "source": "ITWeb Africa",
+   "url": "https://www.itweb.co.za/article/ai-acceleration-paradox-when-tech-moves-faster-than-society/VgZey7Jl2Y9qdjX9",
+   "date": "Tue, 15 Dec 2026 09:10:57 +0200",
+   "country": null,
+   "is_ai": true,
+   "is_aiinfra": false
+  },
+  {
+   "title": "👨🏿‍🚀TechCabal Daily – A second opinion on Builders’ List",
+   "brief": "In today's edition: Uber launches hotel bookings in South Africa || Egypt unveils quantum technology strategy || Kenya places ABC Bank under receivership || Nigeria’s Central Bank opens crypto regulatory office",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/15/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-a-second-opinion-on-builders-list/",
+   "date": "Tue, 15 Dec 2026 06:19:02 +0000",
+   "country": "🇿🇦 南非",
+   "is_ai": false,
+   "is_aiinfra": false
+  },
   {
    "title": "At Moonshot, climate founders say collateral rules block cheaper debt",
    "brief": "On Day 1 of Moonshot by TechCabal, climate tech founders shared how difficult it is to raise debt funding because of a lack of collateral.",
@@ -71,6 +191,16 @@
    "date": "Mon, 14 Dec 2026 14:03:26 +0000",
    "country": null,
    "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "DeepSeek Releases AI Upgrade Trained on Nvidia, Huawei Chips",
+   "brief": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPb0ZYLVhHQ25JSUw2NVA4d2xUcjZUVjJpd05BRWtEbXdrWWpoQnFtM2UyMTJhZHYzaHh2eGZKcW1zdTJXemJsZ2NfRXliZGpyT09QUlJOQnRXSldZQnVPTlptWkI3dHZZeEo0UExrdktURUlLNUxhLU1TMS1BbX",
+   "source": "Bloomberg·聚合",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb0ZYLVhHQ25JSUw2NVA4d2xUcjZUVjJpd05BRWtEbXdrWWpoQnFtM2UyMTJhZHYzaHh2eGZKcW1zdTJXemJsZ2NfRXliZGpyT09QUlJOQnRXSldZQnVPTlptWkI3dHZZeEo0UExrdktURUlLNUxhLU1TMS1BbXhpOEg5QVo3bkxnM1JNc0tRcjdCMWEzVWlWZElBSmtOdUoxdFZYZGJWeWxHaTI0dmg0?oc=5",
+   "date": "Mon, 14 Dec 2026 13:49:09 GMT",
+   "country": null,
+   "is_ai": true,
    "is_aiinfra": false
   },
   {
@@ -174,6 +304,16 @@
    "is_aiinfra": false
   },
   {
+   "title": "Opera survey finds high daily AI use in Africa",
+   "brief": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNdllzbFdhYkM0OWRwUDY2TWhyTWdyYlpwa3c3OERZSXZucFdubHpnWjR2eXcwdmlKTGMxaHZSMlR2TXNVLVlIOWhsRnlaQTZrQWN6S3NrTXV3S0dHY2o1RkVsSmxabUY3N3N4a1dvLVZPSkYxNURYZlBlakNJdV",
+   "source": "Telecompaper·聚合",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdllzbFdhYkM0OWRwUDY2TWhyTWdyYlpwa3c3OERZSXZucFdubHpnWjR2eXcwdmlKTGMxaHZSMlR2TXNVLVlIOWhsRnlaQTZrQWN6S3NrTXV3S0dHY2o1RkVsSmxabUY3N3N4a1dvLVZPSkYxNURYZlBlakNJdVpJS1I0Z0JmcllXZjZzOEZaTXRxTEE?oc=5",
+   "date": "Mon, 14 Dec 2026 11:35:04 GMT",
+   "country": null,
+   "is_ai": true,
+   "is_aiinfra": false
+  },
+  {
    "title": "Smart Africa Partners Kenya School of Government to Train 500 Public Officials",
    "brief": "Smart Africa,  through its Smart Africa Digital Academy (SADA), has signed a five-year Memorandum of Understanding (MoU) with the Kenya School of Government (KSG)  to ......",
    "source": "TechAfrica News",
@@ -244,62 +384,12 @@
    "is_aiinfra": false
   },
   {
-   "title": "Egypt’s Valu Partners ElGameya to Bring Digital Savings Circles to Its App",
-   "brief": "Valu,  the leading universal financial technology powerhouse in the Middle East and North Africa (MENA), and ElGameya , one of Egypt’s fastest-growing fintech companies, have announced ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/14/valu-elgameya-digital-savings-circles-egypt/",
-   "date": "Mon, 14 Dec 2026 10:03:22 +0000",
-   "country": "🇪🇬 埃及",
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Schneider Electric Partners AWS to Scale Industrial AI Across Manufacturing Operations",
-   "brief": "Schneider Electric,  a global energy technology leader, announced a new solution that uses Amazon Web Services, Inc. (AWS)  to help manufacturers move Industrial Intelligence from ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/14/schneider-electric-partners-aws-to-scale-industrial-ai-across-manufacturing-operations/",
-   "date": "Mon, 14 Dec 2026 09:56:46 +0000",
-   "country": null,
-   "is_ai": true,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Every ₦19 these Nigerian banks earn comes with a ₦100 salary bill",
-   "brief": "Nigerian banks are spending more on staff than a year ago, even as income growth slows, putting pressure on operating margins.",
-   "source": "TechCabal",
-   "url": "https://techcabal.com/2026/12/14/nigerian-banks-salary-costs-2026/",
-   "date": "Mon, 14 Dec 2026 09:16:09 +0000",
-   "country": "🇳🇬 尼日利亚",
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Ajman Bank Partners Odoo to Expand Digital Tools for SMEs in the UAE",
-   "brief": "Ajman Bank  has signed a Memorandum of Understanding (MoU) with Odoo  to give its SME customers greater access to digital business-management tools to simplify accounting, ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/14/ajman-bank-odoo-digital-tools-smes-uae/",
-   "date": "Mon, 14 Dec 2026 09:00:56 +0000",
-   "country": null,
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
    "title": "WhatsApp wobbles while Meta’s status page shrugs",
    "brief": "South African users report WhatsApp disruption, while Meta's dashboard tracks business tools, not the consumer services users say are failing.",
    "source": "ITWeb Africa",
    "url": "https://www.itweb.co.za/article/whatsapp-wobbles-while-metas-status-page-shrugs/kYbe97XbBJRqAWpG",
    "date": "Mon, 14 Dec 2026 10:57:00 +0200",
    "country": "🇿🇦 南非",
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Emirates NBD Introduces Agentic Commerce and Payment Passkeys in the UAE",
-   "brief": "Emirates NBD,  a leading banking group in the Middle East, North Africa, Türkiye, and South Asia (MENATSA) region, has introduced agentic commerce capabilities and payment ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/14/emirates-nbd-agentic-commerce-payment-passkeys-uae/",
-   "date": "Mon, 14 Dec 2026 08:48:43 +0000",
-   "country": null,
    "is_ai": false,
    "is_aiinfra": false
   },
@@ -364,16 +454,6 @@
    "is_aiinfra": false
   },
   {
-   "title": "Kenya puts ABC Bank into receivership after weeks of cash shortages",
-   "brief": "Kenya’s central bank has placed African Banking Corporation (ABC Bank) into receivership after a wave of deposit withdrawals and mounting bad loans",
-   "source": "TechCabal",
-   "url": "https://techcabal.com/2026/12/14/kenya-abc-bank-two-weeks-cash-turmoil/",
-   "date": "Mon, 14 Dec 2026 07:56:51 +0000",
-   "country": "🇰🇪 肯尼亚",
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
    "title": "Can the Global South Turn the Data Center Boom Into Green Growth?",
    "brief": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5RNHExVF9aWEw4T3lvVHJHOG9lc3l0VlJZR1dpUzNEMFVZOFNFSXVnM2xGenF0emt1ZGVxTVdvWVN5eVQ1SlpLd3RiQWtwVENRSFpIQURDTEo2SVZ1ckdBaEhPVXJHTk5ERG5QaGZfY2JjYW43cGczcjJB?oc=5\"",
    "source": "The China-Global South Project·聚合",
@@ -394,23 +474,13 @@
    "is_aiinfra": false
   },
   {
-   "title": "Geo Pomona Waste Management to engage Equitorial Guinea ministries",
-   "brief": "Wallace Ruzvidzo Zimpapers Reporter Geo Pomona Waste Management is set to engage several Equatorial Guinea Government officials as Malabo moves to tap into Zimbabwe’s waste management expertise, technology and operationa",
-   "source": "Zimbabwe Situation",
-   "url": "https://www.zimbabwesituation.com/news/geo-pomona-waste-management-to-engage-equitorial-guinea-ministries/",
-   "date": "Mon, 14 Dec 2026 03:53:37 +0000",
-   "country": "🇿🇼 津巴布韦",
+   "title": "Automotive industry: Chinese technology to save Maserati",
+   "brief": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNWWo0TTZIVWl5UDlBbWs0MlBDSW9Oel9iOWtaaXpLQ1Ita3VwZlZOQmIyUkVXVnpnVjlESkpFVS1IVzVORlhLRVdrZkVkSV8yWURSa2NFTl91WUpCZWlRNUliSTlQY2hSMG5VOFdCN1NYcGhOV0NrUW93VUp2Zk",
+   "source": "Table.Briefings·聚合",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWWo0TTZIVWl5UDlBbWs0MlBDSW9Oel9iOWtaaXpLQ1Ita3VwZlZOQmIyUkVXVnpnVjlESkpFVS1IVzVORlhLRVdrZkVkSV8yWURSa2NFTl91WUpCZWlRNUliSTlQY2hSMG5VOFdCN1NYcGhOV0NrUW93VUp2Zkp4S0JybEg4MkpxMi1rVU9nQ1JobkE?oc=5",
+   "date": "Sun, 13 Dec 2026 21:20:34 GMT",
+   "country": null,
    "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "South Africa and OpenAI discuss collaboration on AI",
-   "brief": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE10WHExNGFyUHhLWUQ3NHBXQ0p3YzRvSUIxcE0tQUcwWFNEcXpGbjA0ZVJjSUhiVDcyT2lxYWpfZnh1Sm56Rm5GT1FIV1hXQTZOZ0hxYWRaNThzNG1YaU5US1otUTNVQW1YMEtfZHZNUllVdlEyTURsWWc5RQ?oc=",
-   "source": "Digital Watch Observatory·聚合",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10WHExNGFyUHhLWUQ3NHBXQ0p3YzRvSUIxcE0tQUcwWFNEcXpGbjA0ZVJjSUhiVDcyT2lxYWpfZnh1Sm56Rm5GT1FIV1hXQTZOZ0hxYWRaNThzNG1YaU5US1otUTNVQW1YMEtfZHZNUllVdlEyTURsWWc5RQ?oc=5",
-   "date": "Sun, 13 Dec 2026 06:57:33 GMT",
-   "country": "🇿🇦 南非",
-   "is_ai": true,
    "is_aiinfra": false
   },
   {
@@ -444,31 +514,11 @@
    "is_aiinfra": false
   },
   {
-   "title": "Class54 is building an offline-first edtech app for African students",
-   "brief": "How three founders built Class54, a Nigerian edtech platform that helps students prepare for examinations such as UTME and WASSCE.",
-   "source": "TechCabal",
-   "url": "https://techcabal.com/2026/12/12/day-1-1000-of-class54-offline-edtech/",
-   "date": "Sat, 12 Dec 2026 11:19:47 +0000",
-   "country": "🇳🇬 尼日利亚",
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
    "title": "UK doubles Skilled Worker settlement wait to 10 years from 2027",
    "brief": "Tech workers whose pay clears £50,271 are among the least exposed.",
    "source": "Condia",
    "url": "https://thecondia.com/uk-skilled-worker-settlement-wait-10-years/",
    "date": "Fri, 11 Dec 2026 19:27:16 +0000",
-   "country": null,
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Top NMG executives bow out as over 90 staff take voluntary retirement offer",
-   "brief": "More than 90 employees of Nation Media Group (NMG) opted for the company’s voluntary early retirement programme by the December 8 deadline",
-   "source": "TechCabal",
-   "url": "https://techcabal.com/2026/12/11/top-nmg-execs-90-staff-retire-offer/",
-   "date": "Fri, 11 Dec 2026 18:38:48 +0000",
    "country": null,
    "is_ai": false,
    "is_aiinfra": false
@@ -484,16 +534,6 @@
    "is_aiinfra": false
   },
   {
-   "title": "SADC urged to cooperate to fight cyber crime",
-   "brief": "SADC nations urged to strengthen regional cooperation and shared legal mechanisms to confront the growing threat of transnational organised cyber crime.",
-   "source": "ITWeb Africa",
-   "url": "https://www.itweb.co.za/article/sadc-urged-to-cooperate-to-fight-cyber-crime/WnxpE74YwwJMV8XL",
-   "date": "Fri, 11 Dec 2026 14:04:15 +0200",
-   "country": null,
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
    "title": "Cyberattack Surge Raises Alarm for South Africa Companies",
    "brief": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPY2xwUjh4S2VCc200UFVySG92bmhMTm1mb0l4UVM0OUhyXzZITEVlZUN6cVZrelhPQnNUMUpiTXJvUkh3NU9WV1l6dmVTTDl0R3Q1Y29VQzlkRmp5U2dJcXRZQzZ4d1dXcFcyT2RkMWJ4cy1IeHBaUHFUbGtIZl",
    "source": "Bloomberg·聚合",
@@ -504,13 +544,13 @@
    "is_aiinfra": false
   },
   {
-   "title": "How RCMRD Is Leveraging AI, Cloud and Geospatial Technology to Protect Africa's Biodiversity",
-   "brief": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNWi15SzFhQURjMk1rNjhtc0RhaXowV3Jrem5IaVBZOW5zN1RxQlhmRGs3UFBDS2U1TV9uaS1rZUNrcVpFNmJzbC1hRTI2QndqTm5CSzV0cURXQjd3cnJ4TzdMX0xwdjdEaFlXY2hqQ1M1cXNCQnRFZFNwNHRhNj",
-   "source": "Space in Africa·聚合",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWi15SzFhQURjMk1rNjhtc0RhaXowV3Jrem5IaVBZOW5zN1RxQlhmRGs3UFBDS2U1TV9uaS1rZUNrcVpFNmJzbC1hRTI2QndqTm5CSzV0cURXQjd3cnJ4TzdMX0xwdjdEaFlXY2hqQ1M1cXNCQnRFZFNwNHRhNjVyWEItT2FnSlVfLUR0WUk1S2lVUmc3amtPREJLSHRZbkF0WmhSdXBYZHhRMlc3Q2tMZWtVUUtrcThURkpRQUgwMWVUM241RFQw?oc=5",
-   "date": "Fri, 11 Dec 2026 10:30:12 GMT",
-   "country": null,
-   "is_ai": true,
+   "title": "Egyptian gaming startup Eldera raises pre-seed funding round",
+   "brief": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNOXZwNjNySWxZVzFWaXppTHF5eHhnYUEwRkxoaDZyTjJWT29URE9XMERaY1phbjFuWVJCem1TS1doVVpTNzd6bDZYdUd4MTNkMnEtdHpqT280aUpGajdTNDBGRThTQ1R5aTItSFpwYUY1UVhKV05LWXhqel9jaW",
+   "source": "- Disrupt Africa·聚合",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOXZwNjNySWxZVzFWaXppTHF5eHhnYUEwRkxoaDZyTjJWT29URE9XMERaY1phbjFuWVJCem1TS1doVVpTNzd6bDZYdUd4MTNkMnEtdHpqT280aUpGajdTNDBGRThTQ1R5aTItSFpwYUY1UVhKV05LWXhqel9jaWp3Y1U2b3FCU3U5c0FJR0FOV1owZzhPMUlNM0FXSWNIcFk?oc=5",
+   "date": "Fri, 11 Dec 2026 09:00:36 GMT",
+   "country": "🇪🇬 埃及",
+   "is_ai": false,
    "is_aiinfra": false
   },
   {
@@ -564,16 +604,6 @@
    "is_aiinfra": false
   },
   {
-   "title": "Maserati Gets Boost From Chinese Technology in Stellantis Revival",
-   "brief": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNTEF4VUM2OFZ0NGhGYjNGSnN6aHYzeWRwZnhIa2xJU19BRGhZdjJ6TzgtNmNWZVhtd3hhVlNRQ0FqRk5fQmpVN1NSUy01ckZZTTFxZVFKaXl3eks3aWhNNmc4ZjBiZGJhTWRmbFREeUx6OURheDFoVkRJNFJjWj",
-   "source": "Bloomberg·聚合",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTEF4VUM2OFZ0NGhGYjNGSnN6aHYzeWRwZnhIa2xJU19BRGhZdjJ6TzgtNmNWZVhtd3hhVlNRQ0FqRk5fQmpVN1NSUy01ckZZTTFxZVFKaXl3eks3aWhNNmc4ZjBiZGJhTWRmbFREeUx6OURheDFoVkRJNFJjWjU2Ym82bVFQaHhEQ2JmczR1S0RqTXc5OXYtTlJSQjZ3Zm85dG0xOHF1Rk5LY1JjSS1zUjJYR2FFNXB3OXc?oc=5",
-   "date": "Thu, 10 Dec 2026 16:11:17 GMT",
-   "country": null,
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
    "title": "Review Article Co-authored by Rigaku Selected as Cover Article in CrystEngComm",
    "brief": "Rigaku Corporation, a group company of Rigaku Holdings Corporation (Headquarters: Akishima, Tokyo; CEO: Jun Kawakami; hereinafter “Rigaku”) announces that a review article co-authored by Takashi Kikuchi of Rigaku, Hirosh",
    "source": "ITWeb Africa",
@@ -591,36 +621,6 @@
    "date": "Thu, 10 Dec 2026 16:00:00 +0200",
    "country": null,
    "is_ai": true,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Africa's internet users are counting on AI to learn and earn with data they buy one day at a time",
-   "brief": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxObDZOZEFTc0JZNVlxVHhkN01YbU1nVTNmM1Ixb3lqbnU4bVVwc20wYjVVdmFqWk9acmVkUUFnNjhUc1RrZGhzUkFCV2REaWpONXVTS3BybFAyTFJJUWxsNVZMeXlhSEplOF93cDM5Ynl0NTViQm8xRTJDRlVUMW",
-   "source": "Yahoo Finance·聚合",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObDZOZEFTc0JZNVlxVHhkN01YbU1nVTNmM1Ixb3lqbnU4bVVwc20wYjVVdmFqWk9acmVkUUFnNjhUc1RrZGhzUkFCV2REaWpONXVTS3BybFAyTFJJUWxsNVZMeXlhSEplOF93cDM5Ynl0NTViQm8xRTJDRlVUMWI4cDhrWkJKTXZsN3ZsMTdCaUtwa3RpcENzMlhCV3J0UWc?oc=5",
-   "date": "Thu, 10 Dec 2026 13:00:00 GMT",
-   "country": null,
-   "is_ai": true,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Court restrains Terrahaptix founders over alleged unauthorised share transfer",
-   "brief": "Terrahaptix's ownership dispute has taken a new turn after a Court restrained co-founders from acting as directors or managing the company over allegations of an unauthorised share transfer.",
-   "source": "Condia",
-   "url": "https://thecondia.com/terrahaptix-founders-restrained-over-share-transfer-dispute/",
-   "date": "Thu, 10 Dec 2026 11:05:04 +0000",
-   "country": null,
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Quidax secures full SEC approval, a first for a Nigerian digital assets exchange",
-   "brief": "Quidax says it is now fully authorised by Nigeria's SEC, moving beyond the Approval in Principle it received in 2024 under the commission's accelerated regulatory incubation programme.",
-   "source": "Condia",
-   "url": "https://thecondia.com/quidax-secures-full-sec-approval/",
-   "date": "Thu, 10 Dec 2026 10:14:50 +0000",
-   "country": "🇳🇬 尼日利亚",
-   "is_ai": false,
    "is_aiinfra": false
   }
  ]
