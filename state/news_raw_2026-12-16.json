@@ -1,39 +1,399 @@
 {
  "asof": "2026-12-16",
- "fetched_at": "2026-12-16T19:45+08:00",
+ "fetched_at": "2026-12-16T20:55+08:00",
  "meta": {
   "counts": {
-   "finnhub": 0,
+   "finnhub": 40,
    "em": 0,
    "rss": 85
   },
-  "total": 69
+  "total": 105
  },
  "candidates": [
   {
-   "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
-   "summary": "",
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
-   "ts": "Wed, 16 Dec 2026 10:21:11 GMT",
-   "origin": "rss",
+   "title": "Four state attorneys general sue leading AI companies over safety concerns",
+   "summary": "The AGs are seeking mandatory independent safety oversight and protections for whistleblowers, among other safety measures.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+   "ts": "2026-12-16T12:25:32+00:00",
+   "origin": "finnhub",
+   "age_days": 0
+  },
+  {
+   "title": "Rory McIlroy to design 2031 Ryder Cup golf course in Spain",
+   "summary": "Rory McIlroy will team up with golf course architect Gil Hanse to design a new championship course for the 2031 Ryder Cup at Camiral on Spain's Costa Brava.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/rory-mcilroy-to-design-2031-ryder-cup-golf-course-in-spain-.html",
+   "ts": "2026-12-16T12:25:01+00:00",
+   "origin": "finnhub",
+   "age_days": 0
+  },
+  {
+   "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
+   "summary": "The Department of Transportation is asking Congress for $50.1 billion to rebuild the national airspace system and make it faster and more resilient.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
+   "ts": "2026-12-16T12:00:01+00:00",
+   "origin": "finnhub",
+   "age_days": 0
+  },
+  {
+   "title": "The mortgage market is 'frozen,' says MBA economist",
+   "summary": "Mortgage demand hasn't been moving for several weeks, even as interest rates come down very slightly. Borrowers and buyers alike are finding little incentive.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/the-mortgage-market-is-frozen-says-mba-economist.html",
+   "ts": "2026-12-16T12:00:01+00:00",
+   "origin": "finnhub",
+   "age_days": 0
+  },
+  {
+   "title": "Dems' bill would pause SpaceX's federal funding until Ukraine Starlink probes are complete",
+   "summary": "Democrats are introducing a House bill that would freeze new government funding and launch licenses for SpaceX until an investigation is completed on Starlink.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
+   "ts": "2026-12-16T12:00:01+00:00",
+   "origin": "finnhub",
+   "age_days": 0
+  },
+  {
+   "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+   "summary": "As President Donald Trump champions crypto, his family's World Liberty Financial faces growing pressure from lower token prices and reduced stablecoin reserves.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
+   "ts": "2026-12-16T11:00:02+00:00",
+   "origin": "finnhub",
+   "age_days": 0
+  },
+  {
+   "title": "Israeli PM Eisenkot vows crackdown as 'racist' anti-government protests turn violent - Reuters",
+   "summary": "Israeli PM Eisenkot vows crackdown as 'racist' anti-government protests turn violent  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMGJnVjY2LTlIX1pURmw4amhkNWh3cjRXVjEzNVNoSWUwdkNRWnltR1N6SzdUYUJ1SDhtTVVBb2h6MjEtbV9QaWlpT2FyZEl3d1FzWkVUckl4LV8zTDh1Vkx5QmVVZDVmdGJsbExJUDdKZjRsT2VySTZZdXpIVFhINVhlYnJkb2Y2RkJrTXJmMmtPMHlETVZRcmhfSUF1OThlVnpVNVgtXzhjajhGTG5qQkxZX3lYZGNEZExrNDNEdnpjYkxnVnZSSmxwTnZlZw?oc=5",
+   "ts": "2026-12-16T10:46:09+00:00",
+   "origin": "finnhub",
+   "age_days": 0
+  },
+  {
+   "title": "Yemen's Houthi media say 13 killed in attack on Bedouin tents; report is unconfirmed - Reuters",
+   "summary": "Yemen's Houthi media say 13 killed in attack on Bedouin tents; report is unconfirmed  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTnQyaEUzRHNyWkU1UXZ6ZVZqUzVOSHIwUWZtbE5iZGotOGh4Vk1XUjFRRVF1MjlpcTFuei1HOE1ZZGN4UHloRzZ0UjNZUUJHZEdnLTFjWFNuVWNTSTQzdWtrbldBcWNnZ3FHSGNpMDBCNjVmbjY0WFgxZ1FoYmlnWVpvTUVDUm1PN3VSSkVTYVFOT25JSGpGRThlVXh6WU96VUVvbXljN2xndEN0UVZxa3drbklzMmlpbzV1UC1GbjZMTDlPa0toTUpB?oc=5",
+   "ts": "2026-12-16T10:29:00+00:00",
+   "origin": "finnhub",
    "age_days": 0
   },
   {
    "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
-   "summary": "",
-   "source": "CNBC World",
+   "summary": "Wall Street is limping toward the end of 2026 as inflation, interest rate and AI worries weigh on stocks.",
+   "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
-   "ts": "Wed, 16 Dec 2026 10:12:03 GMT",
-   "origin": "rss",
+   "ts": "2026-12-16T10:12:03+00:00",
+   "origin": "finnhub",
    "age_days": 0
+  },
+  {
+   "title": "COMMENTARY: Trading Day: S&P 500 posts lowest close since April - Reuters",
+   "summary": "COMMENTARY: Trading Day: S&P 500 posts lowest close since April  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX09PUVhLMVZhUjgtdk1ldDdFSVQ4cU9BMU9PbVFtcjJaQjVIT1JWaHNPNUZuLWlSRlhSSUpJR0ZtSkdFSHVwMmltUEhKc250b0tOTFdmMmpmN05VdEpmNlpXZWFuSF9XLWUtU3hGanhRY2lHVWUwN21zbUVxTFlKMHdoYnJmMnpuUjh1Y08xY25jS3RJLU9EMUxxZmd4dnhRUV9fQUVn?oc=5",
+   "ts": "2026-12-16T08:42:13+00:00",
+   "origin": "finnhub",
+   "age_days": 0
+  },
+  {
+   "title": "Cyberattack-hit Woolworths won't resume online shopping until New Year - Reuters",
+   "summary": "Cyberattack-hit Woolworths won't resume online shopping until New Year  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQS0xMbmM4bHdiOU9oR0NnS3lYdVJnZzRoVjZMazhyZzJNRVd4UFRkak5LRl9zcGxGeUltMFV5ZHlaYUpBdWV2bWNCTE1KNVJZeEhsWTlnUTE2VmVvbWxXaXBUMFdOTHhDYzg4M2liRktIRTVsWXBmZ1Fsb0M5QkI4N3M2RGhpeTNVTXhyaTdBUDQ5WjRQcjFoWEJtYXdocTUtT29rNkJac3RMWGFtRmNiQUdVTFFxZkU5cFpSU0pIZzVOdw?oc=5",
+   "ts": "2026-12-16T07:26:36+00:00",
+   "origin": "finnhub",
+   "age_days": 0
+  },
+  {
+   "title": "Saudi Arabia intercepts cruise missile launched by Yemen's Houthis towards Riyadh - Reuters",
+   "summary": "Saudi Arabia intercepts cruise missile launched by Yemen's Houthis towards Riyadh  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWkhXWXBRdUNNSHVreDV2UjBUaWxpRk9sOHRRRkNHY0FDM1hpcG43VTl3SmV1VFUtaFFBbzlKWDludDhmNldyN1dSMTQ1N0RtWU1XM1ZZa2VZbG5YR2s2ZE9LRWxpYWlOVWNEdVhJZ3hrb2xtaGV0VVl6MlU0QnBLakVqcnUtQXExWndWaUxVQTd1cWQyMm1LVXB3UDRoRGdmeGRPVkZrRW1WQUNVRE4tVzJTSjR2alptZ2Viclk3bUdadnZOS3k5M2JTc2RYVjg?oc=5",
+   "ts": "2026-12-16T07:24:21+00:00",
+   "origin": "finnhub",
+   "age_days": 0
+  },
+  {
+   "title": "Militants kill 10 civilians, soldier in Pakistan, days after Barrick mine attack - Reuters",
+   "summary": "Militants kill 10 civilians, soldier in Pakistan, days after Barrick mine attack  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYWtvM1NaVms5enFuYTBSVGJ3NThSTk9vY24zWEhZcU9tbnkwVmRHMjZaSmo1OVRlaVlvVk9JWmZXQVdlVmxSUWVMMXpaSnV0dkt5eUpteEE4V3RFakRrQ0xlSElrRjBVUTl1M1A5NGx3M0owYmlUdVZEM2RNZThoYUFlaG80VjlKM1NWOWJnN2QyeTN2ZkpnQVZyRmVKMGdvX09vU2FLbjZTLTEzUWR6TGlTX0Fwdk5zZnJlZXp1Q2xVN21NR1M4OFJPTGJsNDA?oc=5",
+   "ts": "2026-12-16T06:09:03+00:00",
+   "origin": "finnhub",
+   "age_days": 0
+  },
+  {
+   "title": "Japan's November oil import price in yen hits record as Iran war drags on - Reuters",
+   "summary": "Japan's November oil import price in yen hits record as Iran war drags on  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMDMtczZTVlgxSmVUWXdHejJjdEFuNnBaNDZjeXM4OUc0NmtHX1lhWDRaOUVSNXNQNFRLNkY0Y25tS2lrQlB2VTlUZklvTTdTMDZmS05NNGpXTng3SFlKODhkcExBRzdORGdDWlpXTDgwc3pyRmF1ZXFONXlrbHU5SWJlYXk2TG04MXR0eVlzc1lmbW5QZk56a0EyY2ZoNHotNlN2SVBKNVI4MWVaQXBJWU55ODlndw?oc=5",
+   "ts": "2026-12-16T04:30:09+00:00",
+   "origin": "finnhub",
+   "age_days": 0
+  },
+  {
+   "title": "India sees focus on tech, energy in US ties after striking trade deal - Reuters",
+   "summary": "India sees focus on tech, energy in US ties after striking trade deal  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZEpHZl9lXzZFRWVNQUZDQzAxVlh5bXVpOHVwTTFtNHJhcDFXSWVjTnJDQlcwVURnbnhyNjV3UkMyTGdzN2ZHUUdoX2ZxYWhjSE92X1NCbUF1ZUVXNUNxZDJwWWRxN2JQZGc0Q1o4b1FEaFp5eFdYM3V1cEN4LXUyZjlTTnoya085RlZDbjY2cnUtZktPQ3ZacEZTUU1Od3hFUHc3RVA4cWdVbENYNUhZ?oc=5",
+   "ts": "2026-12-16T04:05:14+00:00",
+   "origin": "finnhub",
+   "age_days": 0
+  },
+  {
+   "title": "TSMC picks Texas for new $22.6 billion chip campus, governor says - Reuters",
+   "summary": "TSMC picks Texas for new $22.6 billion chip campus, governor says  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTWhDQ0lzWEVKbF9GejJNQ1hCVEFzRk5HbWp5cDByVzFac3p4ejExWGdzSmJvbXdyVS1idnlnM2g5ODE2bWR2b2NoMzFQelBWV2huNGpMTDV5QXJ3UEl1M1Z1VjhUczd2ODZIeVI3WGdnWi1SeTByVFdhYTVoaXkzQ01vb2ZqbWp6ZUVBNHdqS3FIYVJGSTMxaUJzU09ta2lDdkpKbEt2SlRNd2lpNmx3X0RuNA?oc=5",
+   "ts": "2026-12-16T03:32:02+00:00",
+   "origin": "finnhub",
+   "age_days": 0
+  },
+  {
+   "title": "Lavrov says other buyers found for shipped Russian diesel - Reuters",
+   "summary": "Lavrov says other buyers found for shipped Russian diesel  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQnlTaEFmRjdQbllheExKaWRaNWxjb1NqYWFsZkhYOWthOUpTYWhLVlNuU0ZwaU1OZjhXcF9BX1pOWk9BMGtYcUpKTVgzNF81WmxqLXhhTEtDRlJscWJtRm9Cc0JMNWxpakg3dHdPLThGLVhHRDVsdnVCSDlFelczcHdWOFhxdVc5NzBpNWpWV1VvT2VSSmExOTBiam93dW9JZ3F2YjRlRDc?oc=5",
+   "ts": "2026-12-16T00:54:04+00:00",
+   "origin": "finnhub",
+   "age_days": 0
+  },
+  {
+   "title": "Australia's Origin Energy probes second cybersecurity incident in a week - Reuters",
+   "summary": "Australia's Origin Energy probes second cybersecurity incident in a week  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSlBnSDNfUDJqVkt6OS1POW1KekZxdU1GdWw1SGdzMFN2VWxLa05zUzNqcnhvMlYwbDdVeXFkODZ4c05GS0NSVWlWYnhMUUFjWkNWLVR3R3BVbFdFWm5FcGtMRjVYOGVJZEJxZU1OdG9PeHVibkxYYVQ1aDgxNF9zbExfelRMemRpSV9PRjNDZnhIX3lNRk0zUWRlZ0s0aDgtdDdBNzBFTnozc2FXQ2RHYk0tTGFwLWMxY3c?oc=5",
+   "ts": "2026-12-16T00:17:43+00:00",
+   "origin": "finnhub",
+   "age_days": 0
+  },
+  {
+   "title": "World leaders chart own course, expose rifts with Trump at G20 - Reuters",
+   "summary": "World leaders chart own course, expose rifts with Trump at G20  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
+   "ts": "2026-12-16T00:05:33+00:00",
+   "origin": "finnhub",
+   "age_days": 0
+  },
+  {
+   "title": "Starbucks CEO says the coffee giant's turnaround is gaining steam",
+   "summary": "Starbucks CEO Brian Niccol said his turnaround strategy is paying off.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/starbucks-ceo-says-the-coffee-giants-turnaround-is-gaining-steam.html",
+   "ts": "2026-12-15T23:30:07+00:00",
+   "origin": "finnhub",
+   "age_days": 1
+  },
+  {
+   "title": "What the Uncle Nearest case teaches founders about telling investors the truth",
+   "summary": "Mandi Woodruff-Santos writes about leading with honesty and the challenges facing Black female founders in the wake of the Uncle Nearest case.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/make-it/2026/12/15/what-the-uncle-nearest-case-teaches-founders-about-telling-investors-the-truth.html",
+   "ts": "2026-12-15T23:05:19+00:00",
+   "origin": "finnhub",
+   "age_days": 1
+  },
+  {
+   "title": "Prospects for US defense bill in doubt after it fails to advance in House - Reuters",
+   "summary": "Prospects for US defense bill in doubt after it fails to advance in House  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSTdmS3NCQW9qMDZXRkxDTnJYWm81TXAxdzg0M0RaNW9JLXVjRWpfNk1EeWxSQ0ZQT0t2eEZuVXF1RVQ4WDQzNVZRM0hyeFNUREs1aEVKQ012QlA5YmYzTUF2ZWRyYUw4c1FJZFBVbktZcTlLa3V0M2N4V21TbWc4ZjRpWUdHRXRtSEpfNVh1bENManJ0OVBTcHZlQXcwOG9DWF9WZFZJajY?oc=5",
+   "ts": "2026-12-15T22:35:28+00:00",
+   "origin": "finnhub",
+   "age_days": 1
+  },
+  {
+   "title": "Iraq PM escalates crackdown on powerful Iran-backed militia - Reuters",
+   "summary": "Iraq PM escalates crackdown on powerful Iran-backed militia  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT0ktSE5vWEtJNFFxN1dwTUFpZXVPLXZBMkkwRnQ3YzBGeTNOQ2tLLVMyeENONms0YUlBSVNyTnpjUWNZWG5XSWRrZG44MGVjUi1tZ2xITUxBd2ZPaC1TbVpmbE9wRWxvRjdXbFdybEZqWlVDNVFPZEZiTE9HQWNGMWJwSC1DM2NDX1lrbGFaTE8wRGd0RmpPLVJPV0VxSFJOd054NUdzU1VpNUpyaTJCcmg1VlB5NkY3NGg0?oc=5",
+   "ts": "2026-12-15T22:13:26+00:00",
+   "origin": "finnhub",
+   "age_days": 1
+  },
+  {
+   "title": "Saudi Arabia says it will host G20 in 2030 - Reuters",
+   "summary": "Saudi Arabia says it will host G20 in 2030  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUJJNDRKYVpicVRGaGJZUi1JbFlvRngzajJJYk5ZZzFDU0pVeFZ2MVhxdmdHLUNsdlNuekxkS3VGOWZSQ0tNM29zR2wyOVJfdURYamxKeGEzcFBreUpQRmNWM255QlZibXNLWVZJdlBYc1o4azlyZXZBeHZ2ZENwR1lWLVIyYzRWNnFaTXhuN09zaUtrUGhYMQ?oc=5",
+   "ts": "2026-12-15T22:05:53+00:00",
+   "origin": "finnhub",
+   "age_days": 1
+  },
+  {
+   "title": "UnitedHealth issues mixed 2027 outlook as it cuts costs",
+   "summary": "UnitedHealth issued its 2027 guidance ahead of an investor day on Wednesday.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
+   "ts": "2026-12-15T21:23:39+00:00",
+   "origin": "finnhub",
+   "age_days": 1
+  },
+  {
+   "title": "Driverless taxi begins service in Seoul as South Korea chases US, China - Reuters",
+   "summary": "Driverless taxi begins service in Seoul as South Korea chases US, China  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYlFlRjlBeUZSMktxWXFzMlFwSG56b0hXYlVCY0JEQjk5M1g1bTFXSGVfTTBQOWg4Vk9xdjJ1NGkyQjJQUTNNektXMXRCZWZvRndZUV81Wk1zRlZQRHNnWHFyQ2l4a0tQSDcyRjlBNThGSXNBby1TU1E0MU5LNlNUQjQ2N2hXWWpKRmt5MjYzNmpaaDItWU5Kd0VkUEpYUVlsaVMyRmtIMzlfOHZodW93Rk9iSzRwcmNlUnA0?oc=5",
+   "ts": "2026-12-15T21:01:24+00:00",
+   "origin": "finnhub",
+   "age_days": 1
+  },
+  {
+   "title": "Oil prices fall to four-month low as demand worries outweigh shipping threats - Reuters",
+   "summary": "Oil prices fall to four-month low as demand worries outweigh shipping threats  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQThWa2w2VEJsZ1RtUHE5SzY1cGdTMlJvZXJXUDJUVlltYWg0RV9wajJNTG1LV2NUWXUwQ0hXRk80blJucko4bUNaVUdxZ3d1ckd3RUR2Ty1QUjN1TE1QbkFEWGNtcnppcnVOMVZ6dnBBSlhvaHhNSDYtTWFnRWhPOU1aMlNFcWpCaEVfSFNNSW04SmtMQ25MQm9BaU41RGJWMU9BSEp4b2ZITkli?oc=5",
+   "ts": "2026-12-15T20:27:43+00:00",
+   "origin": "finnhub",
+   "age_days": 1
+  },
+  {
+   "title": "How falling oil prices can take pressure off the Fed and help stocks",
+   "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html",
+   "ts": "2026-12-15T19:55:58+00:00",
+   "origin": "finnhub",
+   "age_days": 1
+  },
+  {
+   "title": "France's EDF approves €1 billion investment in new nuclear forge - Reuters",
+   "summary": "France's EDF approves €1 billion investment in new nuclear forge  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNEZfSHNZTEZLaXkxSnNrbXNxdkFzNnZwVUVLc1BXbGtrZ21JUFAxRVMzZmhCclhmNHlXNmRoYUxJZVAxYjFwNjVBbGdSWDJzc29oa1BRWGpVMVItZmtDQ1RXWGxiUFU4Q29rMHpFOW1GOU16LUoyOVFSSEw1TUpOTWhiM1k4YnQ4ckUteDdNNDBlMWhxd1d5OFFodlFNc3FjS3ZnNzdMVDBCZkhjMnB0NA?oc=5",
+   "ts": "2026-12-15T19:26:46+00:00",
+   "origin": "finnhub",
+   "age_days": 1
+  },
+  {
+   "title": "People from all walks of life are using AI more than ever before, CNBC survey finds",
+   "summary": "Every single demographic has increased its use of artificial intelligence in the past year, a new CNBC survey finds",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/ai-usage-survey.html",
+   "ts": "2026-12-15T19:21:47+00:00",
+   "origin": "finnhub",
+   "age_days": 1
+  },
+  {
+   "title": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive - Reuters",
+   "summary": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5",
+   "ts": "2026-12-15T19:19:22+00:00",
+   "origin": "finnhub",
+   "age_days": 1
+  },
+  {
+   "title": "Principal's 401(k) outage shows how retirement savers are 'at the mercy' of their providers—here's what you can do",
+   "summary": "There's little you can do to prevent a 401(k) outage like the one at Principal, but experts say you can take steps to limit the financial fallout.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/make-it/2026/12/15/principal-401k-outage-what-to-do.html",
+   "ts": "2026-12-15T19:10:30+00:00",
+   "origin": "finnhub",
+   "age_days": 1
+  },
+  {
+   "title": "Bodies of four miners found from at least 50 trapped in Indian coal mine - Reuters",
+   "summary": "Bodies of four miners found from at least 50 trapped in Indian coal mine  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOXVBZnVaRXBhNzFlWHlhc01GQy15LVdRX2tEdDhEZERBM0w2Vm5ENlFNNTY4OHlTWlFEWXhXOTcwSm93WlRNZWhnUVIxTU1hT2hzUXNfSkR2WEhuZzUzYTEteWJTaVVUZmNrRlNqU2sxdURqcjUwOFRYdkFBWDhGanVOSE1oWkxwMVJBYXlBdWRHMTFvaFRENkxQUDNWRmQ4XzAyeG85YlhSZW9rOVB1SA?oc=5",
+   "ts": "2026-12-15T19:05:28+00:00",
+   "origin": "finnhub",
+   "age_days": 1
+  },
+  {
+   "title": "US monthly producer prices ease; underlying trend firmer - Reuters",
+   "summary": "US monthly producer prices ease; underlying trend firmer  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZDBXM09LSE5KNmtFLXVoOE55N08zcmFqRW1jVTh5eTl2bUZiZkFrZzZiVmJhdWNZRkp0NDVHWnJVdTdlMEhObVhXNFJXWlVMQkt6cTh5T0dqQUhqMEFQSDIxTElRX1N3bEZvSkdlUTZUbllfLWZoLXctYWozMFZKeTVjZ0NxVmdtY1EtbEF4YUV1QmVPdlpWTThpR3FsSkVwaHlINXBhUQ?oc=5",
+   "ts": "2026-12-15T18:06:42+00:00",
+   "origin": "finnhub",
+   "age_days": 1
+  },
+  {
+   "title": "Trump says Turkey qualifies for F-35 jets after S-400 pledge - Reuters",
+   "summary": "Trump says Turkey qualifies for F-35 jets after S-400 pledge  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeXM0b25zazJxb0ZxUl8zZmYxS0tZMWFMMDJUS0ZSM0xueVYxdzlMbFgtQWZyTDlqNEpiRnhNaVNQWDdjN2VDZXVYeWE5cnk3RlBERURseFc3UVZ5XzdyZFdGRTI5UnptSE1rdGRNYzBWb2tvRzY2MEVMWXJHUFI5SkdhN09lNjVFSE5TZ2owaHNmSE93eDN2cHk3cmdPZw?oc=5",
+   "ts": "2026-12-15T17:41:20+00:00",
+   "origin": "finnhub",
+   "age_days": 1
+  },
+  {
+   "title": "Nigeria's Tinubu says NNPC, Chinese partners sign deal to revive state oil refineries - Reuters",
+   "summary": "Nigeria's Tinubu says NNPC, Chinese partners sign deal to revive state oil refineries  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPLUlONURYTzhPZUtGcnVQb1JyRTlHeVlmN2VXbDRrMGNpMWUzenVmNUJiN3E2TEFZRzNMb0JaWmx3dGItYXFOWnFLLWxxQ0VPdnVLV2REczZWRU9VSEtkU1BHMkRBUDZyVHo2TTJ1NjFXUGZoZW01WUVra2QwQzd3YVQ1NlJrWEk5MVZySXdFOVpyUUxicFlZZFZhZktnR0JUM3dGNEY2blpOTlN5Q2pSamI4MXE4bVhXdW1LMHN0NktTSzItYm5QUVpSMWY?oc=5",
+   "ts": "2026-12-15T17:29:57+00:00",
+   "origin": "finnhub",
+   "age_days": 1
+  },
+  {
+   "title": "Iran gas shortage hits industrial users as winter home heating demand rises - Reuters",
+   "summary": "Iran gas shortage hits industrial users as winter home heating demand rises  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaVhaYnZTOGl2SnlqNDJKdlNTVkZ4NUdOYzZhQ0VJOTRLZUEweFo4dVd3bGk4ZDBEeGk2QUVZVDA0N1Z4clZOM3llVW1OMFE2MGhnQWNSaHM2N0o2cHFxSTctaFR2ZFk5ZkFLOHU4S0hlWkRGMHhrMjJRMVlWQTh0bFprWFREVVdtUmd4b09hRExwZ3k0dThndk5ZRU9SZWlxSlNHQVdrb0hCdjlpX2lKWHc1UTlXZm5fVTJoMXJsQ05jZw?oc=5",
+   "ts": "2026-12-15T17:12:27+00:00",
+   "origin": "finnhub",
+   "age_days": 1
+  },
+  {
+   "title": "UK court rejects Mercuria lawsuit against Baltic Exchange freight benchmark - Reuters",
+   "summary": "UK court rejects Mercuria lawsuit against Baltic Exchange freight benchmark  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSk5zWjVEcVA0RXd5dEZVOVlJdlhpSlJOMUI4eTJjLVR5OG5SbzloYkNpQnlsSVVORGJuZll5ZlRCMl85ZlVWY0w4OG4tcF9CdDVIT2h3X0VKQ3BhX2lBVmxDUGNDNzRKcGs0alRONmlzYUNDQUZlS3d3M0FDYndNNVlqRGR3R01aT3AxSENSUjVXVUc2Ung4TTItX3J5cXBiQVZsYmliTG1xeVU5UVVnS0thdmFyM3NldWFiRTJWRFc?oc=5",
+   "ts": "2026-12-15T17:04:39+00:00",
+   "origin": "finnhub",
+   "age_days": 1
+  },
+  {
+   "title": "Here's what Jim Cramer says Nvidia must do after the stock hit a 1-year low",
+   "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/15/heres-what-jim-cramer-says-nvidia-must-do-after-the-stock-hit-a-1-year-low.html",
+   "ts": "2026-12-15T16:49:18+00:00",
+   "origin": "finnhub",
+   "age_days": 1
+  },
+  {
+   "title": "Drone hits tanker near Iraq's Basra oil port, officials say - Reuters",
+   "summary": "Drone hits tanker near Iraq's Basra oil port, officials say  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQU9IclBSbzVhaXFNaHlzNGhWWm0yUGNfY3gtdTJOZkY1U21ENTQ0VjhuQ1hKWG53SVlsUjBoTjEwU0JXT01WUGFDb1hXOUVYM1Q2RVVCY25LNlRpWUQ4Y2pEdFNMNGtud0swWFdUQXJqa1JIWFBHb1ZPSEk2TjBxWmIzak8tRlMxYnpjVWtRZ3E2RU12LUE1alo2VFJhRVVfWHFuMkI1U3VoX0R3bjZNWDhQaHNnUlhaTE53?oc=5",
+   "ts": "2026-12-15T16:47:25+00:00",
+   "origin": "finnhub",
+   "age_days": 1
   },
   {
    "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
    "summary": "",
    "source": "CNBC World",
    "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-   "ts": "Wed, 16 Dec 2026 07:25:17 GMT",
+   "ts": "Wed, 16 Dec 2026 12:09:42 GMT",
+   "origin": "rss",
+   "age_days": 0
+  },
+  {
+   "title": "Why AstraZeneca just bet $11 billion on a tiny corner of the obesity market",
+   "summary": "",
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/16/astrazeneca-deal-obesity-rhythm-glp1.html",
+   "ts": "Wed, 16 Dec 2026 12:35:53 GMT",
+   "origin": "rss",
+   "age_days": 0
+  },
+  {
+   "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+   "summary": "",
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
+   "ts": "Wed, 16 Dec 2026 10:21:11 GMT",
    "origin": "rss",
    "age_days": 0
   },
@@ -74,24 +434,6 @@
    "age_days": 0
   },
   {
-   "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
-   "summary": "",
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
-   "ts": "Tue, 15 Dec 2026 18:04:42 GMT",
-   "origin": "rss",
-   "age_days": 1
-  },
-  {
-   "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-   "summary": "",
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
-   "ts": "Wed, 16 Dec 2026 02:54:29 GMT",
-   "origin": "rss",
-   "age_days": 0
-  },
-  {
    "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
    "summary": "",
    "source": "CNBC World",
@@ -110,6 +452,24 @@
    "age_days": 1
   },
   {
+   "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
+   "summary": "",
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
+   "ts": "Tue, 15 Dec 2026 18:04:42 GMT",
+   "origin": "rss",
+   "age_days": 1
+  },
+  {
+   "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+   "summary": "",
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+   "ts": "Wed, 16 Dec 2026 02:54:29 GMT",
+   "origin": "rss",
+   "age_days": 0
+  },
+  {
    "title": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
    "summary": "",
    "source": "CNBC World",
@@ -119,38 +479,11 @@
    "age_days": 0
   },
   {
-   "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
-   "summary": "",
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
-   "ts": "Tue, 15 Dec 2026 04:43:03 GMT",
-   "origin": "rss",
-   "age_days": 1
-  },
-  {
-   "title": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
-   "summary": "",
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
-   "ts": "Tue, 15 Dec 2026 08:58:13 GMT",
-   "origin": "rss",
-   "age_days": 1
-  },
-  {
-   "title": "Lakers accuse Charter of possible ‘theft’ after company threatens to shut down TV deal: Read the letter",
-   "summary": "",
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/15/read-the-lakers-response-to-the-threat-to-cancel-their-tv-contract.html",
-   "ts": "Tue, 15 Dec 2026 16:53:22 GMT",
-   "origin": "rss",
-   "age_days": 1
-  },
-  {
-   "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+   "title": "Wall Street under pressure as 2026 gains slip away",
    "summary": "",
    "source": "CNBC Tech",
-   "url": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
-   "ts": "Wed, 16 Dec 2026 11:00:02 GMT",
+   "url": "https://www.cnbc.com/2026/12/16/briefing-room-stock-markets-sell-off.html",
+   "ts": "Wed, 16 Dec 2026 12:10:11 GMT",
    "origin": "rss",
    "age_days": 0
   },
@@ -236,22 +569,13 @@
    "age_days": 1
   },
   {
-   "title": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
+   "title": "High LNG Prices Keeps Asia Hooked on Coal",
    "summary": "",
-   "source": "CNBC Tech",
-   "url": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
-   "ts": "Tue, 15 Dec 2026 00:30:14 GMT",
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/High-LNG-Prices-Keeps-Asia-Hooked-on-Coal.html",
+   "ts": "Wed, 16 Dec 2026 06:30:00 -0600",
    "origin": "rss",
-   "age_days": 1
-  },
-  {
-   "title": "Jim Cramer says Wall Street is taking a Goldilocks approach to picking stocks",
-   "summary": "",
-   "source": "CNBC Tech",
-   "url": "https://www.cnbc.com/2026/12/14/cramer-wall-street-is-taking-a-goldilocks-approach-to-picking-stocks.html",
-   "ts": "Mon, 14 Dec 2026 23:41:07 GMT",
-   "origin": "rss",
-   "age_days": 2
+   "age_days": 0
   },
   {
    "title": "Asian Coal Prices Hit Three-Year High as China’s Cold Snap Boosts Demand",
@@ -376,15 +700,6 @@
    "source": "OilPrice",
    "url": "https://oilprice.com/Latest-Energy-News/World-News/Europes-Solar-Boom-Stalls-After-a-Decade-of-Growth.html",
    "ts": "Tue, 15 Dec 2026 12:30:00 -0600",
-   "origin": "rss",
-   "age_days": 1
-  },
-  {
-   "title": "Mild Weather and U.S. LNG Send European Gas Prices Tumbling",
-   "summary": "",
-   "source": "OilPrice",
-   "url": "https://oilprice.com/Energy/Natural-Gas/Mild-Weather-and-US-LNG-Send-European-Gas-Prices-Tumbling.html",
-   "ts": "Tue, 15 Dec 2026 12:00:00 -0600",
    "origin": "rss",
    "age_days": 1
   },
@@ -560,15 +875,6 @@
    "age_days": 3
   },
   {
-   "title": "Exxon to approve LNG plants in $45bn push to become global gas ‘powerhouse’ - Financial Times",
-   "summary": "",
-   "source": "莫桑东非能源·聚合",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPR2dYNzJKR1NxTnZPSHJhdXRjUW1aVDlyWmJvOERsOFNPUEJwOGV5VzNIWnNPV2ZaWXZIQjBlb1c5Tk0wTUpYcFdIMUNhMEwxa01LcmxkUUt2TU5PcjV1bUZyQjZpbko1YWJxM29ndFROZVB2Yll6NWh2Qnk3dkpNdjFJZlM?oc=5",
-   "ts": "Sun, 13 Dec 2026 12:00:08 GMT",
-   "origin": "rss",
-   "age_days": 3
-  },
-  {
    "title": "US oil giant prepares to approve $30 billion gas project expected to generate $121 billion for African nation - Business Insider Africa",
    "summary": "",
    "source": "莫桑东非能源·聚合",
@@ -576,6 +882,15 @@
    "ts": "Mon, 14 Dec 2026 07:45:33 GMT",
    "origin": "rss",
    "age_days": 2
+  },
+  {
+   "title": "Exxon to approve LNG plants in $45bn push to become global gas ‘powerhouse’ - Financial Times",
+   "summary": "",
+   "source": "莫桑东非能源·聚合",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPR2dYNzJKR1NxTnZPSHJhdXRjUW1aVDlyWmJvOERsOFNPUEJwOGV5VzNIWnNPV2ZaWXZIQjBlb1c5Tk0wTUpYcFdIMUNhMEwxa01LcmxkUUt2TU5PcjV1bUZyQjZpbko1YWJxM29ndFROZVB2Yll6NWh2Qnk3dkpNdjFJZlM?oc=5",
+   "ts": "Sun, 13 Dec 2026 12:00:08 GMT",
+   "origin": "rss",
+   "age_days": 3
   },
   {
    "title": "Exxon set to approve $44.5 billion LNG projects in Mozambique, Papua New Guinea - Businessfront",
@@ -605,15 +920,6 @@
    "age_days": 1
   },
   {
-   "title": "ExxonMobil Targets Investment Decision on Rovuma LNG and Papua LNG Projects - energynews.pro",
-   "summary": "",
-   "source": "莫桑东非能源·聚合",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa09hbzk5MXRJNUl1dTcxbHNXbEdsOG94My1RTlhSNXpmY3B2S0ZnZ0FVYU9pOW5wSVJmUmM1dTFfM0FtcFktZE53amY5VkJHazBFek9PQnJlakkxVTZNcGRFWjdxdlBoalExRzlhZFNRS3F1SnJWaHZQVVRVSVlYTm1xUV8zMEN0d2NVbHVWb3UxLTJZTE1fRGtzWWZCbDJ3a3lz?oc=5",
-   "ts": "Mon, 14 Dec 2026 01:32:11 GMT",
-   "origin": "rss",
-   "age_days": 2
-  },
-  {
    "title": "Maurel & Prom signs new gas supply deal at Tanzania’s Mnazi Bay - Offshore Technology",
    "summary": "",
    "source": "莫桑东非能源·聚合",
@@ -623,11 +929,29 @@
    "age_days": 1
   },
   {
+   "title": "ExxonMobil Targets Investment Decision on Rovuma LNG and Papua LNG Projects - energynews.pro",
+   "summary": "",
+   "source": "莫桑东非能源·聚合",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa09hbzk5MXRJNUl1dTcxbHNXbEdsOG94My1RTlhSNXpmY3B2S0ZnZ0FVYU9pOW5wSVJmUmM1dTFfM0FtcFktZE53amY5VkJHazBFek9PQnJlakkxVTZNcGRFWjdxdlBoalExRzlhZFNRS3F1SnJWaHZQVVRVSVlYTm1xUV8zMEN0d2NVbHVWb3UxLTJZTE1fRGtzWWZCbDJ3a3lz?oc=5",
+   "ts": "Mon, 14 Dec 2026 01:32:11 GMT",
+   "origin": "rss",
+   "age_days": 2
+  },
+  {
    "title": "Can Africa secure its growing offshore energy economy? - ISS Africa",
    "summary": "",
    "source": "莫桑东非能源·聚合",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQY1hwNkhBT2YtMnY1TDUwbTluQ0U1UGk3bXlKcU5vbE41OFNkaW5adi1qeGZvaFVJS1NZbmpFM3BPWVRvVXU4S055bjMtaWdjMGlScHJrWWtWSkxLUUdUTldPRTdCTzlLU05Nc0NDc0xZZW1KU2trY0ZITXhxdlRPODhOZGFGcXlVWVNTNXJR?oc=5",
    "ts": "Mon, 14 Dec 2026 11:50:41 GMT",
+   "origin": "rss",
+   "age_days": 2
+  },
+  {
+   "title": "ExxonMobil set to approve $30bn Rovuma LNG project in Mozambique within weeks, FT reports - Oil & Gas Middle East",
+   "summary": "",
+   "source": "莫桑东非能源·聚合",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUa2lwTXdYdjhKdjNJRFhUS1cyU01wWnRJWDkwRm5wSnJQWEswX3M1N2pJNVhycVNXeE9pNk1JTWZ2OXg0WTRZSDZ0Nk9vblNSWXB5NjVVQmh6amxSbmZGem01YVVzSDBpNV9WODNaeHdTMS1HM0lBQWxNMA?oc=5",
+   "ts": "Mon, 14 Dec 2026 04:51:26 GMT",
    "origin": "rss",
    "age_days": 2
   }
