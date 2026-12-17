@@ -1,0 +1,214 @@
+{
+ "asof": "2026-12-18",
+ "generated_by": "deepseek-chat",
+ "generated_at": "2026-12-18T01:16+08:00",
+ "guard": {
+  "url_dups_dropped": 0,
+  "cross_day_suppressed": 9,
+  "cluster_label": "",
+  "cluster_dropped": [],
+  "backfilled": 0
+ },
+ "items": [
+  {
+   "cat": "geo",
+   "title": "伊朗单日袭击至少八艘油轮",
+   "brief": "伊朗在波斯湾与霍尔木兹海峡一天内袭击至少八艘油轮，地区航运风险骤升。",
+   "chain": "霍尔木兹航运风险上升→美股能源与航运板块波动、避险情绪升温→A股油气服务与航运链情绪受扰",
+   "impact": 9,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbFU5VDMxWFU4aXgwaUR4QlhqRjFBdkU5THZGSjVhdWh3RlZfNmpOdTFhQVQtYmowR3FGODVXR200ZTdkTG5rdEVSdE9sUDdhU0RmbW90Q1FoZTQxc2RnbHgyVWF1TGdLbUtwTDk2ODVHcEl3SDZMZjZDbWU5a1lPU3BSb0VOeE5qYUg0Q0xnSDVqbE9RaWFBdU9jWkRhSGFPQ2xn?oc=5",
+   "ts": "2026-12-17T15:05:36+00:00"
+  },
+  {
+   "cat": "oil",
+   "title": "伊朗升级袭击 油价大涨3%",
+   "brief": "伊朗加大对中东油轮袭击力度，过去数日波斯湾与霍尔木兹至少五艘油轮遇袭，油价涨3%。",
+   "chain": "油轮遇袭→Brent/WTI短期风险溢价上行→莫桑比克油气项目融资与东非LNG销售价格环境偏紧",
+   "impact": 9,
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+   "ts": "2026-12-17T16:04:38+00:00"
+  },
+  {
+   "cat": "gas",
+   "title": "巴布亚LNG项目获批140亿美元投资",
+   "brief": "埃克森、道达尔能源与Santos批准巴布亚LNG项目140亿美元投资，全球LNG供应再添新产能。",
+   "chain": "新增LNG供应→中期全球气价承压→莫桑比克Cabo Delgado LNG面临更激烈竞争与更紧的定价窗口",
+   "impact": 7,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYnJLeTczSGowN2hBZW9aSHFiMmpxRWcwVm5hMXg4TW1wYjRMbHd1bFZEbmxYbVpCb0l0ZTJqejkxSlU2V1hVcUd1aDJoWXVtTEhjOGR5UzNjQThENkJ4eTZmZ2dhbEJ2elZld1U4U3dNU1JfcFQxR0hRUjJidkc0UEs4eUxZalVodU1XSWZUb3N0czBmdDZJX29lcEU3UGhNa2dDVm1ES2JjRjV0ME00RVNWZktIOTNI?oc=5",
+   "ts": "2026-12-17T14:39:10+00:00"
+  },
+  {
+   "cat": "gas",
+   "title": "IEEFA：欧盟气价2027年或创新高",
+   "brief": "IEEFA预计欧盟天然气账单2027年可能创纪录高位，欧洲气价结构性偏紧。",
+   "chain": "欧洲气价偏紧→TTF与全球LNG现货价格中枢上移→莫桑比克对欧LNG出口议价空间改善",
+   "impact": 6,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/EU-Gas-Bills-Could-Hit-a-Record-High-in-2027-IEEFA-Says.html",
+   "ts": "Thu, 17 Dec 2026 08:30:00 -0600"
+  },
+  {
+   "cat": "macro",
+   "title": "英国央行维持4% 暗示2月或加息",
+   "brief": "英国央行按兵不动于4%，但表示2月存在加息可能，政策路径偏鹰。",
+   "chain": "英央行鹰派信号→全球利率预期上修、美元与美债收益率波动→A股算力链高估值情绪承压",
+   "impact": 6,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Finance/the-Economy/Bank-of-England-Holds-at-4-but-Says-a-February-Hike-Is-Possible.html",
+   "ts": "Thu, 17 Dec 2026 10:00:00 -0600"
+  },
+  {
+   "cat": "macro",
+   "title": "中美将继续推动延长贸易休战",
+   "brief": "中美双方表示将继续努力延长贸易休战安排，关税不确定性暂缓。",
+   "chain": "贸易休战延续→美股风险偏好改善、出口链预期修复→A股算力链与出口制造情绪偏暖",
+   "impact": 6,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/China-US-to-Keep-Working-to-Extend-Trade-Truce.html",
+   "ts": "Thu, 17 Dec 2026 09:30:00 -0600"
+  },
+  {
+   "cat": "macro",
+   "title": "IEA：中东冲突推全球煤炭需求创新高",
+   "brief": "IEA称中东冲突推升全球煤炭需求今年创纪录新高，能源替代效应显现。",
+   "chain": "煤炭需求创高→能源通胀预期抬升、利率路径偏鹰→美股AI高久期估值分母承压，A股算力链情绪受抑",
+   "impact": 5,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeHdPUnFJeHZjU1NXaHpoYm1BVUZxYkNtR28tQUFXWDVCRHAtOTlTQXZFSXNMWEJwVmY1Z1NTS29wSEtJcThHeDRnRHl5Sm1iQjNQU09Idm15SlgybWZDNXpTNldBdWlYbWxqRS1seTNldHJNWlBIMkw3LUttYlJubzd5alNkdDIxQ213V2lYeTF3cll1YzJ5d0F5VzJNQUJ5NUJNT2VHRl85U0hWdTNjUklVRDR3RG16dTNvX3kwalNfQkpya3RxNHZHNjU?oc=5",
+   "ts": "2026-12-17T10:28:29+00:00"
+  },
+  {
+   "cat": "geo",
+   "title": "俄导弹袭击致伤亡 换囚创纪录",
+   "brief": "俄罗斯导弹袭击造成伤亡，同时俄乌完成创纪录规模换囚，战事与外交并行。",
+   "chain": "俄乌战事延续→欧洲能源与避险溢价维持→美股能源板块波动，A股算力链情绪中性偏谨慎",
+   "impact": 6,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Geopolitics/Europe/Deadly-Russian-Missile-Strikes-Overshadow-Record-Ukraine-Prisoner-Exchange.html",
+   "ts": "Thu, 17 Dec 2026 09:00:00 -0600"
+  },
+  {
+   "cat": "geo",
+   "title": "辽宁舰远海训练超两月创纪录",
+   "brief": "官媒报道辽宁舰航母编队远海训练超过两个月，创纪录时长。",
+   "chain": "台海/南海军事活动升温→美股防务与避险情绪波动→A股军工与算力链风险偏好分化",
+   "impact": 5,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMm41WV8wNDZyeERjaHV5SGFybU9oQWdlSmZqdWhoLUVXVHZMVXFHNkxFMXo4cnRydGRrWHpNQlM2VTI4T3lTNlV4cGw2OEtRNzg3czJWUXphWUNjdkZKR25mTDhfTW1jUGlfcEpiSGdhWXJJUUxEZzBpUzFKS0RTOFUzNzRoYkZSYVI0YVlHYzAtNnEzUW4wSEhFM3QwM1NRRkRGaVFvN1Qxd1hjUnUwVEN6LU1acEMyTXlsQjFn?oc=5",
+   "ts": "2026-12-17T11:21:14+00:00"
+  },
+  {
+   "cat": "tech",
+   "title": "美国会通过法案禁中国车入美",
+   "brief": "两党通过《联网车辆安全法案2026》，禁止中国车辆进入美国市场，待特朗普签署。",
+   "chain": "中国车被禁→美股汽车与供应链分化、关税风险升温→A股汽车出口链与算力链情绪承压",
+   "impact": 7,
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+   "ts": "2026-12-17T16:08:22+00:00"
+  },
+  {
+   "cat": "tech",
+   "title": "参院将质询卢特尼克芯片管制",
+   "brief": "参院银行委员会主席蒂姆·斯科特将质询卢特尼克，是否对先进英伟达芯片流向中国反应过慢。",
+   "chain": "芯片出口管制审查升级→美股半导体板块波动→A股算力链国产替代逻辑强化",
+   "impact": 7,
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
+   "ts": "Thu, 17 Dec 2026 12:40:35 GMT"
+  },
+  {
+   "cat": "tech",
+   "title": "芯片股在卢特尼克质询前上涨",
+   "brief": "芯片股在卢特尼克就英伟达问题接受质询前集体走强，市场情绪偏乐观。",
+   "chain": "芯片股走强→美股半导体风险偏好回升→A股算力链情绪同步偏暖",
+   "impact": 6,
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html",
+   "ts": "Thu, 17 Dec 2026 12:43:19 GMT"
+  },
+  {
+   "cat": "tech",
+   "title": "富士康配合警方调查英伟达芯片失窃",
+   "brief": "台湾报道英伟达芯片失窃，富士康表示正配合警方调查。",
+   "chain": "芯片失窃案→美股半导体供应链安全担忧→A股算力链与硬件安全主题受关注",
+   "impact": 5,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd1RtX1VUZjAzWEJkWXlILUp2RmNzSWFuTllvMVQwRU9FRzE3XzFLVlVWVjNHUWhKY1dDd05QMUdUWDVlOXpoeHpXZ2EzMUJPd1RDcUJDU0xkX3ZteXRjZi1ra2R5ak1icm1uZThtbHR2QkIxU2tPRXdadEFMeXBQVG04bFh1UGpGcUR0SDk3RzV6bGtDOElqVHdsZHpyb21UT083dHdESDdXaGktY3MtWU5qM2RyLUZDcFBsVXE4dzVXakFt?oc=5",
+   "ts": "2026-12-17T11:49:38+00:00"
+  },
+  {
+   "cat": "tech",
+   "title": "德州州长力推台积电220亿建厂",
+   "brief": "德州州长阿博特寻求以台积电220亿美元德州建厂计划巩固政治遗产。",
+   "chain": "台积电扩产→美股半导体资本开支预期上行→A股算力链设备与材料链受益",
+   "impact": 5,
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
+   "ts": "Wed, 16 Dec 2026 23:18:14 GMT"
+  },
+  {
+   "cat": "tech",
+   "title": "欧盟对TikTok罚款20亿美元",
+   "brief": "欧盟以“有害”成瘾性应用设计为由对TikTok罚款20亿美元。",
+   "chain": "欧盟监管加码→美股科技平台合规成本上升→A股互联网与算力链情绪中性偏谨慎",
+   "impact": 5,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
+   "ts": "Thu, 17 Dec 2026 12:17:23 GMT"
+  },
+  {
+   "cat": "ai",
+   "title": "微软亚马逊加入特朗普AI安全自愿协议",
+   "brief": "微软与亚马逊加入特朗普政府推动的AI安全自愿协议，行业自律框架扩容。",
+   "chain": "AI安全自律框架→美股AI龙头监管风险缓释→A股算力链情绪偏暖",
+   "impact": 6,
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+   "ts": "Thu, 17 Dec 2026 01:22:57 GMT"
+  },
+  {
+   "cat": "ai",
+   "title": "华尔街对AI债务趋于谨慎",
+   "brief": "华尔街对AI相关债务融资愈发谨慎，但仍愿为部分项目提供资金。",
+   "chain": "AI债务审慎→美股AI资本开支融资成本上升→A股算力链估值与扩产节奏受抑",
+   "impact": 6,
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+   "ts": "Thu, 17 Dec 2026 13:06:02 GMT"
+  },
+  {
+   "cat": "ai",
+   "title": "OpenAI拟IPO前引入散户投资者",
+   "brief": "OpenAI新招聘岗位显示其正着眼散户投资者，为预期中的IPO铺路。",
+   "chain": "OpenAI IPO预期→美股AI一级估值锚上移→A股算力链与AI应用情绪偏暖",
+   "impact": 6,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
+   "ts": "Thu, 17 Dec 2026 17:15:05 GMT"
+  },
+  {
+   "cat": "ai",
+   "title": "摩根大通为理财顾问配AI代理军团",
+   "brief": "摩根大通为近1.1万名财富顾问各配逾25个AI代理，系统已部署。",
+   "chain": "金融AI落地→美股AI应用商业化验证→A股算力链与AI应用链情绪偏暖",
+   "impact": 5,
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+   "ts": "2026-12-17T14:30:01+00:00"
+  },
+  {
+   "cat": "ai",
+   "title": "AI任务转移或缓解中国电力约束",
+   "brief": "研究称通过AI任务跨区调度转移，或可帮助中国缓解电力供应约束。",
+   "chain": "AI算力调度优化→美股AI基础设施效率叙事→A股算力链与电力配套主题受关注",
+   "impact": 4,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Shifting-AI-Tasks-Could-Help-China-Ease-Power-Constraints.html",
+   "ts": "Thu, 17 Dec 2026 06:30:00 -0600"
+  }
+ ]
+}
