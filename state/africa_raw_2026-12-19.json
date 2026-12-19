@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-19",
- "fetched_at": "2026-12-19T13:01+08:00",
+ "fetched_at": "2026-12-19T14:58+08:00",
  "meta": {
   "counts": {
    "TechCabal": 10,
@@ -8,19 +8,19 @@
    "Disrupt Africa": 10,
    "Techpoint Africa": 0,
    "IT News Africa": 0,
-   "TechAfrica News": 0,
+   "TechAfrica News": 12,
    "Condia": 25,
    "ITWeb Africa": 25,
    "Club of Mozambique": 2,
    "Zimbabwe Situation": 0,
    "African Business": 1,
-   "非洲科技·聚合": 10,
-   "中非科技·聚合": 0
+   "非洲科技·聚合": 11,
+   "中非科技·聚合": 16
   },
   "total": 60,
-  "ai_flagged": 12,
-  "aiinfra_flagged": 0,
-  "countries": 7
+  "ai_flagged": 16,
+  "aiinfra_flagged": 1,
+  "countries": 8
  },
  "items": [
   {
@@ -60,6 +60,36 @@
    "url": "https://clubofmozambique.com/news/u-s-government-expands-educational-and-technology-resources-at-the-american-corner-in-mozambiques-national-library/",
    "date": "Fri, 18 Dec 2026 12:54:34 +0000",
    "country": "🇲🇿 莫桑比克",
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "GSMA Appoints John Williams as Chief Marketing Officer",
+   "brief": "The GSMA  announced the appointment of John Williams as Chief Marketing Officer (CMO), effective 15 December 2026. John will report to Vivek Badrinath, Director General ......",
+   "source": "TechAfrica News",
+   "url": "https://techafricanews.com/2026/12/18/gsma-appoints-john-williams-chief-marketing-officer/",
+   "date": "Fri, 18 Dec 2026 11:48:06 +0000",
+   "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Zambia Launches UNZA AI UniPod to Drive National Innovation",
+   "brief": "The University of Zambia (UNZA) , in partnership with the United Nations Development Programme (UNDP) , has launched the UNZA Artificial Intelligence University Innovation Pod (AI UniPod) ......",
+   "source": "TechAfrica News",
+   "url": "https://techafricanews.com/2026/12/18/zambia-launches-unza-ai-unipod-national-innovation/",
+   "date": "Fri, 18 Dec 2026 11:28:26 +0000",
+   "country": "🇿🇲 赞比亚",
+   "is_ai": true,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Eutelsat Deploys OneWeb Satellite Services to Boost MTC’s Mobile Connectivity in Namibia",
+   "brief": "Eutelsat  announces the successful deployment of its OneWeb low Earth orbit (LEO) satellite services in partnership with Q-KON to enhance mobile connectivity for Namibia’s leading ......",
+   "source": "TechAfrica News",
+   "url": "https://techafricanews.com/2026/12/18/eutelsat-oneweb-boosts-mtc-mobile-connectivity-namibia/",
+   "date": "Fri, 18 Dec 2026 11:11:11 +0000",
+   "country": "🇳🇦 纳米比亚",
    "is_ai": false,
    "is_aiinfra": false
   },
@@ -124,12 +154,42 @@
    "is_aiinfra": false
   },
   {
+   "title": "Zambia Begins Refurbishment of University of Zambia AI UniPod",
+   "brief": "The University of Zambia (UNZA)  has commenced the refurbishment of its Artificial Intelligence (AI) Innovation UniPod as part of efforts to strengthen the country’s AI ......",
+   "source": "TechAfrica News",
+   "url": "https://techafricanews.com/2026/12/18/zambia-begins-refurbishment-university-zambia-ai-unipod/",
+   "date": "Fri, 18 Dec 2026 09:42:18 +0000",
+   "country": "🇿🇲 赞比亚",
+   "is_ai": true,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Inception42 and Dell Partner to Advance Industrial AI in UAE",
+   "brief": "Inception42,  G42’s agentic AI company, and Dell Technologies  have signed a Memorandum of Understanding (MoU) to explore the development of industry-specific artificial intelligence (AI) solutions ......",
+   "source": "TechAfrica News",
+   "url": "https://techafricanews.com/2026/12/18/inception42-dell-partner-industrial-ai-uae/",
+   "date": "Fri, 18 Dec 2026 09:36:37 +0000",
+   "country": null,
+   "is_ai": true,
+   "is_aiinfra": false
+  },
+  {
    "title": "Nigerian clean energy firm Synafare expands into electric mobility and appliances",
    "brief": "Synafare is expanding into electric mobility and energy-efficient household appliances to extend its business beyond solar equipment distribution.",
    "source": "TechCabal",
    "url": "https://techcabal.com/2026/12/18/synafare-expands-to-electric-mobility/",
    "date": "Fri, 18 Dec 2026 09:25:49 +0000",
    "country": "🇳🇬 尼日利亚",
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Claude Code skills for developers building fintech apps in Africa",
+   "brief": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQRURyaEpPWERnMTZrdWtGcTlpaWlhOVpjRGxjMmNpc0VKckR2MWNBY3NURWpxZWhTUjNtR2sxMGZvOUdSYWM3bkxLNk1UVWpraHdIdS00S0FFWHRvQVNUSXZBdGZkeWNrdGxYVjFHelF1Zk83MGl6Y2pEWmhYQU",
+   "source": "TechCabal·聚合",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRURyaEpPWERnMTZrdWtGcTlpaWlhOVpjRGxjMmNpc0VKckR2MWNBY3NURWpxZWhTUjNtR2sxMGZvOUdSYWM3bkxLNk1UVWpraHdIdS00S0FFWHRvQVNUSXZBdGZkeWNrdGxYVjFHelF1Zk83MGl6Y2pEWmhYQUVNU3R6YVJPdGRaRUhhdEVBRHBGM3E1RWRTVHY4UUJWcmMw?oc=5",
+   "date": "Fri, 18 Dec 2026 09:23:35 GMT",
+   "country": null,
    "is_ai": false,
    "is_aiinfra": false
   },
@@ -144,6 +204,16 @@
    "is_aiinfra": false
   },
   {
+   "title": "Grey’s Paycheck Processes $1 Million in First Month",
+   "brief": "Grey  has reported that its Paycheck salary management product processed $1 million in payments within its first month of operation, following its launch on 28 ......",
+   "source": "TechAfrica News",
+   "url": "https://techafricanews.com/2026/12/18/grey-paycheck-processes-1-million-first-month/",
+   "date": "Fri, 18 Dec 2026 08:35:10 +0000",
+   "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
    "title": "Curro parents' banking details exposed in Amplifin cyber-attack",
    "brief": "Curro is investigating a data breach at payments fintech Amplifin, after an unidentified attacker accessed systems and copied sensitive customer information.",
    "source": "ITWeb Africa",
@@ -151,6 +221,16 @@
    "date": "Fri, 18 Dec 2026 10:31:00 +0200",
    "country": null,
    "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Dynatrace Partners CEREX to Strengthen AI-Powered Observability in the Middle East",
+   "brief": "Dynatrace,  the leading observability platform for the agentic enterprise, and CEREX, the technology company backed by Abu Dhabi-based Arab Emirates Global Initiatives (AEGI), announced a ......",
+   "source": "TechAfrica News",
+   "url": "https://techafricanews.com/2026/12/18/dynatrace-partners-cerex-ai-powered-observability-middle-east/",
+   "date": "Fri, 18 Dec 2026 08:29:13 +0000",
+   "country": null,
+   "is_ai": true,
    "is_aiinfra": false
   },
   {
@@ -174,6 +254,36 @@
    "is_aiinfra": false
   },
   {
+   "title": "South Sudan’s NCA and University of Juba Partner to Establish Space Science Lab",
+   "brief": "South Sudan’s National Communication Authority (NCA)  has signed a Memorandum of Understanding (MoU) with the University of Juba  to establish and jointly manage a Space ......",
+   "source": "TechAfrica News",
+   "url": "https://techafricanews.com/2026/12/18/south-sudan-nca-university-juba-space-science-lab/",
+   "date": "Fri, 18 Dec 2026 07:35:09 +0000",
+   "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Gabon Signs MoU with UAE Consortium for National Public Services Portal",
+   "brief": "Gabon has signed a Memorandum of Understanding (MoU) with UAE-based Tahaluf Al Emarat Technical Solutions and National Pulse Group to advance the digital transformation of ......",
+   "source": "TechAfrica News",
+   "url": "https://techafricanews.com/2026/12/18/gabon-mou-uae-consortium-public-services-portal/",
+   "date": "Fri, 18 Dec 2026 07:30:26 +0000",
+   "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "MTN Admits Involvement in Irancell’s Unauthorised US Technology Purchases",
+   "brief": "MTN Group  has told shareholders that a review of its historical records shows Irancell, its Iranian associate, obtained US-controlled technology through third parties without authorisation ......",
+   "source": "TechAfrica News",
+   "url": "https://techafricanews.com/2026/12/18/mtn-admits-involvement-in-irancells-unauthorised-us-technology-purchases/",
+   "date": "Fri, 18 Dec 2026 07:23:52 +0000",
+   "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
    "title": "👨🏿‍🚀TechCabal Daily – PAPSS-ing around",
    "brief": "In today's edition: MTN discloses Iran sanctions breach || PAPSS expands in Uganda || M-PESA expands across East Africa || Who secured the bag? 💰",
    "source": "TechCabal",
@@ -181,6 +291,16 @@
    "date": "Fri, 18 Dec 2026 06:04:10 +0000",
    "country": "🇺🇬 乌干达",
    "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
+   "brief": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOTWN3cXYxRFlmMnFaQ3JQRWRqYldjbEZJdjdGUi1pOGpxai1qMmQ2Mngya3JVbG4wY25JVnl5ZFlxYkRvRjVJeWtJSW96MGktX1RFRUhSbkdoLXR6TW9TOENiMXlnWHlONUVYZXFwQUhTWl9HZXBibEZhbm1ZM1",
+   "source": "Reuters·聚合",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTWN3cXYxRFlmMnFaQ3JQRWRqYldjbEZJdjdGUi1pOGpxai1qMmQ2Mngya3JVbG4wY25JVnl5ZFlxYkRvRjVJeWtJSW96MGktX1RFRUhSbkdoLXR6TW9TOENiMXlnWHlONUVYZXFwQUhTWl9HZXBibEZhbm1ZM1dCdF82VC1GQVdMUGdUQ3NNRkhOb3lHNlplZjRfRmlkbk1td0tNUlBwUkdjTzBfb1V3bE5BQmVSSkI3S2hGSHQ5VQ?oc=5",
+   "date": "Fri, 18 Dec 2026 05:34:00 GMT",
+   "country": null,
+   "is_ai": true,
    "is_aiinfra": false
   },
   {
@@ -244,6 +364,16 @@
    "is_aiinfra": false
   },
   {
+   "title": "Google Launches Gemini Titanium AI Model to Strengthen Cybersecurity",
+   "brief": "Google  has introduced Gemini Titanium, a new artificial intelligence model designed to strengthen cybersecurity and help organisations detect, investigate and address complex digital threats. The ......",
+   "source": "TechAfrica News",
+   "url": "https://techafricanews.com/2026/12/17/google-launches-gemini-titanium-ai-model-to-strengthen-cybersecurity/",
+   "date": "Thu, 17 Dec 2026 13:22:32 +0000",
+   "country": null,
+   "is_ai": true,
+   "is_aiinfra": false
+  },
+  {
    "title": "MTN and IHS extend $6.2 billion takeover deadline for a second time",
    "brief": "MTN and IHS have extended the deadline for their $6.2 billion tower deal to January 15, 2027. The companies did not say why, but MTN said last week that only ECOWAS competition approval remained.",
    "source": "Condia",
@@ -261,6 +391,16 @@
    "date": "Thu, 17 Dec 2026 15:00:00 +0200",
    "country": null,
    "is_ai": true,
+   "is_aiinfra": false
+  },
+  {
+   "title": "IHS Holding and MTN Extend Merger Deadline to January 2027",
+   "brief": "IHS Holding Limited  and MTN Group Limited  have extended the deadline for completing their proposed merger to January 15, 2027, providing the parties with additional ......",
+   "source": "TechAfrica News",
+   "url": "https://techafricanews.com/2026/12/17/ihs-holding-mtn-extend-merger-deadline-january-2027/",
+   "date": "Thu, 17 Dec 2026 12:58:17 +0000",
+   "country": null,
+   "is_ai": false,
    "is_aiinfra": false
   },
   {
@@ -291,6 +431,16 @@
    "date": "Thu, 17 Dec 2026 13:51:52 +0200",
    "country": null,
    "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Chinese Technology Expands Its Role in Brazil’s Push for AI Sovereignty",
+   "brief": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNVjJBLTdWZ3piTVJOM0ZlcFdhRlVSMkxBQVpzRXh1bXNIOUlMLUk0Zkx2alN6TzhneU4xSHd3LTJ1UW9zR19Cd1VzejQwNXZEVlN3aVMwMXRRN3lQRWpmekp2NlBNODZxRjl4T3BjS2J2bVdqWVBnSVF3V0FFS2",
+   "source": "Diálogo Américas·聚合",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVjJBLTdWZ3piTVJOM0ZlcFdhRlVSMkxBQVpzRXh1bXNIOUlMLUk0Zkx2alN6TzhneU4xSHd3LTJ1UW9zR19Cd1VzejQwNXZEVlN3aVMwMXRRN3lQRWpmekp2NlBNODZxRjl4T3BjS2J2bVdqWVBnSVF3V0FFS25PRmJJTkdkeEliNTJZaWgxZ1FCQ3RvWXZXZ0JiMEluQV8xTjVXS3JLRFg0cnEzeGc?oc=5",
+   "date": "Thu, 17 Dec 2026 11:30:37 GMT",
+   "country": null,
+   "is_ai": true,
    "is_aiinfra": false
   },
   {
@@ -364,6 +514,16 @@
    "is_aiinfra": false
   },
   {
+   "title": "Huawei IP chief expects rapid growth in its AI data center patents",
+   "brief": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOY2FYUlh2STk0MUNOSVp6WUNxVC1EVlBJRG02ZU9iLTAzaHZabHU2OVctcWxpYU45SFJ4cmN2dExJbXE5cUN5d0xVZEZqS21nMmtNMGFhV2puQlRoRHZRaWdwVFphWGxEVjJaLUEzV0dwMXZNV0xBMjFkMEhiUz",
+   "source": "Nikkei Asia·聚合",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY2FYUlh2STk0MUNOSVp6WUNxVC1EVlBJRG02ZU9iLTAzaHZabHU2OVctcWxpYU45SFJ4cmN2dExJbXE5cUN5d0xVZEZqS21nMmtNMGFhV2puQlRoRHZRaWdwVFphWGxEVjJaLUEzV0dwMXZNV0xBMjFkMEhiUzVKSHF1RVg2eDNUcndjTFRld3RtaUtkSTVKQklpYXhVUnN2clh3OGUwVllLUkJBMzJjZWZmVVhLdw?oc=5",
+   "date": "Thu, 17 Dec 2026 05:22:00 GMT",
+   "country": null,
+   "is_ai": true,
+   "is_aiinfra": true
+  },
+  {
    "title": "Cassava Technologies and AISCA Launch the Africa AiPreneur Prize, With $300k for the Winning AI Startup",
    "brief": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxNN3hMSmZkamVxV0JQOXU3TUxoUmtfck41XzZNcEJTcmxjZWhEYUFWQ2lVYVE0WFk5VE5ieHp4UkIwNV81aXRrRU9aNkd6Tk5TWUJrTndqVVZleEFCdkM2ZkNXMTU3SHdQdXNqOHhJWHBuQ05JbUhIRmVrOHE2TG",
    "source": "Tech In Africa·聚合",
@@ -424,6 +584,16 @@
    "is_aiinfra": false
   },
   {
+   "title": "China Mobile Shortlists Huawei Partners for $4 Billion AI Hardware Order",
+   "brief": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPY0tJVmIzYzdNMEdLdk5KRF9KaVpLblpiQnBzY3A3ZldIUkE3YXk1NDlGeHA1bG1FOVBzcEwwNXN4eE1sRXBraDNlN0RLT21YRWRwYlJkdGtKeUYwVFd1cGRJMTZHR1F5dWVhdTM4SWJoNVIySi1RaXFkcThQND",
+   "source": "Caixin Global·聚合",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY0tJVmIzYzdNMEdLdk5KRF9KaVpLblpiQnBzY3A3ZldIUkE3YXk1NDlGeHA1bG1FOVBzcEwwNXN4eE1sRXBraDNlN0RLT21YRWRwYlJkdGtKeUYwVFd1cGRJMTZHR1F5dWVhdTM4SWJoNVIySi1RaXFkcThQNDNsSWtzMjR3b0FILU9YUDJNb3JDWGpCTDZKVHcyRTQ4dklCcG5IeTNyT2ZBZ0VER3lwMWs4c1dUNzZBRVVNb2N0ZS1TM2Fw?oc=5",
+   "date": "Wed, 16 Dec 2026 08:33:00 GMT",
+   "country": null,
+   "is_ai": true,
+   "is_aiinfra": false
+  },
+  {
    "title": "PlotWeaver’s new speech model makes 31% fewer errors than rivals on Nigerian languages",
    "brief": "London-based voice AI startup PlotWeaver says its STORM ASR 2.0 model outperformed competing speech recognition systems across six Nigerian language groups, recording 31% fewer word errors than the next-best model in the",
    "source": "Condia",
@@ -434,191 +604,21 @@
    "is_aiinfra": false
   },
   {
-   "title": "Ferag to deploy Hai Robotics technology in Europe, Middle East, Africa",
-   "brief": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxObFdwLUVzS2plVzY1UFlyN3llbG5oMWx0ZkFzVVhyajZQSFFBN0VLVzZHYkVOUkhFcU1zQVVMLTBtc2NaVHY5c2dxam1TYkdhOGZQckF4XzJiVjI1VVhsVnRST0dOSzF2a2p0RHRmbG5mX0tnaUt3WEZOX0pER0",
-   "source": "The Robot Report·聚合",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObFdwLUVzS2plVzY1UFlyN3llbG5oMWx0ZkFzVVhyajZQSFFBN0VLVzZHYkVOUkhFcU1zQVVMLTBtc2NaVHY5c2dxam1TYkdhOGZQckF4XzJiVjI1VVhsVnRST0dOSzF2a2p0RHRmbG5mX0tnaUt3WEZOX0pER09zWHJSSlZQVENhOGRfaWVEVlE4NnNlUHg4bXp3?oc=5",
-   "date": "Tue, 15 Dec 2026 19:11:36 GMT",
-   "country": null,
-   "is_ai": true,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Canada pauses new MSB registrations to review compliance risks",
-   "brief": "Canada MSB registration pause: FINTRAC has stopped adding new money services businesses.",
-   "source": "Condia",
-   "url": "https://thecondia.com/canada-pauses-msb-registrations-compliance-risks/",
-   "date": "Tue, 15 Dec 2026 15:12:14 +0000",
+   "title": "Chinese Telecom Companies Under Fire: Commerce Moves To Cut Off Huawei From U.S. Technology, With More Restrictions Coming",
+   "brief": "<a href=\"https://news.google.com/rss/articles/CBMilwJBVV95cUxQZXh0NGdhdm9RUVk2TTdJMGQ4YWZMNkUxVEZlODlraGJld0xCbFBGWkVYVnRQdjhMN0YyQnVzcy1Razl0SGIwc3NKYnNFT01fcUV3VXBWdFBBUjFobnMxcEFWbDRMZVpPWl9pUkt3eDVpTlFpdUlrdkxyVFRkUV",
+   "source": "Legal 500·聚合",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQZXh0NGdhdm9RUVk2TTdJMGQ4YWZMNkUxVEZlODlraGJld0xCbFBGWkVYVnRQdjhMN0YyQnVzcy1Razl0SGIwc3NKYnNFT01fcUV3VXBWdFBBUjFobnMxcEFWbDRMZVpPWl9pUkt3eDVpTlFpdUlrdkxyVFRkUVBZTWZ2MlNLdl83MUlsNHJkZmJXZ3NHZnQxU1BFVDRhWkpGZXhJZnVxeHhvRktQQlpObWM1Q2tzLTBRUDBLUVA5QkFEdWREZF9CWm5jN1YxakRpYmd3Q2l6ZUxoYkprZU5ySWxGaS1YbnVvYWhacUk5WmVqTGZlN2psUldzc0xiY2IwbVNEek1FRF9lT3ZzdTlSR01ES0tqVk0?oc=5",
+   "date": "Wed, 16 Dec 2026 02:18:10 GMT",
    "country": null,
    "is_ai": false,
    "is_aiinfra": false
   },
   {
-   "title": "Court awards ₦5M against Glovo Nigeria for data privacy violation",
-   "brief": "A Federal High Court has awarded ₦5 million in damages against Glovo for refusing to provide information about the processing of a lawyer's personal data.",
-   "source": "Condia",
-   "url": "https://thecondia.com/court-awards-%e2%82%a65m-against-glovo-nigeria-for-data-privacy-violation/",
-   "date": "Tue, 15 Dec 2026 12:54:21 +0000",
-   "country": "🇳🇬 尼日利亚",
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "MTN is looking to offer $2.5 billion for Telkom",
-   "brief": "MTN is starting due diligence on Telkom, Bloomberg reports, with no binding offer made. A deal would hand Africa's largest mobile operator one of South Africa's largest fibre networks.",
-   "source": "Condia",
-   "url": "https://thecondia.com/mtn-weighs-offer-for-telkom-south-africa/",
-   "date": "Tue, 15 Dec 2026 12:21:08 +0000",
-   "country": "🇿🇦 南非",
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Kuda bets on lending to drive growth as it opens Abuja office",
-   "brief": "Kuda opens its first Abuja office outside Lagos as it bets on lending growth and targets group profitability by 2027.",
-   "source": "Condia",
-   "url": "https://thecondia.com/kuda-abuja-office-lending-growth-2027/",
-   "date": "Tue, 15 Dec 2026 12:20:00 +0000",
-   "country": "🇳🇬 尼日利亚",
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "ICASA defers start of data bundle rules",
-   "brief": "The authority puts pause on the End-User and Subscriber Services Charter Amendment Regulations commencement, pending the outcome of a legal review application.",
-   "source": "ITWeb Africa",
-   "url": "https://www.itweb.co.za/article/icasa-defers-start-of-data-bundle-rules/G98YdMLGeo67X2PD",
-   "date": "Tue, 15 Dec 2026 13:03:13 +0200",
-   "country": null,
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Content piracy costs SA R643m in lost lawful revenue",
-   "brief": "Content piracy is estimated to have cost SA 845 jobs, R422m in economic value and nearly R66m in government revenue in 2025.",
-   "source": "ITWeb Africa",
-   "url": "https://www.itweb.co.za/article/content-piracy-costs-sa-r643m-in-lost-lawful-revenue/VgZeyvJl2V9MdjX9",
-   "date": "Tue, 15 Dec 2026 12:37:00 +0200",
-   "country": null,
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Zambia’s Zanaco explores stablecoin settlement for businesses paying suppliers in Asia",
-   "brief": "Zambia's Zanaco and Hong Kong-based RD Technologies plan a bank-led, stablecoin-supported system for trade payments to Asia. The pilot has no timeline yet, and the stablecoin and regulators are unnamed.",
-   "source": "Condia",
-   "url": "https://thecondia.com/zanaco-stablecoin-settlement-asia-payments/",
-   "date": "Tue, 15 Dec 2026 10:34:04 +0000",
-   "country": "🇿🇲 赞比亚",
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "The evolving role of channel partners: From product sales to delivering business value",
-   "brief": "The channel partner of the future must be a trusted advisor and problem-solver, says Wimpie Meyer, head of B2B indirect sales at Canon South Africa.",
-   "source": "ITWeb Africa",
-   "url": "https://www.itweb.co.za/article/the-evolving-role-of-channel-partners-from-product-sales-to-delivering-business-value/j5alr7QAkgn7pYQk",
-   "date": "Tue, 15 Dec 2026 11:06:00 +0200",
-   "country": "🇿🇦 南非",
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "How AI changes the economics of software support",
-   "brief": "AI tooling is making it cheaper to bring unsupported bespoke software under professional support, says Chillisoft.",
-   "source": "ITWeb Africa",
-   "url": "https://www.itweb.co.za/article/how-ai-changes-the-economics-of-software-support/KWEBb7yLN8DvmRjO",
-   "date": "Tue, 15 Dec 2026 11:04:00 +0200",
-   "country": null,
-   "is_ai": true,
-   "is_aiinfra": false
-  },
-  {
-   "title": "UJ Blockchain innovation school showcases local AI, blockchain solutions",
-   "brief": "UJ's BACISS programme showcased 22 student teams building local blockchain, AI and cloud solutions for South African challenges.",
-   "source": "ITWeb Africa",
-   "url": "https://www.itweb.co.za/article/uj-blockchain-innovation-school-showcases-local-ai-blockchain-solutions/lLn14MmQJ5dMJ6Aa",
-   "date": "Tue, 15 Dec 2026 11:04:00 +0200",
-   "country": "🇿🇦 南非",
-   "is_ai": true,
-   "is_aiinfra": false
-  },
-  {
-   "title": "AI-enabled campus management 2027: Real-world efficiency vs tech hype in southern African higher ed",
-   "brief": "AI will take centre stage in higher education management in 2027, says Arpit Badjatya, founder and CEO of Academia by Serosoft.",
-   "source": "ITWeb Africa",
-   "url": "https://www.itweb.co.za/article/ai-enabled-campus-management-2027-real-world-efficiency-vs-tech-hype-in-southern-african-higher-ed/mQwkoq6YxGZM3r9A",
-   "date": "Tue, 15 Dec 2026 11:02:00 +0200",
-   "country": null,
-   "is_ai": true,
-   "is_aiinfra": false
-  },
-  {
-   "title": "AI acceleration paradox: When tech moves faster than society",
-   "brief": "The defining challenge of the AI revolution may not be how quickly we can build intelligence, but how quickly society can learn to live with it.",
-   "source": "ITWeb Africa",
-   "url": "https://www.itweb.co.za/article/ai-acceleration-paradox-when-tech-moves-faster-than-society/VgZey7Jl2Y9qdjX9",
-   "date": "Tue, 15 Dec 2026 09:10:57 +0200",
-   "country": null,
-   "is_ai": true,
-   "is_aiinfra": false
-  },
-  {
-   "title": "UN internet talks open in Kenya with most Africans still offline",
-   "brief": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOTFZGX0U5NWlaXzdUZUl0eEh0eHJpemQ0YkM4NTdoaVlsaGc3M1hKTXhSM3NrdWZablpqelFTUS1pNmpVSThMbFZiaWpMX3FSWEtYSU9ObzF2NjdTbjNDajZiMmYxM09zbmQ2bU16OHhZeHJJQmlrWDA0UzBSaE",
-   "source": "RFI·聚合",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTFZGX0U5NWlaXzdUZUl0eEh0eHJpemQ0YkM4NTdoaVlsaGc3M1hKTXhSM3NrdWZablpqelFTUS1pNmpVSThMbFZiaWpMX3FSWEtYSU9ObzF2NjdTbjNDajZiMmYxM09zbmQ2bU16OHhZeHJJQmlrWDA0UzBSaEhrZWZ3Z2hVTF90dXMyY2p6X0gzc2FiM2hRaVJnVEZ6SlFMMzNNVzBfYXUzUmtzWWlr?oc=5",
-   "date": "Tue, 15 Dec 2026 07:05:09 GMT",
-   "country": "🇰🇪 肯尼亚",
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "At Moonshot, climate founders say collateral rules block cheaper debt",
-   "brief": "On Day 1 of Moonshot by TechCabal, climate tech founders shared how difficult it is to raise debt funding because of a lack of collateral.",
-   "source": "Moonshot·TechCabal",
-   "url": "https://techcabal.com/2026/12/14/moonshot-climate-tech-stage/",
-   "date": "Mon, 14 Dec 2026 16:44:46 +0000",
-   "country": null,
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "How to Check BVN in Nigeria: USSD, App and Branch Guide",
-   "brief": "Learn how to check BVN in Nigeria using USSD, your bank's mobile app or a bank branch, and what to do when retrieval fails.",
-   "source": "Condia",
-   "url": "https://thecondia.com/how-to-check-bvn-in-nigeria/",
-   "date": "Mon, 14 Dec 2026 15:36:37 +0000",
-   "country": "🇳🇬 尼日利亚",
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Monzo raises $500m at a $9.4bn valuation",
-   "brief": "Monzo raised $500m at a $9.4bn valuation, up about 59% from 2024, after Nubank's takeover talks and a private equity process both ended without a deal.",
-   "source": "Condia",
-   "url": "https://thecondia.com/monzo-raises-500m-at-a-9-4bn-valuation/",
-   "date": "Mon, 14 Dec 2026 13:38:39 +0000",
-   "country": null,
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "‘Unstoppable African’ Norah Magero: Cooling vaccines, saving lives through solar technology",
-   "brief": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNeFJZNVViWjRRaDV3UUI5S05jdU5LT0FFMFlYa21JZlVzbzhpbnhnTTU2NE5VWHFicVZSa3pTbjB6WF9hQUlmb3prMmRnbzFPWWJfT000YWkzeVhRcFVydktuYnlJOHV4OG16OUh0bUZvUjNjaG1yTGhpVlFGMW",
-   "source": "UN Africa Renewal·聚合",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeFJZNVViWjRRaDV3UUI5S05jdU5LT0FFMFlYa21JZlVzbzhpbnhnTTU2NE5VWHFicVZSa3pTbjB6WF9hQUlmb3prMmRnbzFPWWJfT000YWkzeVhRcFVydktuYnlJOHV4OG16OUh0bUZvUjNjaG1yTGhpVlFGMW15UUJZSlVPcWVzbnhVcU5tdnE3LXAxZ0Nzbm9KTDJ4ajNwNE5rV01GZlhmM05jamdBcXBYUkt6ZHhjN3RMcHJKb0tfUDh3UGE0?oc=5",
-   "date": "Mon, 14 Dec 2026 12:00:00 GMT",
-   "country": null,
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "A police case derailed her food business. Now she’s building a career platform for jobseekers",
-   "brief": "Alice Awobite-Joshua talks about closing her food business, starting over in tech at $5 an hour, and what jobseekers get wrong when presenting themselves.",
-   "source": "Condia",
-   "url": "https://thecondia.com/alice-awobite-joshua-remote-jobs/",
-   "date": "Mon, 14 Dec 2026 08:35:27 +0000",
+   "title": "For the love of Huawei: Deutsche Bank funded surveillance system for human rights abusing autocrat...to deepen its ties with Chinese tech giant",
+   "brief": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdGg1MWVjSTJrUW1oSnRtQndETzBMcERBNVduQVFxT2ZDTmtuUlYyMjZBeFJheC01dHlYb0xYNktEWlExakV1cDZVanAwZUw4MGJKRHNHMDJyQ3pBRFNEVDlWT2JYbFdKMER2UWk0bWtQZGRib3pVeVZidVFiTU",
+   "source": "Finance Uncovered·聚合",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdGg1MWVjSTJrUW1oSnRtQndETzBMcERBNVduQVFxT2ZDTmtuUlYyMjZBeFJheC01dHlYb0xYNktEWlExakV1cDZVanAwZUw4MGJKRHNHMDJyQ3pBRFNEVDlWT2JYbFdKMER2UWk0bWtQZGRib3pVeVZidVFiTU8waHZQNEZCWS1OTnhudjg4TmVsVlRZeGpHVEJBeTJxQ2VtRUVSbXBGNDRBNXc?oc=5",
+   "date": "Wed, 16 Dec 2026 00:55:16 GMT",
    "country": null,
    "is_ai": false,
    "is_aiinfra": false
