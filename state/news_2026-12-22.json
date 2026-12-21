@@ -1,10 +1,10 @@
 {
  "asof": "2026-12-22",
  "generated_by": "deepseek-chat",
- "generated_at": "2026-12-22T00:18+08:00",
+ "generated_at": "2026-12-22T04:16+08:00",
  "guard": {
   "url_dups_dropped": 0,
-  "cross_day_suppressed": 13,
+  "cross_day_suppressed": 7,
   "cluster_label": "",
   "cluster_dropped": [],
   "backfilled": 0
@@ -12,89 +12,199 @@
  "items": [
   {
    "cat": "macro",
-   "title": "美印5000亿美元协议瞄准中国稀土主导地位",
-   "brief": "美国与印度达成约5000亿美元合作框架，重点布局稀土与关键矿产供应链，意在削弱中国在稀土加工环节的主导地位。",
-   "chain": "美印关键矿产结盟→稀土供应链去中国化预期升温→美股材料/国防链重估→A股稀土永磁与国产替代链情绪承压",
+   "title": "美股走高，市场紧盯AI与通胀风险",
+   "brief": "华尔街延续年末涨势，投资者在AI乐观情绪与通胀、利率风险之间权衡。",
+   "chain": "通胀与利率预期→美股高久期AI股估值分母→A股算力链风险偏好",
    "impact": 7,
-   "source": "OilPrice",
-   "url": "https://oilprice.com/Geopolitics/Asia/The-500-Billion-US-India-Deal-Targeting-Chinas-Rare-Earth-Dominance.html",
-   "ts": "Mon, 21 Dec 2026 10:00:00 -0600"
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
+   "ts": "2026-12-21T18:51:56+00:00"
+  },
+  {
+   "cat": "macro",
+   "title": "2027年全球发债潮或冲击市场",
+   "brief": "报告警告新一轮创纪录发债潮可能在2027年扰动全球市场，推升利率与流动性压力。",
+   "chain": "主权与企业发债供给→美债利率与美元→美股估值贴现→A股算力链情绪",
+   "impact": 6,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTGZuNURSOF9IbFVuU3Y0bmZEZ3U2eXRrazJsdDBLNWJXRTZRWWFQdHZYVU1UWEVXSHAza08wUEVudTBYMkVTVW5mU2N3MmM0cVBlNFp4Q1ItSnlGNTlwVWxERFJaaURsMDYyTkxieF9HSEpHTFl2UGJWd0xwNHZNWXV5MURZV1hvVnpzOWZLWXBxcmptUHpCZDhYcWxfdHh5Rk01alp2RjFZd3hZTnFSekhYekM?oc=5",
+   "ts": "2026-12-21T17:02:49+00:00"
+  },
+  {
+   "cat": "macro",
+   "title": "海湾股市分化，袭击与美加息担忧施压",
+   "brief": "中东袭击事件叠加美国加息担忧，令海湾地区股市表现分化。",
+   "chain": "美加息预期与地缘风险→美元与风险偏好→美股→A股算力链情绪",
+   "impact": 5,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd3JFNHRNQV9FbWVLUFRFRTRqaXlXbU1PY0FWR1UwODlvWVhNamdYOUpFUXZZeFZmTzZzdEItbnNtQ0tTRjRsSGZnLWFic0VSQnhzZjN3aEtPenU3N1k3bk5GanRENlllX3FrZ0RHcF95dVRJekIxTTdOLXVzN3duVW1ZQU5BTDhUZjlEeHRGM1lmOVhFNUZxV2ZYdU5rcnAtd2hQMjgtY3F5cWdzd0E?oc=5",
+   "ts": "2026-12-21T13:25:09+00:00"
   },
   {
    "cat": "geo",
-   "title": "乌军袭击克里米亚大桥 俄猛轰乌电网",
-   "brief": "乌克兰打击克里米亚大桥，俄罗斯在节日停火前密集空袭乌克兰电力设施，双方在停火窗口前互施压力。",
-   "chain": "俄乌互袭升级→欧洲能源与航运风险溢价抬升→美股能源/防务受益、风险偏好受压→A股军工与油气链情绪联动",
-   "impact": 8,
-   "source": "OilPrice",
-   "url": "https://oilprice.com/Geopolitics/Europe/Ukraine-Hits-Crimea-Bridge-as-Russia-Pounds-Power-Grid-Ahead-of-Holiday-Truce.html",
-   "ts": "Mon, 21 Dec 2026 09:00:00 -0600"
+   "title": "马克龙提议联黎部队撤离后设多国任务",
+   "brief": "联合国驻黎巴嫩部队撤离后，马克龙提议组建新的多国任务以维持地区稳定。",
+   "chain": "黎巴嫩局势→中东风险溢价→美股风险偏好→A股算力链情绪",
+   "impact": 6,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYkpUWW9OSTFvaWJnNHFGY3F3MGRMa0FfUFhmLUNxWEpwTlRrdEtPcm9takxqV2xjbWQ2LWVCTkNPMXVlM3pJTUN0ZEVGVHRRbmY4NTJFS1dBRjB2SHJkdW9Rc0JyRlBmMFJzMTVsTTRaRzZSNWxTS0JTVFcwbDRobGJHZTFmeGdnMjFQNWFVWkR6aGI2anVvR01QVW1EMUdoSFR3NzN6d2NzeFdUTDZuREFoQWw?oc=5",
+   "ts": "2026-12-21T19:30:03+00:00"
   },
   {
    "cat": "geo",
-   "title": "胡塞武装袭击沙特红海港口 袭击升级",
-   "brief": "胡塞武装对沙特红海港口发动袭击，红海航运安全形势进一步恶化，地区冲突烈度上升。",
-   "chain": "红海港口遇袭→中东航运与保险风险溢价上升→美股能源与航运股波动→A股油运与军工链情绪联动",
-   "impact": 8,
-   "source": "OilPrice",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Hit-Saudi-Red-Sea-Port-as-Attacks-Intensify.html",
-   "ts": "Mon, 21 Dec 2026 06:06:26 -0600"
+   "title": "卢旺达支持叛军再攻刚果东部重镇",
+   "brief": "卢旺达支持的叛军重启攻势，向刚果东部战略城市推进，地区安全恶化。",
+   "chain": "非洲地缘冲突→大宗商品与风险溢价→美股→A股算力链情绪",
+   "impact": 5,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUmE2a1U2eC11ZFgtX1FtRXo3V3dpX2tTRjZIOGhZNjRFQ0RHd3B0Zm95UEp1Wm00REc2Nzg3UzMtOGRZQ1diVndUdWtQVmQ4RUNTTnE5SVRVX21GcjRfYnlVbm92NEZoY3plWXpOOVZic3BPd1BlS3BfSTlEUHI5UzY5UG1XRUJRYlNHVlgxNDhGNjJTLXVMUldVWEE3NXZkVURFUzhlakVIam1oNkdQSmJBeEozTDBu?oc=5",
+   "ts": "2026-12-21T12:18:42+00:00"
+  },
+  {
+   "cat": "geo",
+   "title": "中国副总理：对日经贸需政治基础",
+   "brief": "中国副总理表示对日商业往来需要“健全的政治基础”，中日关系仍受制约。",
+   "chain": "中日关系→东亚地缘风险→美股风险偏好→A股算力链情绪",
+   "impact": 5,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZEZtS1lrTGpORHlQdlN5Z052b1BIang1Tm4zOUY5Z2RzSkxUZXo4eHg4aUY3bk43SW5temJwVVp2R1hlVTVLWnE2REU1ODRkQWVFZUMweUJqWjF4MWV3VXp2VXZKQW5vWDhHNXVKc3J2M2FjZ2VYZk91c29XR3plaFhqXzY0d2FHMUNDSDBkcDBVdS1WQmhSbHQwV1VpVEpGQTNSZlFJSmlDdXRhY1ZTZEhna0VwUGtORWc?oc=5",
+   "ts": "2026-12-21T12:52:52+00:00"
+  },
+  {
+   "cat": "geo",
+   "title": "2026年地缘政治关键时刻盘点",
+   "brief": "回顾战争、政局动荡与 upheaval 等定义2026年的地缘政治时刻。",
+   "chain": "地缘格局回顾→风险溢价→美股→A股算力链情绪",
+   "impact": 4,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html",
+   "ts": "Mon, 21 Dec 2026 07:22:50 GMT"
   },
   {
    "cat": "oil",
-   "title": "利比亚Al-Khair油田油气储量再获提升",
-   "brief": "利比亚企业称Al-Khair油田探明油气资源增加，为北非供应前景提供增量，但当地政治与设施风险仍存。",
-   "chain": "北非油气增量→中期对Brent形成边际供给压力→莫桑比克东非项目需关注非洲内部竞争与投资分流",
-   "impact": 5,
+   "title": "油价震荡，市场评估中东袭击与供应",
+   "brief": "原油价格波动，市场权衡中东袭击事件与供应预期变化。",
+   "chain": "中东袭击→Brent波动→莫桑比克油气经营需关注进口成本与区域风险溢价",
+   "impact": 7,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
+   "ts": "2026-12-21T18:46:17+00:00"
+  },
+  {
+   "cat": "oil",
+   "title": "沙特增产但出口下降",
+   "brief": "沙特原油产量高于1月水平，但出口量反而减少，反映供应与流向变化。",
+   "chain": "沙特产量与出口→Brent供需→莫桑比克油气经营关注区域油价基准",
+   "impact": 6,
    "source": "OilPrice",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Libyan-Firm-Boasts-More-Oil-and-Gas-at-Al-Khair-Field.html",
-   "ts": "Mon, 21 Dec 2026 08:00:00 -0600"
+   "url": "https://oilprice.com/Energy/Crude-Oil/Saudi-Arabia-Pumps-More-Crude-Than-in-January-but-Exports-Less.html",
+   "ts": "Mon, 21 Dec 2026 13:30:00 -0600"
+  },
+  {
+   "cat": "oil",
+   "title": "评论：OPEC在2026年失势但世界离不开它",
+   "brief": "评论认为OPEC影响力在2026年下降，但全球市场仍难以摆脱其作用。",
+   "chain": "OPEC影响力→油价中枢→莫桑比克油气经营关注中长期价格预期",
+   "impact": 5,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU09mbktsZE56c25wUHBBQ0FwSmE3d1NYeGNrNlBWUnlwN0F0emlOQ3Q3cEVZd2U1aERzSG5XNU9rVEpZOUZ4UjNZcUV6dE1zdERRQUhRSzYzZHFLWkhVWUdvc2dHN29OMFhKX0w0NWNSVEJDbWNWdmF2eUF5eEtUeHpaX0hOVkF6ZWdwbkpfV0hObm53YTNjYlVVTzVlSkRsbk05QjdEWGVxaHo5OWlOWGlEX001X0FrV1hBeXN3?oc=5",
+   "ts": "2026-12-21T13:31:53+00:00"
+  },
+  {
+   "cat": "oil",
+   "title": "埃克森美孚获巴西Bacalhau复产首船货",
+   "brief": "埃克森美孚赢得巴西Bacalhau油田停产后的首批原油船货。",
+   "chain": "巴西供应恢复→全球原油流向→莫桑比克油气经营关注竞争性供应",
+   "impact": 4,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/ExxonMobil-Wins-Brazils-First-Bacalhau-Cargo-Since-Shutdown.html",
+   "ts": "Mon, 21 Dec 2026 12:30:00 -0600"
+  },
+  {
+   "cat": "oil",
+   "title": "委内瑞拉石油复兴引发受益者疑问",
+   "brief": "委内瑞拉石油产量回升，但谁真正受益仍存疑问。",
+   "chain": "委内瑞拉供应→全球油价→莫桑比克油气经营关注重油供应格局",
+   "impact": 4,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Energy/Crude-Oil/Venezuelas-Oil-Revival-Raises-Questions-Over-Who-Really-Benefits.html",
+   "ts": "Mon, 21 Dec 2026 14:00:00 -0600"
   },
   {
    "cat": "gas",
-   "title": "欧洲气价因LNG创纪录涌入暴跌5%",
-   "brief": "创纪录的LNG到港量令欧洲天然气价格单日下挫5%，TTF承压，全球LNG买方市场特征强化。",
-   "chain": "LNG供应过剩→TTF与亚洲现货价差收窄→莫桑比克Cabo Delgado LNG长约定价与投产窗口面临买方议价压力",
+   "title": "俄LNG产量持平，欧盟禁令临近",
+   "brief": "俄罗斯LNG产量维持在3290万吨，欧盟禁令临近或改变全球气源流向。",
+   "chain": "俄LNG与欧盟禁令→TTF与LNG流向→莫桑比克/东非LNG出口窗口与竞争",
    "impact": 7,
    "source": "OilPrice",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Crash-5-On-Record-LNG-Influx.html",
-   "ts": "Mon, 21 Dec 2026 07:00:00 -0600"
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-LNG-Output-Remains-Flat-at-329-Million-Tons-as-EU-Ban-Looms.html",
+   "ts": "Mon, 21 Dec 2026 10:30:00 -0600"
   },
   {
    "cat": "gas",
-   "title": "澳天然气出口收入将超黄金 LNG价格飙升",
-   "brief": "LNG价格走高推动澳大利亚天然气出口收入预计超过黄金出口，凸显天然气在全球能源贸易中的权重上升。",
-   "chain": "LNG高价→亚太气源卖方议价力增强→莫桑比克东非LNG项目可借势锁定高价长约、但需警惕价格回落风险",
-   "impact": 6,
+   "title": "中亚冬季燃料危机，供应短缺",
+   "brief": "中亚地区冬季燃料供应短缺，面临燃料危机。",
+   "chain": "中亚气源短缺→区域气价→莫桑比克/东非LNG关注替代供应机会",
+   "impact": 5,
    "source": "OilPrice",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Australias-Gas-Earnings-to-Top-Gold-Exports-as-LNG-Prices-Soar.html",
-   "ts": "Mon, 21 Dec 2026 09:30:00 -0600"
+   "url": "https://oilprice.com/Energy/Energy-General/Central-Asia-Faces-a-Winter-Fuel-Crisis-as-Supplies-Run-Short.html",
+   "ts": "Mon, 21 Dec 2026 13:00:00 -0600"
   },
   {
    "cat": "tech",
-   "title": "参议院通过收紧芯片出口管制法案",
-   "brief": "美国参议院通过收紧芯片出口管制的法案并送交众议院，AI芯片贸易监管趋严，市场关注对产业链的影响。",
-   "chain": "出口管制收紧→美股半导体对华收入预期下修→A股算力链国产替代与自主可控情绪升温",
+   "title": "AI芯片出口管制法案将提交众议院表决",
+   "brief": "在英伟达丑闻后，AI芯片出口管制法案将提交众议院投票。",
+   "chain": "芯片出口管制→英伟达等美股半导体→A股算力链国产替代情绪",
    "impact": 8,
    "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html",
-   "ts": "Mon, 21 Dec 2026 12:28:47 GMT"
+   "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+   "ts": "Mon, 21 Dec 2026 19:56:26 GMT"
   },
   {
    "cat": "tech",
-   "title": "Anthropic将纳入纳斯达克100指数",
-   "brief": "Anthropic获纳入纳斯达克100指数，被动资金将随之配置，反映AI公司市值权重在美股指数中的上升。",
-   "chain": "AI龙头入指→被动资金增配AI权重股→美股AI估值获支撑→A股算力链情绪受提振",
+   "title": "美光股价下滑，Cramer称现买入机会",
+   "brief": "美光股价连续下跌，尽管公司业绩强劲，Cramer认为出现买入机会。",
+   "chain": "美光股价→存储芯片景气→A股算力链存储与封测情绪",
    "impact": 6,
-   "source": "CNBC Tech",
-   "url": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
-   "ts": "Mon, 21 Dec 2026 13:15:01 GMT"
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/21/heres-why-jim-cramer-sees-a-buying-opportunity-as-micron-shares-slide.html",
+   "ts": "2026-12-21T16:08:43+00:00"
+  },
+  {
+   "cat": "tech",
+   "title": "投资者起诉NextDC，股价暴跌42%",
+   "brief": "投资者就澳大利亚数据中心开发商NextDC股价暴跌42%提起诉讼。",
+   "chain": "数据中心开发商风险→AI基建投资情绪→A股算力链IDC情绪",
+   "impact": 5,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxON3JlaHVJczRJQldqczN2VkhHRXU5MXBnUEExTlNLdEF1dlpzaWtwS1hQdF9qNFIxTlZaZkJySXBfem9tUzhCOXdVRDJFeThzOG1TQnlmVXRxdU9hTU1YRkctQjltWkZ2anZiTFRqNGlKN2psMkxfOFVVeloxZkFoT2ZJM1ZYWHhHYjlmVnczdHJJZ0JaVS1SNXM1UFBmbXAyR3NEd2VXYTlxVlpsWkV3dHkxMEFFcGowNHVBM2w5dGh5dEh2c3MwUmIwTGo?oc=5",
+   "ts": "2026-12-21T17:03:53+00:00"
+  },
+  {
+   "cat": "tech",
+   "title": "Capital One约9.93亿美元收购Cars.com",
+   "brief": "Capital One将以约9.93亿美元收购Cars.com，扩展汽车金融布局。",
+   "chain": "汽车金融并购→美股金融科技→A股汽车金融与数据服务情绪",
+   "impact": 4,
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+   "ts": "2026-12-21T14:43:00+00:00"
   },
   {
    "cat": "ai",
-   "title": "OpenAI推出Voyager 向部分企业开放高级模型",
-   "brief": "OpenAI发布Voyager，向选定企业客户提供更高级模型与能力，企业级AI落地竞争进一步加剧。",
-   "chain": "企业级AI能力升级→美股AI应用与云厂商收入预期上修→A股算力链与AI应用链情绪联动",
+   "title": "Anthropic发布Claude Opus 5.6与Sonnet 5.6",
+   "brief": "Anthropic推出两款新AI模型Claude Opus 5.6和Claude Sonnet 5.6。",
+   "chain": "AI模型能力升级→美股AI应用与算力需求→A股算力链情绪",
+   "impact": 8,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+   "ts": "Mon, 21 Dec 2026 19:31:01 GMT"
+  },
+  {
+   "cat": "ai",
+   "title": "OpenAI推出Voyager，面向精选企业",
+   "brief": "OpenAI发布Voyager，向精选企业提供先进模型与能力。",
+   "chain": "AI企业级落地→美股AI软件与算力→A股算力链情绪",
    "impact": 7,
    "source": "CNBC World",
    "url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
@@ -102,23 +212,13 @@
   },
   {
    "cat": "ai",
-   "title": "微软CEO警告AI或成企业网络安全“永久税”",
-   "brief": "微软CEO称企业为防御AI驱动的网络攻击将持续付出成本，AI安全支出或成为长期刚性开支。",
-   "chain": "AI安全支出刚性化→美股网络安全与云安全板块受益→A股网络安全与算力安全链情绪联动",
-   "impact": 6,
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
-   "ts": "Mon, 21 Dec 2026 15:16:25 GMT"
-  },
-  {
-   "cat": "ai",
-   "title": "亚马逊与Instinct达成AI购物合作 解除外部代理禁令",
-   "brief": "亚马逊与Instinct达成AI购物合作，并结束对外部AI代理的禁令，电商AI代理生态加速开放。",
-   "chain": "AI代理进入电商→美股电商与云平台变现预期提升→A股AI应用与电商SaaS链情绪联动",
-   "impact": 5,
-   "source": "CNBC Tech",
-   "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-   "ts": "Mon, 21 Dec 2026 15:53:48 GMT"
+   "title": "OpenAI、Anthropic拟售未发布模型访问权",
+   "brief": "Axios报道，OpenAI与Anthropic拟以数百万美元交易出售未发布模型访问权。",
+   "chain": "AI模型商业化→美股AI估值→A股算力链情绪",
+   "impact": 7,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZGRuWjhYc1ZJdDJTMHF0czV4YU5yQ0RYNTI5bUpWR2swVzhWakZrTFduZWtPMnJDdE4yLW11MVJmRUpKZEJhdTdDM2t2b25TcVlNWEZjZi0xV3NSQWpnTW1CRWlUaThtSDM2eDQ3OVo0VUpINy1rTUJLZGRtckpkOTJERHR6blVRZmw1NjlFZUhZNUgweWdCWjI4c1dKS095Um1FUVZuVmg3ZE9YTVNYSWplXzJtUUJSaG5SYml3?oc=5",
+   "ts": "2026-12-21T13:51:23+00:00"
   }
  ]
 }
