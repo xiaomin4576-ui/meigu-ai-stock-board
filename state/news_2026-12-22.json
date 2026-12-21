@@ -1,0 +1,124 @@
+{
+ "asof": "2026-12-22",
+ "generated_by": "deepseek-chat",
+ "generated_at": "2026-12-22T00:18+08:00",
+ "guard": {
+  "url_dups_dropped": 0,
+  "cross_day_suppressed": 13,
+  "cluster_label": "",
+  "cluster_dropped": [],
+  "backfilled": 0
+ },
+ "items": [
+  {
+   "cat": "macro",
+   "title": "美印5000亿美元协议瞄准中国稀土主导地位",
+   "brief": "美国与印度达成约5000亿美元合作框架，重点布局稀土与关键矿产供应链，意在削弱中国在稀土加工环节的主导地位。",
+   "chain": "美印关键矿产结盟→稀土供应链去中国化预期升温→美股材料/国防链重估→A股稀土永磁与国产替代链情绪承压",
+   "impact": 7,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Geopolitics/Asia/The-500-Billion-US-India-Deal-Targeting-Chinas-Rare-Earth-Dominance.html",
+   "ts": "Mon, 21 Dec 2026 10:00:00 -0600"
+  },
+  {
+   "cat": "geo",
+   "title": "乌军袭击克里米亚大桥 俄猛轰乌电网",
+   "brief": "乌克兰打击克里米亚大桥，俄罗斯在节日停火前密集空袭乌克兰电力设施，双方在停火窗口前互施压力。",
+   "chain": "俄乌互袭升级→欧洲能源与航运风险溢价抬升→美股能源/防务受益、风险偏好受压→A股军工与油气链情绪联动",
+   "impact": 8,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Geopolitics/Europe/Ukraine-Hits-Crimea-Bridge-as-Russia-Pounds-Power-Grid-Ahead-of-Holiday-Truce.html",
+   "ts": "Mon, 21 Dec 2026 09:00:00 -0600"
+  },
+  {
+   "cat": "geo",
+   "title": "胡塞武装袭击沙特红海港口 袭击升级",
+   "brief": "胡塞武装对沙特红海港口发动袭击，红海航运安全形势进一步恶化，地区冲突烈度上升。",
+   "chain": "红海港口遇袭→中东航运与保险风险溢价上升→美股能源与航运股波动→A股油运与军工链情绪联动",
+   "impact": 8,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Hit-Saudi-Red-Sea-Port-as-Attacks-Intensify.html",
+   "ts": "Mon, 21 Dec 2026 06:06:26 -0600"
+  },
+  {
+   "cat": "oil",
+   "title": "利比亚Al-Khair油田油气储量再获提升",
+   "brief": "利比亚企业称Al-Khair油田探明油气资源增加，为北非供应前景提供增量，但当地政治与设施风险仍存。",
+   "chain": "北非油气增量→中期对Brent形成边际供给压力→莫桑比克东非项目需关注非洲内部竞争与投资分流",
+   "impact": 5,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Libyan-Firm-Boasts-More-Oil-and-Gas-at-Al-Khair-Field.html",
+   "ts": "Mon, 21 Dec 2026 08:00:00 -0600"
+  },
+  {
+   "cat": "gas",
+   "title": "欧洲气价因LNG创纪录涌入暴跌5%",
+   "brief": "创纪录的LNG到港量令欧洲天然气价格单日下挫5%，TTF承压，全球LNG买方市场特征强化。",
+   "chain": "LNG供应过剩→TTF与亚洲现货价差收窄→莫桑比克Cabo Delgado LNG长约定价与投产窗口面临买方议价压力",
+   "impact": 7,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Crash-5-On-Record-LNG-Influx.html",
+   "ts": "Mon, 21 Dec 2026 07:00:00 -0600"
+  },
+  {
+   "cat": "gas",
+   "title": "澳天然气出口收入将超黄金 LNG价格飙升",
+   "brief": "LNG价格走高推动澳大利亚天然气出口收入预计超过黄金出口，凸显天然气在全球能源贸易中的权重上升。",
+   "chain": "LNG高价→亚太气源卖方议价力增强→莫桑比克东非LNG项目可借势锁定高价长约、但需警惕价格回落风险",
+   "impact": 6,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Australias-Gas-Earnings-to-Top-Gold-Exports-as-LNG-Prices-Soar.html",
+   "ts": "Mon, 21 Dec 2026 09:30:00 -0600"
+  },
+  {
+   "cat": "tech",
+   "title": "参议院通过收紧芯片出口管制法案",
+   "brief": "美国参议院通过收紧芯片出口管制的法案并送交众议院，AI芯片贸易监管趋严，市场关注对产业链的影响。",
+   "chain": "出口管制收紧→美股半导体对华收入预期下修→A股算力链国产替代与自主可控情绪升温",
+   "impact": 8,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html",
+   "ts": "Mon, 21 Dec 2026 12:28:47 GMT"
+  },
+  {
+   "cat": "tech",
+   "title": "Anthropic将纳入纳斯达克100指数",
+   "brief": "Anthropic获纳入纳斯达克100指数，被动资金将随之配置，反映AI公司市值权重在美股指数中的上升。",
+   "chain": "AI龙头入指→被动资金增配AI权重股→美股AI估值获支撑→A股算力链情绪受提振",
+   "impact": 6,
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
+   "ts": "Mon, 21 Dec 2026 13:15:01 GMT"
+  },
+  {
+   "cat": "ai",
+   "title": "OpenAI推出Voyager 向部分企业开放高级模型",
+   "brief": "OpenAI发布Voyager，向选定企业客户提供更高级模型与能力，企业级AI落地竞争进一步加剧。",
+   "chain": "企业级AI能力升级→美股AI应用与云厂商收入预期上修→A股算力链与AI应用链情绪联动",
+   "impact": 7,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
+   "ts": "Mon, 21 Dec 2026 14:37:49 GMT"
+  },
+  {
+   "cat": "ai",
+   "title": "微软CEO警告AI或成企业网络安全“永久税”",
+   "brief": "微软CEO称企业为防御AI驱动的网络攻击将持续付出成本，AI安全支出或成为长期刚性开支。",
+   "chain": "AI安全支出刚性化→美股网络安全与云安全板块受益→A股网络安全与算力安全链情绪联动",
+   "impact": 6,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
+   "ts": "Mon, 21 Dec 2026 15:16:25 GMT"
+  },
+  {
+   "cat": "ai",
+   "title": "亚马逊与Instinct达成AI购物合作 解除外部代理禁令",
+   "brief": "亚马逊与Instinct达成AI购物合作，并结束对外部AI代理的禁令，电商AI代理生态加速开放。",
+   "chain": "AI代理进入电商→美股电商与云平台变现预期提升→A股AI应用与电商SaaS链情绪联动",
+   "impact": 5,
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+   "ts": "Mon, 21 Dec 2026 15:53:48 GMT"
+  }
+ ]
+}
