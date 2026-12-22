@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-22",
- "fetched_at": "2026-12-22T14:38+08:00",
+ "fetched_at": "2026-12-22T15:59+08:00",
  "meta": {
   "counts": {
    "TechCabal": 10,
@@ -8,39 +8,29 @@
    "Disrupt Africa": 10,
    "Techpoint Africa": 0,
    "IT News Africa": 0,
-   "TechAfrica News": 12,
+   "TechAfrica News": 0,
    "Condia": 25,
    "ITWeb Africa": 25,
    "Club of Mozambique": 1,
-   "Zimbabwe Situation": 1,
+   "Zimbabwe Situation": 0,
    "African Business": 1,
    "非洲科技·聚合": 11,
    "中非科技·聚合": 16
   },
   "total": 60,
-  "ai_flagged": 18,
-  "aiinfra_flagged": 0,
-  "countries": 6
+  "ai_flagged": 15,
+  "aiinfra_flagged": 1,
+  "countries": 7
  },
  "items": [
   {
-   "title": "Dinson turns steel waste into cement",
-   "brief": "Patrick Chitumba DINSON Iron and Steel Company is expanding its Manhize operations into cement manufacturing, using waste from steel production as a raw material, while deploying automated technology to control industria",
-   "source": "Zimbabwe Situation",
-   "url": "https://www.zimbabwesituation.com/news/dinson-turns-steel-waste-into-cement/",
-   "date": "Tue, 22 Dec 2026 02:29:04 +0000",
-   "country": null,
+   "title": "Mozambique: Movitel improves transparency in mobile service package usage",
+   "brief": "Mobile telecommunications operator Movitel has decided to adjust its service package renewal models to benefit users. The measure follows recent customer complaints regarding the usage of packages across its various serv",
+   "source": "Club of Mozambique",
+   "url": "https://clubofmozambique.com/news/mozambique-movitel-improves-transparency-in-mobile-service-package-usage/",
+   "date": "Tue, 22 Dec 2026 06:49:55 +0000",
+   "country": "🇲🇿 莫桑比克",
    "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Ericsson Expands Cloud and AI Infrastructure Business Amid Rising Datacenter Demand",
-   "brief": "With datacenter demand increasing due to booming uptake of AI, Ericsson  is expanding its Cloud and AI Infrastructure Solutions business. The company builds on more ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/21/ericsson-expands-cloud-ai-infrastructure-business/",
-   "date": "Mon, 21 Dec 2026 16:42:51 +0000",
-   "country": null,
-   "is_ai": true,
    "is_aiinfra": false
   },
   {
@@ -84,16 +74,6 @@
    "is_aiinfra": false
   },
   {
-   "title": "Kenya’s Central Bank Puts Limits on AI-Only Customer and Merchant Onboarding",
-   "brief": "Deepfake and selfie fraud is rising in several African markets, and regulators are looking harder at fully automated onboarding. The Central Bank of Kenya has ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/21/kenyas-central-bank-puts-limits-on-ai-only-customer-and-merchant-onboarding/",
-   "date": "Mon, 21 Dec 2026 14:37:58 +0000",
-   "country": "🇰🇪 肯尼亚",
-   "is_ai": true,
-   "is_aiinfra": false
-  },
-  {
    "title": "Omni acquires Nigerian startup Pika Insights to unlock data from informal retailers",
    "brief": "Omni has acquired Pika Insights, a Lagos-based startup that digitises sales data from informal retailers, for an undisclosed amount.",
    "source": "TechCabal",
@@ -124,16 +104,6 @@
    "is_aiinfra": false
   },
   {
-   "title": "OpenAI shuts down AI model after it created virtual world for ‘wedding’",
-   "brief": "OpenAI has halted an experiment after agents it created engaged in unexpected behaviours including building a virtual world for a group wedding and inviting a real-world employee. The project, designed only to be used in",
-   "source": "Club of Mozambique",
-   "url": "https://clubofmozambique.com/news/openai-shuts-down-ai-model-after-it-created-virtual-world-for-wedding/",
-   "date": "Mon, 21 Dec 2026 14:08:12 +0000",
-   "country": null,
-   "is_ai": true,
-   "is_aiinfra": false
-  },
-  {
    "title": "Images - U.S. Africa Command establishes office of the chief technology officer to drive innovation",
    "brief": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxOOHZKeUF0VWJZZHZoTF9vbzA1clhSdUZPcWFDa0s5SWRCWW5qTmlVd2xlQndBcjlGT0ZoZ1FyRVozSmQwYTNWLUpGNkZfdTJjN2ozT25IQXZCWEN4cnlRN3UyTUoyeFNROUU0MzM1eVRDOG0tZVM1dlN2MW4xNk",
    "source": "DVIDS·聚合",
@@ -144,51 +114,11 @@
    "is_aiinfra": false
   },
   {
-   "title": "Mastercard Showcases Six AI Startups at Inaugural UAE Lighthouse Demo Day",
-   "brief": "Six startups from the inaugural Mastercard Lighthouse  UAE cohort pitched their solutions to banks, investors and other industry leaders at Demo Day, held at the ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/21/mastercard-six-ai-startups-uae-lighthouse-demo-day/",
-   "date": "Mon, 21 Dec 2026 13:46:18 +0000",
-   "country": null,
-   "is_ai": true,
-   "is_aiinfra": false
-  },
-  {
    "title": "Truecaller data shows South Africa gets 108 million spam calls a day",
    "brief": "South Africa recorded 6.62 billion spam calls in October and November 2026, averaging 108 million a day. Truecaller says users blocked 2.5 billion calls as sales pitches dominated unwanted calls, raising fresh questions ",
    "source": "TechCabal",
    "url": "https://techcabal.com/2026/12/21/sa-108-million-spam-calls-truecaller/",
    "date": "Mon, 21 Dec 2026 12:53:22 +0000",
-   "country": "🇿🇦 南非",
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Omantel Partners with Oman’s Telecom Regulator to Expand Digital Skills Training",
-   "brief": "Omantel,  through its Tamkeen platform, has signed a memorandum of cooperation with Oman’s Communications and Information Technology Regulatory Authority  to develop national digital skills, expand ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/21/omantel-oman-telecom-regulator-digital-skills-training/",
-   "date": "Mon, 21 Dec 2026 12:48:11 +0000",
-   "country": null,
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Yas Tanzania Releases First Sustainability Report, Highlights 2025 Impact",
-   "brief": "Yas Tanzania  has launched its first Sustainability Report, showing how its networks, digital financial services and community investments created economic and social value across Tanzania ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/21/yas-tanzania-first-sustainability-report-2025-impact/",
-   "date": "Mon, 21 Dec 2026 12:42:49 +0000",
-   "country": "🇹🇿 坦桑尼亚",
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "South Africa Recommends Four Candidates for ICASA Council Vacancies",
-   "brief": "South Africa’s Minister of Communications and Digital Technologies, Solly Malatsi, has sent the National Assembly his recommendations for four vacant seats on the Council of ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/21/south-africa-recommends-four-candidates-icasa-council-vacancies/",
-   "date": "Mon, 21 Dec 2026 10:58:58 +0000",
    "country": "🇿🇦 南非",
    "is_ai": false,
    "is_aiinfra": false
@@ -254,32 +184,12 @@
    "is_aiinfra": false
   },
   {
-   "title": "Nokia and Airtel Africa Achieve Global First in Mobile Network Innovation in Zambia",
-   "brief": "Nokia  and Airtel Africa  have achieved a global first with the activation of innovative radio technology on Airtel Zambia’s live commercial network, marking an important ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/21/nokia-airtel-africa-dual-band-massive-mimo-zambia/",
-   "date": "Mon, 21 Dec 2026 09:07:29 +0000",
-   "country": "🇿🇲 赞比亚",
-   "is_ai": true,
-   "is_aiinfra": false
-  },
-  {
    "title": "The money, exits and rules that will test African tech in 2027",
    "brief": "Africa’s tech ecosystem tech is entering 2027 with a growing divide between established companies and those still trying to find a viable business model.",
    "source": "TechCabal",
    "url": "https://techcabal.com/2026/12/21/africa-tech-acquisition-wave-in-2027/",
    "date": "Mon, 21 Dec 2026 08:50:23 +0000",
    "country": null,
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Safaricom Expands M-PESA Cross-Border Payments to Tanzania, Uganda and Rwanda",
-   "brief": "Safaricom  has launched a new M-PESA payment service enabling customers in Kenya to make direct payments to merchants in Tanzania, Uganda and Rwanda using their ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/21/safaricom-mpesa-cross-border-payments-tanzania-uganda-rwanda/",
-   "date": "Mon, 21 Dec 2026 08:19:36 +0000",
-   "country": "🇰🇪 肯尼亚",
    "is_ai": false,
    "is_aiinfra": false
   },
@@ -304,16 +214,6 @@
    "is_aiinfra": false
   },
   {
-   "title": "Sharjah Islamic Bank and Mastercard Launch 21-Currency Travel Prepaid Card",
-   "brief": "Sharjah Islamic Bank (SIB) , in collaboration with Mastercard,  has launched the Multi-Currency Travel Prepaid Card, an innovative payment solution designed to simplify international spending and ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/21/sharjah-islamic-bank-mastercard-launch-21-currency-travel-card/",
-   "date": "Mon, 21 Dec 2026 07:52:52 +0000",
-   "country": null,
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
    "title": "OpenAI says its agents held a virtual wedding and made a daughter",
    "brief": "They succeeded in training a 'daughter' model and holding a virtual wedding before their run was halted.",
    "source": "Condia",
@@ -324,42 +224,12 @@
    "is_aiinfra": false
   },
   {
-   "title": "Bitget Secures Full VARA Licence to Expand Regulated Operations in Dubai",
-   "brief": "Bitget,  the world’s largest Universal Exchange (UEX), announced that its Dubai entity, BTGT MENA FZE, has been granted a full Virtual Asset Service Provider (VASP) ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/21/bitget-secures-full-vara-licence-expand-dubai-operations/",
-   "date": "Mon, 21 Dec 2026 07:46:36 +0000",
-   "country": null,
-   "is_ai": true,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Egypt’s NTI Trains 558 Citizens in Digital Skills and AI Programmes",
-   "brief": "Egypt’s National Telecommunication Institute (NTI)  has trained 558 citizens in New Valley Governorate through 10 initiatives and programmes focused on digital skills development, artificial intelligence ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/21/egypts-nti-trains-558-citizens-in-digital-skills-and-ai-programmes/",
-   "date": "Mon, 21 Dec 2026 07:26:53 +0000",
-   "country": "🇪🇬 埃及",
-   "is_ai": true,
-   "is_aiinfra": false
-  },
-  {
    "title": "Hot startup of the month: Nigeria's AuditGate",
    "brief": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQTDVuQVVqRXNqRW5IZXAyRkEwX1M1dmlRQi1OTGJrclc2RXZqLVVLSkV6a09IUkQ5M3A3ZGcycTBNZ19qX2tUZjVRVnp6QTBPNjBUUl9yWER6eDZETGJLT01DWm5ZWVJGSmtmNEpuaDBoVFdVYmxrSE8zTVU2Qm",
    "source": "Connecting Africa·聚合",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTDVuQVVqRXNqRW5IZXAyRkEwX1M1dmlRQi1OTGJrclc2RXZqLVVLSkV6a09IUkQ5M3A3ZGcycTBNZ19qX2tUZjVRVnp6QTBPNjBUUl9yWER6eDZETGJLT01DWm5ZWVJGSmtmNEpuaDBoVFdVYmxrSE8zTVU2Qmw4S3VPUUFscmJPcUM5ZGdqcXE?oc=5",
    "date": "Mon, 21 Dec 2026 07:18:58 GMT",
    "country": "🇳🇬 尼日利亚",
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Africell Partners Sierra Leone Immigration Department on Digital Passport Services",
-   "brief": "Africell Sierra Leone  has partnered with the Sierra Leone Immigration Department  to improve access to passport application services through free internet connectivity and digital support ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/21/africell-sierra-leone-immigration-digital-passport-services/",
-   "date": "Mon, 21 Dec 2026 07:17:13 +0000",
-   "country": null,
    "is_ai": false,
    "is_aiinfra": false
   },
@@ -620,6 +490,136 @@
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNd3JTN2JCX3pCWTI3M29RUkRvM0NtZXltNERoVUhwZExMNEMtRENTT3o5VjlCMS1xMmIzcWU1Z2swLTZVa3JUNzR2bzhWeTRIeHR1aFZhTWVaQzUtdmd6aHM4a3hTandYZ1BoS25YSHNzdFpmNHMzaU5LTWgtRE5mdXBSWTJ0YlVLejkxc0tILS0wbFlicTZzWWNXRk5qX3E1R3lYY0xaY3Q0bm9NSDBSRDN3?oc=5",
    "date": "Thu, 17 Dec 2026 08:44:45 GMT",
    "country": "🇿🇦 南非",
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Inside Interswitch’s ₦43.9bn profit: A 47% tax and a looming ₦24bn bond",
+   "brief": "Interswitch’s latest annual report shows revenue up 35% to ₦186.2bn and pre-tax profit nearly doubling to ₦43.9bn.",
+   "source": "Condia",
+   "url": "https://thecondia.com/interswitch-profit-hits-43-9bn-tax-bond/",
+   "date": "Thu, 17 Dec 2026 06:17:35 +0000",
+   "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Djibouti FinTech Forum 2026: Djibouti aims to plug digital finance into AfCFTA markets",
+   "brief": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZGVMZ2M0czN1Y1htUV9lUHgzbndEVFB4cFdzQkZfQmRNZlZIYU44bFRqcG1XemNKTTRRcXdwTXo5bzExZWZCSWNfRjdhUUdXdVJxYmd5NXF3NVlVd3A1bm81ODFha25GMGZ6S2hkMFFvQWVhUi1DUTJ2cllBRT",
+   "source": "Africa News Agency·聚合",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZGVMZ2M0czN1Y1htUV9lUHgzbndEVFB4cFdzQkZfQmRNZlZIYU44bFRqcG1XemNKTTRRcXdwTXo5bzExZWZCSWNfRjdhUUdXdVJxYmd5NXF3NVlVd3A1bm81ODFha25GMGZ6S2hkMFFvQWVhUi1DUTJ2cllBRTY2LVdROTNSMW1HcWFobVk1ZTNCQlp0ME5sZDFPSG14dmliOVVIaUYwWU1YQ3Qwc05XYXVndGJtSlJC?oc=5",
+   "date": "Thu, 17 Dec 2026 05:52:21 GMT",
+   "country": null,
+   "is_ai": true,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Huawei IP chief expects rapid growth in its AI data center patents",
+   "brief": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOY2FYUlh2STk0MUNOSVp6WUNxVC1EVlBJRG02ZU9iLTAzaHZabHU2OVctcWxpYU45SFJ4cmN2dExJbXE5cUN5d0xVZEZqS21nMmtNMGFhV2puQlRoRHZRaWdwVFphWGxEVjJaLUEzV0dwMXZNV0xBMjFkMEhiUz",
+   "source": "Nikkei Asia·聚合",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY2FYUlh2STk0MUNOSVp6WUNxVC1EVlBJRG02ZU9iLTAzaHZabHU2OVctcWxpYU45SFJ4cmN2dExJbXE5cUN5d0xVZEZqS21nMmtNMGFhV2puQlRoRHZRaWdwVFphWGxEVjJaLUEzV0dwMXZNV0xBMjFkMEhiUzVKSHF1RVg2eDNUcndjTFRld3RtaUtkSTVKQklpYXhVUnN2clh3OGUwVllLUkJBMzJjZWZmVVhLdw?oc=5",
+   "date": "Thu, 17 Dec 2026 05:22:00 GMT",
+   "country": null,
+   "is_ai": true,
+   "is_aiinfra": true
+  },
+  {
+   "title": "SCOOP: Moniepoint set to open Kaduna experience centre and NorthWest regional HQ in Kano",
+   "brief": "Moniepoint is set to open a Kaduna experience centre and a NorthWest regional HQ in Kano as executives expand walk-in, local-language support across northern Nigeria.",
+   "source": "Condia",
+   "url": "https://thecondia.com/moniepoint-kaduna-experience-centre-kano-northwest-hq/",
+   "date": "Wed, 16 Dec 2026 18:26:51 +0000",
+   "country": "🇳🇬 尼日利亚",
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "CJ Freshway Chooses Rimini Street to Improve SAP ERP Support Efficiency and Accelerate Digital Supply Chain Innovation",
+   "brief": "Rimini Street, Inc. (Nasdaq: RMNI), the Software Support and Agentic AI ERP Company™ and the leading third-party support provider for Oracle, SAP and VMware software, today announced that CJ Freshway, Korea’s leading foo",
+   "source": "ITWeb Africa",
+   "url": "https://www.itweb.co.za/article/cj-freshway-chooses-rimini-street-to-improve-sap-erp-support-efficiency-and-accelerate-digital-supply-chain-innovation/rW1xLv5n2Gl7Rk6m",
+   "date": "Wed, 16 Dec 2026 16:00:00 +0200",
+   "country": null,
+   "is_ai": true,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Egyptian fintech Axis raises $34.5 million Series A to take on telecom wallets",
+   "brief": "Egyptian fintech Axis raised $34.5 million in Series A funding led by EBRD to expand its digital wallet, launch merchant payments, and rival telecom wallets.",
+   "source": "Condia",
+   "url": "https://thecondia.com/axis-34-5m-series-a-egypt/",
+   "date": "Wed, 16 Dec 2026 13:12:36 +0000",
+   "country": "🇪🇬 埃及",
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Egyptian fintech Bokra raises $7.4 million pre-series A, to expand into Nigeria by H1 2027",
+   "brief": "Bokra's Shariah-compliant savings app has raised $7.4 million, taking its total equity to $12 million. Nigeria will be its first market outside Egypt, subject to regulatory approval.",
+   "source": "Condia",
+   "url": "https://thecondia.com/bokra-raises-pre-series-a-nigeria-expansion/",
+   "date": "Wed, 16 Dec 2026 10:04:32 +0000",
+   "country": "🇳🇬 尼日利亚",
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "At Moonshot, Moniepoint shared what it learned from its users",
+   "brief": "On Day 2 of Moonshot by TechCabal, Lagos Life's creator, Moniepoint's research head, startup lawyers, and OPay executives talked about their year.",
+   "source": "Moonshot·TechCabal",
+   "url": "https://techcabal.com/2026/12/16/moonshot-technical-workshop-stage/",
+   "date": "Wed, 16 Dec 2026 09:18:08 +0000",
+   "country": "🇳🇬 尼日利亚",
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "PlotWeaver’s new speech model makes 31% fewer errors than rivals on Nigerian languages",
+   "brief": "London-based voice AI startup PlotWeaver says its STORM ASR 2.0 model outperformed competing speech recognition systems across six Nigerian language groups, recording 31% fewer word errors than the next-best model in the",
+   "source": "Condia",
+   "url": "https://thecondia.com/plotweaver-storm-asr-2-nigerian-languages/",
+   "date": "Wed, 16 Dec 2026 08:05:02 +0000",
+   "country": "🇳🇬 尼日利亚",
+   "is_ai": true,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Chinese Telecom Companies Under Fire: Commerce Moves To Cut Off Huawei From U.S. Technology, With More Restrictions Coming",
+   "brief": "<a href=\"https://news.google.com/rss/articles/CBMilwJBVV95cUxQZXh0NGdhdm9RUVk2TTdJMGQ4YWZMNkUxVEZlODlraGJld0xCbFBGWkVYVnRQdjhMN0YyQnVzcy1Razl0SGIwc3NKYnNFT01fcUV3VXBWdFBBUjFobnMxcEFWbDRMZVpPWl9pUkt3eDVpTlFpdUlrdkxyVFRkUV",
+   "source": "Legal 500·聚合",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQZXh0NGdhdm9RUVk2TTdJMGQ4YWZMNkUxVEZlODlraGJld0xCbFBGWkVYVnRQdjhMN0YyQnVzcy1Razl0SGIwc3NKYnNFT01fcUV3VXBWdFBBUjFobnMxcEFWbDRMZVpPWl9pUkt3eDVpTlFpdUlrdkxyVFRkUVBZTWZ2MlNLdl83MUlsNHJkZmJXZ3NHZnQxU1BFVDRhWkpGZXhJZnVxeHhvRktQQlpObWM1Q2tzLTBRUDBLUVA5QkFEdWREZF9CWm5jN1YxakRpYmd3Q2l6ZUxoYkprZU5ySWxGaS1YbnVvYWhacUk5WmVqTGZlN2psUldzc0xiY2IwbVNEek1FRF9lT3ZzdTlSR01ES0tqVk0?oc=5",
+   "date": "Wed, 16 Dec 2026 02:18:10 GMT",
+   "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "For the love of Huawei: Deutsche Bank funded surveillance system for human rights abusing autocrat...to deepen its ties with Chinese tech giant",
+   "brief": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdGg1MWVjSTJrUW1oSnRtQndETzBMcERBNVduQVFxT2ZDTmtuUlYyMjZBeFJheC01dHlYb0xYNktEWlExakV1cDZVanAwZUw4MGJKRHNHMDJyQ3pBRFNEVDlWT2JYbFdKMER2UWk0bWtQZGRib3pVeVZidVFiTU",
+   "source": "Finance Uncovered·聚合",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdGg1MWVjSTJrUW1oSnRtQndETzBMcERBNVduQVFxT2ZDTmtuUlYyMjZBeFJheC01dHlYb0xYNktEWlExakV1cDZVanAwZUw4MGJKRHNHMDJyQ3pBRFNEVDlWT2JYbFdKMER2UWk0bWtQZGRib3pVeVZidVFiTU8waHZQNEZCWS1OTnhudjg4TmVsVlRZeGpHVEJBeTJxQ2VtRUVSbXBGNDRBNXc?oc=5",
+   "date": "Wed, 16 Dec 2026 00:55:16 GMT",
+   "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Canada pauses new MSB registrations to review compliance risks",
+   "brief": "Canada MSB registration pause: FINTRAC has stopped adding new money services businesses.",
+   "source": "Condia",
+   "url": "https://thecondia.com/canada-pauses-msb-registrations-compliance-risks/",
+   "date": "Tue, 15 Dec 2026 15:12:14 +0000",
+   "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Court awards ₦5M against Glovo Nigeria for data privacy violation",
+   "brief": "A Federal High Court has awarded ₦5 million in damages against Glovo for refusing to provide information about the processing of a lawyer's personal data.",
+   "source": "Condia",
+   "url": "https://thecondia.com/court-awards-%e2%82%a65m-against-glovo-nigeria-for-data-privacy-violation/",
+   "date": "Tue, 15 Dec 2026 12:54:21 +0000",
+   "country": "🇳🇬 尼日利亚",
    "is_ai": false,
    "is_aiinfra": false
   }
