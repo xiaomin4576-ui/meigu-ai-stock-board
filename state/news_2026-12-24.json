@@ -1,0 +1,178 @@
+{
+ "asof": "2026-12-24",
+ "generated_by": "deepseek-chat",
+ "generated_at": "2026-12-24T01:57+08:00",
+ "guard": {
+  "url_dups_dropped": 0,
+  "cross_day_suppressed": 16,
+  "cluster_label": "乌克兰/伊朗",
+  "cluster_dropped": [
+   "IMF警告乌克兰债务不可持续",
+   "伊朗誓言报复，乌克兰弹道导弹动态",
+   "DBS警告伊朗石油封锁或重启战争"
+  ],
+  "backfilled": 2
+ },
+ "items": [
+  {
+   "cat": "macro",
+   "title": "美国11月PCE通胀超预期",
+   "brief": "11月PCE数据高于市场预期，通胀黏性再获确认，市场关注美联储后续利率路径。",
+   "chain": "PCE超预期→美债利率与贴现率上行→压制美股AI高久期估值→A股算力链情绪承压",
+   "impact": 8,
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/23/our-top-10-things-to-watch-in-the-stock-market-wednesday.html",
+   "ts": "2026-12-23T14:05:59+00:00"
+  },
+  {
+   "cat": "macro",
+   "title": "全球股市上涨，等待美国通胀数据",
+   "brief": "全球股指走高，但AI板块疑虑未消，投资者在通胀数据公布前保持谨慎。",
+   "chain": "通胀数据预期→美股风险偏好与AI板块波动→A股算力链跟随外围情绪",
+   "impact": 6,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
+   "ts": "2026-12-23T12:40:06+00:00"
+  },
+  {
+   "cat": "geo",
+   "title": "IEA署长：美伊战争深刻改变能源市场",
+   "brief": "IEA署长向FT表示，美伊战争已引发能源市场深刻结构性转变。",
+   "chain": "美伊冲突→能源供应风险溢价→美股能源与通胀预期→A股能源链情绪",
+   "impact": 9,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLUxfckhMUmFiMDFVNmNaN05OWXdiWmlCSGdLQW0zT19kQjJwckNuNFo3YjFocTMwc3JwTFRpaEgwZm9heU9QUm41b0pzY3VUNUVlUTlISU5MTXN4YkNheDVfQTFIWjk4QlVRMHpGWWRsSVQyYk1HS3ZpMEY2VGxOQ1d3eURScW50YS1pMWNBekFob05qUVVFZDlnaWk2ZHJGVGdqN0d1QjlLcjFsREdPSHdNLUhfbXVVeGdEQTFB?oc=5",
+   "ts": "2026-12-23T13:29:52+00:00"
+  },
+  {
+   "cat": "geo",
+   "title": "以色列空袭加沙致五人死亡",
+   "brief": "加沙卫生部门称以色列空袭造成五人死亡，地区冲突持续。",
+   "chain": "加沙冲突→中东地缘风险→美股避险情绪→A股情绪传导",
+   "impact": 5,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSkNiTVB6bUF0bjRXUVp2aXluREZqR2NpQ243Mk5ZRzl4aGxxOXZyWWZIQnRDV1pnQWsxZlJRTFItRFJUSzZnSHVudE9ZTFpSSWpXb1NkdV94eTBGZEgyTWZhZmFKMG4xNVdyOUVVdU1ja3M5V3FhY0tOUi1FVTV2cFo4dm5GYVVDa09vWnUxY0tSTVdTSVR3X2l0UXh3ckczeUREZHRKVlI5YWNLdFRBeHhR?oc=5",
+   "ts": "2026-12-23T14:39:51+00:00"
+  },
+  {
+   "cat": "geo",
+   "title": "疑似俄无人机袭击危及塞尔维亚对俄关系",
+   "brief": "疑似俄罗斯无人机袭击事件令塞尔维亚与莫斯科关系面临考验。",
+   "chain": "俄塞关系紧张→欧洲地缘风险→美股风险偏好→A股情绪传导",
+   "impact": 4,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Geopolitics/Europe/Suspected-Russian-Drone-Attack-Puts-Serbias-Ties-With-Moscow-at-Risk.html",
+   "ts": "Wed, 23 Dec 2026 09:00:00 -0600"
+  },
+  {
+   "cat": "oil",
+   "title": "EIA：美国石油库存继续攀升",
+   "brief": "EIA数据显示美国原油库存再度增加，供应端压力显现。",
+   "chain": "美库存上升→油价短期承压→莫桑比克油气项目收入与采购成本双向影响",
+   "impact": 6,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Energy/Crude-Oil/EIA-Shows-US-Petroleum-Inventories-Resume-Their-Climb.html",
+   "ts": "Wed, 23 Dec 2026 11:05:00 -0600"
+  },
+  {
+   "cat": "oil",
+   "title": "油价回落助印度股市盘中转涨",
+   "brief": "油价回落推动印度股市逆转盘中跌势小幅收高。",
+   "chain": "油价回落→印度进口成本下降→莫桑比克油气经营关注油价下行对收入端压力",
+   "impact": 4,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc1Z0YVNNTGZkbXhHR3ZiYm1jNjdsSEJyNHB3eV93VjFyMlpvSlVuZnhZcXZpTnhMYTBlN0gzVmoteDRYUTQyY195X3ZFSURGWUtlOERkWWNTRXQwb3dJWHdRSDVPZGQ0LU1qLVpzeVVFZHJ2NjFUNHcxQkk5V0M2QjZfWV9NSWFHRzhHTHNvaEYybXpEUWl6ZVI2R3FJV1Bkdl81QXI2MTU?oc=5",
+   "ts": "2026-12-23T10:29:36+00:00"
+  },
+  {
+   "cat": "gas",
+   "title": "壳牌加入BP开发委内瑞拉海上气田",
+   "brief": "壳牌与BP共同推进委内瑞拉海上天然气资源开发，全球气源格局再添变量。",
+   "chain": "委内瑞拉海上气田开发→全球LNG供应预期增加→莫桑比克LNG项目面临竞争与气价压力",
+   "impact": 6,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Energy/Natural-Gas/Shell-Joins-BP-in-the-Push-to-Develop-Venezuelas-Offshore-Gas-Wealth.html",
+   "ts": "Wed, 23 Dec 2026 10:00:00 -0600"
+  },
+  {
+   "cat": "tech",
+   "title": "ASML拟游说反对针对英伟达的AI芯片法案",
+   "brief": "ASML计划发起游说，反对美国针对英伟达的AI芯片出口管制法案。",
+   "chain": "芯片管制博弈→美股半导体板块波动→A股算力链国产替代情绪",
+   "impact": 7,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+   "ts": "Wed, 23 Dec 2026 17:10:38 GMT"
+  },
+  {
+   "cat": "tech",
+   "title": "中国考虑稀土出口禁令反制美芯片法案",
+   "brief": "中国权衡以稀土出口禁令回应美国芯片法案，供应链博弈升级。",
+   "chain": "稀土反制→美股芯片与材料供应链风险→A股稀土与算力链情绪",
+   "impact": 7,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Weighs-Rare-Earth-Export-Ban-to-Counter-US-Chip-Bill.html",
+   "ts": "Wed, 23 Dec 2026 09:30:00 -0600"
+  },
+  {
+   "cat": "tech",
+   "title": "特朗普对是否签署AI芯片出口管制法案含糊其辞",
+   "brief": "特朗普被问及是否签署AI芯片出口管制法案时称“再看看”。",
+   "chain": "法案签署不确定→美股芯片出口预期波动→A股算力链情绪",
+   "impact": 6,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3hIQjZrMFhHVXZRN3JveWhFR2d0OGxwa01nTzQ1UTJWcndjdVYwbW13TC1MdzA1WDZJMzdXQ3Nub1pLYURNRU9xanFXVmNtLWU3U1o0T0tBenFucFNrUHpYM0pYTXNWYWRMMFRwVnFuRTdweHdHQklYTW1lNkloWmEyZFg4QUNIaGpxR1Y2WENyWk5tbDJGc1ZoeVRETWRnRWRqT3R1VmNIM0xFSDFQWS1VZ3FIeU9J?oc=5",
+   "ts": "2026-12-23T10:10:56+00:00"
+  },
+  {
+   "cat": "ai",
+   "title": "特朗普警告AI芯片出口管制或引发大规模贸易战",
+   "brief": "据报道特朗普警告AI芯片出口限制可能引发“大规模贸易战”。",
+   "chain": "出口管制升级→美股AI芯片板块承压→A股算力链国产替代与情绪分化",
+   "impact": 8,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+   "ts": "Wed, 23 Dec 2026 11:06:44 GMT"
+  },
+  {
+   "cat": "ai",
+   "title": "AI进入语音时代，OpenAI等争抢用户",
+   "brief": "OpenAI、Anthropic与Meta竞逐语音AI能力，押注企业与消费用户。",
+   "chain": "语音AI竞争→美股AI应用板块预期→A股AI应用与算力链情绪",
+   "impact": 6,
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
+   "ts": "2026-12-23T12:00:01+00:00"
+  },
+  {
+   "cat": "ai",
+   "title": "Anthropic研究缓解量子担忧，比特币反弹",
+   "brief": "Anthropic研究似乎缓和了量子计算对加密安全的担忧，比特币随之反弹。",
+   "chain": "量子安全研究→科技风险偏好修复→美股AI与加密板块→A股算力链情绪",
+   "impact": 4,
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
+   "ts": "Wed, 23 Dec 2026 00:08:53 GMT"
+  },
+  {
+   "cat": "tech",
+   "title": "特朗普对AI芯片出口管制法案签署态度含糊",
+   "brief": "特朗普未明确是否签署AI芯片出口管制法案，政策走向存不确定性，市场关注其对英伟达等芯片出口的影响。",
+   "chain": "美AI芯片出口管制立法不确定→美股芯片股政策风险溢价波动→A股算力链受出口管制预期扰动",
+   "impact": 7,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+   "ts": "Wed, 23 Dec 2026 16:04:16 GMT"
+  },
+  {
+   "cat": "macro",
+   "title": "特朗普将签署农业法案，延后SNAP削减",
+   "brief": "特朗普准备签署农业法案，强化农业安全网并推迟SNAP食品援助削减，涉及美国财政与农业补贴政策。",
+   "chain": "美农业补贴与食品援助支出延后→财政支出预期与农业通胀边际影响→A股农业与食品链情绪",
+   "impact": 4,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+   "ts": "Wed, 23 Dec 2026 17:54:37 GMT"
+  }
+ ]
+}
