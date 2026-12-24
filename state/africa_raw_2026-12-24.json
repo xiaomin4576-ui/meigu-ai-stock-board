@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-24",
- "fetched_at": "2026-12-24T15:54+08:00",
+ "fetched_at": "2026-12-24T18:41+08:00",
  "meta": {
   "counts": {
    "TechCabal": 10,
@@ -8,24 +8,74 @@
    "Disrupt Africa": 10,
    "Techpoint Africa": 0,
    "IT News Africa": 0,
-   "TechAfrica News": 0,
+   "TechAfrica News": 12,
    "Condia": 25,
    "ITWeb Africa": 25,
    "Club of Mozambique": 0,
    "Zimbabwe Situation": 0,
    "African Business": 1,
-   "非洲科技·聚合": 11,
-   "中非科技·聚合": 12
+   "非洲科技·聚合": 10,
+   "中非科技·聚合": 13
   },
   "total": 60,
-  "ai_flagged": 17,
-  "aiinfra_flagged": 1,
+  "ai_flagged": 19,
+  "aiinfra_flagged": 0,
   "countries": 6
  },
  "items": [
   {
+   "title": "Africans turn to stablecoins to cut cross-border payment costs",
+   "brief": "High remittance costs are creating opportunities for stablecoin wallets and local-currency digital payment networks across African markets.",
+   "source": "ITWeb Africa",
+   "url": "https://www.itweb.co.za/article/africans-turn-to-stablecoins-to-cut-cross-border-payment-costs/RgeVDvPR6o5MKJN3",
+   "date": "Thu, 24 Dec 2026 12:31:00 +0200",
+   "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "TechCabal’s 2026 story: The people we met and things we built",
+   "brief": "On September 2, I was on a bus in South Africa with other journalists, admiring the Johannesburg skyline. Sitting near the back, I could hear talk about Uber and Bolt. I took it for idle chatter about two popular ride-ha",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/24/techcabals-2026-story-the-people-we-met-and-things-we-built/",
+   "date": "Thu, 24 Dec 2026 09:54:34 +0000",
+   "country": "🇿🇦 南非",
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Death by a thousand rules",
+   "brief": "The era of \"move first, get licensed later\" in African tech is over. In 2026, regulators across Nigeria, Kenya, and South Africa rolled out a wave of narrow but binding rules—from strict stablecoin capital and reserve ra",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/24/2026-regulators-african-tech-fine-print/",
+   "date": "Thu, 24 Dec 2026 09:21:47 +0000",
+   "country": "🇿🇦 南非",
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Smarter Detty December: How technology can help you navigate the festive season",
+   "brief": "As the festive season brings more traffic, rising accommodation costs and a packed events calendar, digital platforms can help residents and visitors get around Lagos and plan their December.",
+   "source": "Condia",
+   "url": "https://thecondia.com/smarter-detty-december/",
+   "date": "Thu, 24 Dec 2026 09:19:46 +0000",
+   "country": "🇳🇬 尼日利亚",
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Tech CEO exits could wipe nearly $1tn off 10 giants",
+   "brief": "Apple, Anthropic and Alphabet could lose $495 billion in market value if their CEOs leave suddenly, based on iGaming company Digitain’s projections.",
+   "source": "ITWeb Africa",
+   "url": "https://www.itweb.co.za/article/tech-ceo-exits-could-wipe-nearly-1tn-off-10-giants/lwrKx73YpJVqmg1o",
+   "date": "Thu, 24 Dec 2026 10:29:00 +0200",
+   "country": null,
+   "is_ai": true,
+   "is_aiinfra": false
+  },
+  {
    "title": "10 South African fintechs to watch in 2027",
-   "brief": "Here are some of the fintechs we are keeping our eyes on in 2027 to mend the fault lines in South Africa’s payments ecosystem:",
+   "brief": "From buy-now-pay-later and cross-border payments to digital lending and taxi payments, these 10 South African fintechs are tackling gaps in the country's financial system as they look towards 2027.",
    "source": "TechCabal",
    "url": "https://techcabal.com/2026/12/24/south-african-fintechs-to-watch-2027/",
    "date": "Thu, 24 Dec 2026 06:00:00 +0000",
@@ -164,6 +214,16 @@
    "is_aiinfra": false
   },
   {
+   "title": "The State of Tech in Africa 2026: The Year the Industry Decided",
+   "brief": "For more than a decade, the African digital story had one dominant verb: connect. Build the towers, lay the cables, extend the signal. By 2026, much of that work was in place. Mobile broadband now covers 92% of Africa's ",
+   "source": "TechAfrica News",
+   "url": "https://techafricanews.com/2026/12/22/the-state-of-tech-in-africa-2026-the-year-the-industry-decided/",
+   "date": "Tue, 22 Dec 2026 12:03:47 +0000",
+   "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
    "title": "The tech stories we wished we wrote in 2026",
    "brief": "For this year’s Jealousy List, we asked our reporters, writers and editors to share the pieces they wish they had written, produced or been part of making.",
    "source": "TechCabal",
@@ -214,12 +274,32 @@
    "is_aiinfra": false
   },
   {
+   "title": "Kenya’s David Kemei Elected Chair of East African Community Competition Authority",
+   "brief": "David Kemei, Director-General of the Competition Authority of Kenya (CAK) , has been elected Chairperson of the East African Community Competition Authority (EACCA) , taking on the ......",
+   "source": "TechAfrica News",
+   "url": "https://techafricanews.com/2026/12/22/kenyas-david-kemei-elected-chair-east-african-community-competition-authority/",
+   "date": "Tue, 22 Dec 2026 09:14:10 +0000",
+   "country": "🇰🇪 肯尼亚",
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
    "title": "Before you switch off, submit your Wired4Women Awards nomination",
    "brief": "Take five minutes before the holidays and help us celebrate SA's outstanding women in tech.",
    "source": "ITWeb Africa",
    "url": "https://www.itweb.co.za/article/before-you-switch-off-submit-your-wired4women-awards-nomination/j5alrvQAklnvpYQk",
    "date": "Tue, 22 Dec 2026 10:48:53 +0200",
    "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "EBRD Mobilises €50 Million for Digital Infrastructure in Senegal and Kenya",
+   "brief": "The European Bank for Reconstruction and Development (EBRD)  has completed its first loan syndication in sub-Saharan Africa, mobilising €50 million from private investors to support ......",
+   "source": "TechAfrica News",
+   "url": "https://techafricanews.com/2026/12/22/ebrd-mobilises-50-million-digital-infrastructure-senegal-kenya/",
+   "date": "Tue, 22 Dec 2026 08:45:31 +0000",
+   "country": "🇰🇪 肯尼亚",
    "is_ai": false,
    "is_aiinfra": false
   },
@@ -244,6 +324,16 @@
    "is_aiinfra": false
   },
   {
+   "title": "Nigeria Moves to Digitise National Heritage for AI Development",
+   "brief": "The National Information Technology Development Agency (NITDA)  and the National Library of Nigeria  have agreed to strengthen their collaboration on digitising the country’s national heritage, ......",
+   "source": "TechAfrica News",
+   "url": "https://techafricanews.com/2026/12/22/nigeria-national-library-digitise-heritage-ai-development/",
+   "date": "Tue, 22 Dec 2026 08:19:00 +0000",
+   "country": "🇳🇬 尼日利亚",
+   "is_ai": true,
+   "is_aiinfra": false
+  },
+  {
    "title": "Why Nigerian receiving banks are blind to active scams today",
    "brief": "While Nigerian fintechs can spot social engineering fraud in real-time, only receiving banks have the legal authority to freeze funds. This structural disconnect leaves institutions vulnerable and demands a shared interb",
    "source": "TechCabal",
@@ -251,6 +341,56 @@
    "date": "Tue, 22 Dec 2026 08:00:00 +0000",
    "country": "🇳🇬 尼日利亚",
    "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "NITDA Trains 5,000 Women Across Five Nigerian States in Digital Skills",
+   "brief": "The National Information Technology Development Agency (NITDA)  has trained 5,000 women across five Nigerian states through its SheCan Digital Initiative, as part of efforts to ......",
+   "source": "TechAfrica News",
+   "url": "https://techafricanews.com/2026/12/22/nitda-trains-5000-women-digital-skills-five-nigerian-states/",
+   "date": "Tue, 22 Dec 2026 07:48:06 +0000",
+   "country": "🇳🇬 尼日利亚",
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "KCB Group Completes Minority Stake Acquisition in Pesapal",
+   "brief": "KCB Group Plc  has completed the acquisition of a minority stake in Pesapal Limited , following receipt of all required regulatory approvals and fulfilment of the ......",
+   "source": "TechAfrica News",
+   "url": "https://techafricanews.com/2026/12/22/kcb-group-completes-minority-stake-acquisition-pesapal/",
+   "date": "Tue, 22 Dec 2026 07:35:07 +0000",
+   "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "NCC Approves Airtel and MTN Nigeria Spectrum Acquisition Deals",
+   "brief": "The Nigerian Communications Commission (NCC)  has granted provisional approvals for two spectrum transactions involving Airtel Nigeria  and MTN Nigeria , as it moves to get underused ......",
+   "source": "TechAfrica News",
+   "url": "https://techafricanews.com/2026/12/22/ncc-approves-airtel-mtn-nigeria-spectrum-acquisition-deals/",
+   "date": "Tue, 22 Dec 2026 07:23:49 +0000",
+   "country": "🇳🇬 尼日利亚",
+   "is_ai": true,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Huawei Doesn’t Have To Beat Nvidia To Take Its Customers",
+   "brief": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQVG5FQjdCVVUtV1REMThXVk5MVmRZNHBERHQwTjB0Z0hoX3lyeTZ4cXQweHVmdVY0RWpRMXA3VmtKYk5fQUt1NWQzMUVvWENyNnl3ZEU4ck9mQzRBVWd4VmlvVHNkeExENGp1Wmx5Z241TnNGVTlsd0QtXzVIaD",
+   "source": "Yahoo Finance·聚合",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVG5FQjdCVVUtV1REMThXVk5MVmRZNHBERHQwTjB0Z0hoX3lyeTZ4cXQweHVmdVY0RWpRMXA3VmtKYk5fQUt1NWQzMUVvWENyNnl3ZEU4ck9mQzRBVWd4VmlvVHNkeExENGp1Wmx5Z241TnNGVTlsd0QtXzVIaDBZa2U3cVFTRDJEb3VzQnNsSFRicXl3?oc=5",
+   "date": "Tue, 22 Dec 2026 03:50:00 GMT",
+   "country": null,
+   "is_ai": true,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Ericsson Expands Cloud and AI Infrastructure Business Amid Rising Datacenter Demand",
+   "brief": "With datacenter demand increasing due to booming uptake of AI, Ericsson  is expanding its Cloud and AI Infrastructure Solutions business. The company builds on more ......",
+   "source": "TechAfrica News",
+   "url": "https://techafricanews.com/2026/12/21/ericsson-expands-cloud-ai-infrastructure-business/",
+   "date": "Mon, 21 Dec 2026 16:42:51 +0000",
+   "country": null,
+   "is_ai": true,
    "is_aiinfra": false
   },
   {
@@ -284,23 +424,13 @@
    "is_aiinfra": false
   },
   {
-   "title": "The investments that delivered the highest returns in 2026",
-   "brief": "The results show how far investment choices separated Nigerian savers this year. Local shares generated substantial gains, while gold and cryptocurrencies lost value. Holding dollars offered no automatic protection eithe",
-   "source": "TechCabal",
-   "url": "https://techcabal.com/2026/12/21/highest-investment-returns-2026/",
-   "date": "Mon, 21 Dec 2026 14:43:30 +0000",
-   "country": "🇳🇬 尼日利亚",
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Omni acquires Nigerian startup Pika Insights to unlock data from informal retailers",
-   "brief": "Omni has acquired Pika Insights, a Lagos-based startup that digitises sales data from informal retailers, for an undisclosed amount.",
-   "source": "TechCabal",
-   "url": "https://techcabal.com/2026/12/21/omni-acquires-lagos-based-pika-insights/",
-   "date": "Mon, 21 Dec 2026 14:24:51 +0000",
-   "country": "🇳🇬 尼日利亚",
-   "is_ai": false,
+   "title": "Kenya’s Central Bank Puts Limits on AI-Only Customer and Merchant Onboarding",
+   "brief": "Deepfake and selfie fraud is rising in several African markets, and regulators are looking harder at fully automated onboarding. The Central Bank of Kenya has ......",
+   "source": "TechAfrica News",
+   "url": "https://techafricanews.com/2026/12/21/kenyas-central-bank-puts-limits-on-ai-only-customer-and-merchant-onboarding/",
+   "date": "Mon, 21 Dec 2026 14:37:58 +0000",
+   "country": "🇰🇪 肯尼亚",
+   "is_ai": true,
    "is_aiinfra": false
   },
   {
@@ -344,32 +474,32 @@
    "is_aiinfra": false
   },
   {
-   "title": "Malatsi puts forward four names for ICASA council",
-   "brief": "Communications minister Solly Malatsi recommends four candidates to fill vacancies on the ICASA council, subject to National Assembly approval.",
-   "source": "ITWeb Africa",
-   "url": "https://www.itweb.co.za/article/malatsi-puts-forward-four-names-for-icasa-council/PmxVE7KExX8qQY85",
-   "date": "Mon, 21 Dec 2026 12:20:40 +0200",
+   "title": "Mastercard Showcases Six AI Startups at Inaugural UAE Lighthouse Demo Day",
+   "brief": "Six startups from the inaugural Mastercard Lighthouse  UAE cohort pitched their solutions to banks, investors and other industry leaders at Demo Day, held at the ......",
+   "source": "TechAfrica News",
+   "url": "https://techafricanews.com/2026/12/21/mastercard-six-ai-startups-uae-lighthouse-demo-day/",
+   "date": "Mon, 21 Dec 2026 13:46:18 +0000",
+   "country": null,
+   "is_ai": true,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Omantel Partners with Oman’s Telecom Regulator to Expand Digital Skills Training",
+   "brief": "Omantel,  through its Tamkeen platform, has signed a memorandum of cooperation with Oman’s Communications and Information Technology Regulatory Authority  to develop national digital skills, expand ......",
+   "source": "TechAfrica News",
+   "url": "https://techafricanews.com/2026/12/21/omantel-oman-telecom-regulator-digital-skills-training/",
+   "date": "Mon, 21 Dec 2026 12:48:11 +0000",
    "country": null,
    "is_ai": false,
    "is_aiinfra": false
   },
   {
-   "title": "Pepkor strengthens board with Mteto Nyati appointment",
-   "brief": "The former Altron and MTN SA executive is set to become Pepkor's next board chairperson.",
-   "source": "ITWeb Africa",
-   "url": "https://www.itweb.co.za/article/pepkor-strengthens-board-with-mteto-nyati-appointment/WnxpEv4YnDr7V8XL",
-   "date": "Mon, 21 Dec 2026 11:35:00 +0200",
-   "country": null,
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Tencent slide leaves Naspers, Prosus trailing JSE tech in 2026",
-   "brief": "Naspers and Prosus are down about 40% as Tencent slides, while Altron and Karooooo lead JSE tech winners this year.",
-   "source": "ITWeb Africa",
-   "url": "https://www.itweb.co.za/article/tencent-slide-leaves-naspers-prosus-trailing-jse-tech-in-2026/LPp6V7rBp4y7DKQz",
-   "date": "Mon, 21 Dec 2026 11:26:32 +0200",
-   "country": null,
+   "title": "Yas Tanzania Releases First Sustainability Report, Highlights 2025 Impact",
+   "brief": "Yas Tanzania  has launched its first Sustainability Report, showing how its networks, digital financial services and community investments created economic and social value across Tanzania ......",
+   "source": "TechAfrica News",
+   "url": "https://techafricanews.com/2026/12/21/yas-tanzania-first-sustainability-report-2025-impact/",
+   "date": "Mon, 21 Dec 2026 12:42:49 +0000",
+   "country": "🇹🇿 坦桑尼亚",
    "is_ai": false,
    "is_aiinfra": false
   },
@@ -492,136 +622,6 @@
    "country": "🇳🇬 尼日利亚",
    "is_ai": false,
    "is_aiinfra": false
-  },
-  {
-   "title": "At Moonshot, Paystack tests a wallet for employees spending company money",
-   "brief": "At Moonshot, Paystack tested a wallet for employees who spend money on behalf of the businesses they work for.",
-   "source": "Moonshot·TechCabal",
-   "url": "https://techcabal.com/2026/12/18/moonshot-startup-stage/",
-   "date": "Fri, 18 Dec 2026 09:15:34 +0000",
-   "country": null,
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Nigeria, Ghana named in Block’s $964m Cash App fraud case with the US Department of Justice",
-   "brief": "Prosecutors cited Bella Shmurda's 'Cash App' video in the case against Block, where executives saw the song as a sign of real fraud on the app.",
-   "source": "Condia",
-   "url": "https://thecondia.com/nigeria-ghana-964m-cash-app-fraud/",
-   "date": "Fri, 18 Dec 2026 08:02:12 +0000",
-   "country": "🇳🇬 尼日利亚",
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Huawei to capitalize on Nvidia's China troubles with ambitious AI chip push",
-   "brief": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9Qa29EdFRGa1h6Q3pKMndyZFlQaHZob0laTmx5S3JLZVU5dm84eTkwLUxxeS1Sa29XM0xJT0dQcnZleUZ6dkltb0NsUXF0UElmamxrNXJzX0NqU0V4T3dmUlpDTFJNWW1PVkQ2Uw?oc=5\" target=\"_blank\">H",
-   "source": "The Jerusalem Post·聚合",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Qa29EdFRGa1h6Q3pKMndyZFlQaHZob0laTmx5S3JLZVU5dm84eTkwLUxxeS1Sa29XM0xJT0dQcnZleUZ6dkltb0NsUXF0UElmamxrNXJzX0NqU0V4T3dmUlpDTFJNWW1PVkQ2Uw?oc=5",
-   "date": "Fri, 18 Dec 2026 07:44:32 GMT",
-   "country": null,
-   "is_ai": true,
-   "is_aiinfra": false
-  },
-  {
-   "title": "EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
-   "brief": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOTWN3cXYxRFlmMnFaQ3JQRWRqYldjbEZJdjdGUi1pOGpxai1qMmQ2Mngya3JVbG4wY25JVnl5ZFlxYkRvRjVJeWtJSW96MGktX1RFRUhSbkdoLXR6TW9TOENiMXlnWHlONUVYZXFwQUhTWl9HZXBibEZhbm1ZM1",
-   "source": "Reuters·聚合",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTWN3cXYxRFlmMnFaQ3JQRWRqYldjbEZJdjdGUi1pOGpxai1qMmQ2Mngya3JVbG4wY25JVnl5ZFlxYkRvRjVJeWtJSW96MGktX1RFRUhSbkdoLXR6TW9TOENiMXlnWHlONUVYZXFwQUhTWl9HZXBibEZhbm1ZM1dCdF82VC1GQVdMUGdUQ3NNRkhOb3lHNlplZjRfRmlkbk1td0tNUlBwUkdjTzBfb1V3bE5BQmVSSkI3S2hGSHQ5VQ?oc=5",
-   "date": "Fri, 18 Dec 2026 05:34:00 GMT",
-   "country": null,
-   "is_ai": true,
-   "is_aiinfra": false
-  },
-  {
-   "title": "At Moonshot, MTN CEO says home fibre could become 30% of revenue",
-   "brief": "Home fibre could one day bring in 30% of MTN Nigeria's revenue, the company's CEO, Karl Toriola, said at Moonshot.",
-   "source": "Moonshot·TechCabal",
-   "url": "https://techcabal.com/2026/12/17/moonshot-future-of-commerce-stage/",
-   "date": "Thu, 17 Dec 2026 14:46:01 +0000",
-   "country": "🇳🇬 尼日利亚",
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Workiva Expands the Role of Agentic AI in Regulatory Work",
-   "brief": "Workiva Inc. (NYSE: WK), the enterprise platform for high-stakes financial and regulatory work, today announced new agentic AI capabilities that help customers accelerate high-stakes financial and regulatory work with ou",
-   "source": "ITWeb Africa",
-   "url": "https://www.itweb.co.za/article/workiva-expands-the-role-of-agentic-ai-in-regulatory-work/raYAyMorLzD7J38N",
-   "date": "Thu, 17 Dec 2026 16:00:00 +0200",
-   "country": null,
-   "is_ai": true,
-   "is_aiinfra": false
-  },
-  {
-   "title": "MTN and IHS extend $6.2 billion takeover deadline for a second time",
-   "brief": "MTN and IHS have extended the deadline for their $6.2 billion tower deal to January 15, 2027. The companies did not say why, but MTN said last week that only ECOWAS competition approval remained.",
-   "source": "Condia",
-   "url": "https://thecondia.com/mtn-ihs-extend-takeover-deadline-second-time/",
-   "date": "Thu, 17 Dec 2026 13:08:48 +0000",
-   "country": null,
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Fiorano AI Shield to Provide On-Premise Threat Protection across Agents, Applications and APIs",
-   "brief": "Fiorano Software (www.fiorano.com), a global software company, announced Fiorano AI Shield, an on-premise AI cybersecurity threat protection product that can sit beside API gateways, AI agents and applications.",
-   "source": "ITWeb Africa",
-   "url": "https://www.itweb.co.za/article/fiorano-ai-shield-to-provide-on-premise-threat-protection-across-agents-applications-and-apis/o1Jr5MxPBjaMKdWL",
-   "date": "Thu, 17 Dec 2026 15:00:00 +0200",
-   "country": null,
-   "is_ai": true,
-   "is_aiinfra": false
-  },
-  {
-   "title": "2027 elections: What Nigeria’s investors and tech founders want from the next administration",
-   "brief": "From startup labels and licencing delays to pension money and public contracts, founders say the next administration should make promises measurable and show its work.",
-   "source": "Condia",
-   "url": "https://thecondia.com/nigeria-2027-elections-founders-demand-startup-act-delivery/",
-   "date": "Thu, 17 Dec 2026 12:49:33 +0000",
-   "country": "🇳🇬 尼日利亚",
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "At Moonshot, founders ask who owns Africa’s creative work",
-   "brief": "Dye Lab, the fashion brand known for its dyed agbadas, has sold more than 100,000 pieces to customers in 47 countries since it started in 2020, its founder, Rukky Ladoja, said at Moonshot by TechCabal in Lagos on October",
-   "source": "Moonshot·TechCabal",
-   "url": "https://techcabal.com/2026/12/17/moonshot-creative-economy-stage/",
-   "date": "Thu, 17 Dec 2026 10:47:51 +0000",
-   "country": "🇳🇬 尼日利亚",
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "EBRD invests in Egyptian fintech Axis",
-   "brief": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1MMDNtM2Z5cUtIZ0JOMFNiX1BDMzBDelk0aDlqbkQydDFZWUhBYWs2ZDR5UzE2YTJrbDNXMW4wQUpFOHQ2UUZkcmFnSzFFU0JGNU1Va2hxUDc0M0R1UTd3SXhWd3o5c3VtczlnRXh3Wi0wdXgyS2dWc005UzZuSG",
-   "source": "Africa Private Equity News·聚合",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MMDNtM2Z5cUtIZ0JOMFNiX1BDMzBDelk0aDlqbkQydDFZWUhBYWs2ZDR5UzE2YTJrbDNXMW4wQUpFOHQ2UUZkcmFnSzFFU0JGNU1Va2hxUDc0M0R1UTd3SXhWd3o5c3VtczlnRXh3Wi0wdXgyS2dWc005UzZuSGc?oc=5",
-   "date": "Thu, 17 Dec 2026 09:48:26 GMT",
-   "country": "🇪🇬 埃及",
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Inside Interswitch’s ₦43.9bn profit: A 47% tax and a looming ₦24bn bond",
-   "brief": "Interswitch’s latest annual report shows revenue up 35% to ₦186.2bn and pre-tax profit nearly doubling to ₦43.9bn.",
-   "source": "Condia",
-   "url": "https://thecondia.com/interswitch-profit-hits-43-9bn-tax-bond/",
-   "date": "Thu, 17 Dec 2026 06:17:35 +0000",
-   "country": null,
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Huawei IP chief expects rapid growth in its AI data center patents",
-   "brief": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOY2FYUlh2STk0MUNOSVp6WUNxVC1EVlBJRG02ZU9iLTAzaHZabHU2OVctcWxpYU45SFJ4cmN2dExJbXE5cUN5d0xVZEZqS21nMmtNMGFhV2puQlRoRHZRaWdwVFphWGxEVjJaLUEzV0dwMXZNV0xBMjFkMEhiUz",
-   "source": "Nikkei Asia·聚合",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY2FYUlh2STk0MUNOSVp6WUNxVC1EVlBJRG02ZU9iLTAzaHZabHU2OVctcWxpYU45SFJ4cmN2dExJbXE5cUN5d0xVZEZqS21nMmtNMGFhV2puQlRoRHZRaWdwVFphWGxEVjJaLUEzV0dwMXZNV0xBMjFkMEhiUzVKSHF1RVg2eDNUcndjTFRld3RtaUtkSTVKQklpYXhVUnN2clh3OGUwVllLUkJBMzJjZWZmVVhLdw?oc=5",
-   "date": "Thu, 17 Dec 2026 05:22:00 GMT",
-   "country": null,
-   "is_ai": true,
-   "is_aiinfra": true
   }
  ]
 }
