@@ -1,10 +1,10 @@
 {
  "asof": "2026-12-27",
  "generated_by": "deepseek-chat",
- "generated_at": "2026-12-27T02:22+08:00",
+ "generated_at": "2026-12-27T13:34+08:00",
  "guard": {
   "url_dups_dropped": 0,
-  "cross_day_suppressed": 30,
+  "cross_day_suppressed": 22,
   "cluster_label": "",
   "cluster_dropped": [],
   "backfilled": 0
@@ -12,39 +12,49 @@
  "items": [
   {
    "cat": "geo",
-   "title": "胡塞导弹被拦截，碎片致利雅得两女性死亡",
-   "brief": "沙特防空拦截胡塞导弹，碎片落入利雅得致两名女性死亡，红海—海湾安全风险再度升温。",
-   "chain": "胡塞袭沙特→中东风险溢价抬升→美股能源与防务板块获支撑→A股油气服务、军工链情绪联动",
+   "title": "以军击杀真主党指挥官 黎以局势再紧",
+   "brief": "以色列军方称击杀一名真主党指挥官，真主党确认；黎以边境紧张升级，中东风险溢价抬头。",
+   "chain": "黎以冲突升级→美股风险偏好受压、能源与防务板块波动→A股算力链情绪偏谨慎，资金避险。",
+   "impact": 7,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
+   "ts": "2026-12-27T04:51:43+00:00"
+  },
+  {
+   "cat": "geo",
+   "title": "胡塞导弹被拦截 利雅得碎片致两死",
+   "brief": "胡塞武装向利雅得发射导弹被拦截，碎片致两名女性死亡；红海—海湾安全风险上升。",
+   "chain": "胡塞袭击沙特本土→中东地缘风险溢价上升→美股能源与防务波动、A股情绪承压。",
    "impact": 7,
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5",
-   "ts": "2026-12-26T15:40:59+00:00"
+   "ts": "2026-12-26T17:11:21+00:00"
   },
   {
    "cat": "geo",
-   "title": "伊拉克因民兵威胁全国安全部队最高戒备",
-   "brief": "卡塔布真主党发出威胁后，伊拉克全国安全部队进入最高戒备，美伊代理人摩擦风险上升。",
-   "chain": "伊拉克民兵威胁→美伊冲突尾部风险上升→美股风险偏好承压→A股军工、能源安全链受关注",
+   "title": "美舰现身古巴近海 打击担忧升温",
+   "brief": "美国海军军舰出现在古巴近海，外界对美方可能采取军事行动的担忧升温。",
+   "chain": "美古紧张→拉美地缘风险、避险情绪升温→美股风险偏好受压→A股算力链情绪偏谨慎。",
    "impact": 6,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5",
-   "ts": "2026-12-26T15:21:16+00:00"
-  },
-  {
-   "cat": "geo",
-   "title": "美舰现身古巴近海，打击担忧升温",
-   "brief": "美国海军军舰出现在古巴附近海域，外界对美方可能采取军事行动的担忧加剧。",
-   "chain": "美古紧张→拉美地缘风险升温→美股避险情绪抬头→A股军工与资源安全链情绪传导",
-   "impact": 5,
    "source": "CNBC World",
    "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
-   "ts": "Sat, 26 Dec 2026 17:15:53 GMT"
+   "ts": "Sat, 26 Dec 2026 21:04:40 GMT"
   },
   {
    "cat": "geo",
-   "title": "缅甸军政府领导人将访华，和平会议前",
-   "brief": "缅甸军方支持的领导人将在和平会议前访问中国，地区博弈与斡旋格局受关注。",
-   "chain": "缅甸领导人访华→东南亚地缘格局调整→美股影响有限→A股一带一路、边境贸易链关注",
+   "title": "韩国启动核潜艇建造 寻求美国核燃料",
+   "brief": "韩国将启动核动力潜艇建造并寻求美国提供核燃料，东北亚军备与美韩同盟议题升温。",
+   "chain": "东北亚军备升级→美股防务与核能板块受益→A股军工/核能链情绪联动。",
+   "impact": 5,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTHp0ektwNUlOOVVLSlNXYkd0NEVSR1E2VkRNMURHdEwwX0prNnFHbGxGWlh3Zk9IVXlQRU9wUGdJUzkzVEpnVndHQXRadkFHWHRDZlNuRnk5Z0pOR2k1S2d3Qzg3bHJtM3NOWDZsMnlPRE1pQjlydlhZUTlzTTNEZjAtQXFFdTFEbGk0bDNHQ1p6Qk82OE9ZZDdkSS1hY1pudUZ0REdFZGhmOXVaeENKaWZpaENaNjFBenlQVVFQVjl4Qm8?oc=5",
+   "ts": "2026-12-26T04:22:00+00:00"
+  },
+  {
+   "cat": "geo",
+   "title": "缅甸军政府领导人将访华 和平会议前",
+   "brief": "缅甸军政府支持的领导人将在和平会议前访问中国，地区外交与缅甸局势受关注。",
+   "chain": "缅甸局势与中缅关系→东南亚地缘风险边际变化→对美股影响有限，A股相关资源链关注。",
    "impact": 4,
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNEI0VHI1VEJ1YzBoRXJYdDVyUTQ3MXh5NTVyQ2tTM1FjdmtXdHFUSU94V2N5bkdGeUhxX082VEh3NFp0YzdjUEl0WGRsMVdIMkkyN3d5bkF1WTFUcWJkQXJRSVc0RnFtaEpaY0RaVTVKV0xHcmI5c0RuY3FnOGktX193S0Vad044Y2tiem9MSV9Oc3A5WU9RbnNfZ1hjanhmOG1BTU45bFdtRXd0MXZrSTFHakg?oc=5",
@@ -52,29 +62,29 @@
   },
   {
    "cat": "geo",
-   "title": "苏丹政府军与RSF在埃塞边境激战",
+   "title": "苏丹军方与RSF在埃塞边境激战",
    "brief": "苏丹军方与快速支援部队在靠近埃塞俄比亚边境地区交战，东非之角安全形势恶化。",
-   "chain": "苏丹战事外溢→东非安全风险上升→对莫桑比克经营间接影响有限，需关注区域物流与保险成本",
+   "chain": "苏丹冲突外溢→东非地缘风险上升→对莫桑比克油气经营影响间接，需关注区域安全溢价。",
    "impact": 4,
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5",
    "ts": "2026-12-25T21:20:09+00:00"
   },
   {
-   "cat": "geo",
-   "title": "孟加拉前总理哈西娜拟回国，面临死刑判决",
-   "brief": "被罢免的孟加拉前总理哈西娜计划回国，尽管已遭死刑判决，政局不确定性上升。",
-   "chain": "孟加拉政局动荡→南亚风险溢价上升→美股影响有限→A股纺织、南亚产能链关注",
-   "impact": 3,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS0pCdVdtM1hrTW1rdVpaeFczSjZQSTZVclBvbGMzVnpRZ1JjZzdhcldKMGZaS1cxblI4aDdZWVAxODhZbmJoUWFNTUZjNHlZRF9POUNoTTZ3T2hYdlRRRDF3N0pTOEtEMTgtTHNWZHBTeWpiSFFOVXp3clFIdzJjbEhkS2lfZWVZaGtDc2NpOXZoRl9zdjBGeUhiR2diM2ZsX1A3UlNpa2hjR0Y1elNNNXJfUU5BNndiM2d3R1pJX1pmaG4yU1FNSVFpRQ?oc=5",
-   "ts": "2026-12-25T14:45:09+00:00"
+   "cat": "oil",
+   "title": "美资参与伊拉克1200万桶/日油田重启",
+   "brief": "报道称美国石油资本参与伊拉克巨型油田重启，目标产能达1200万桶/日量级。",
+   "chain": "伊拉克产能重启→中期原油供给增加、Brent承压→莫桑比克油气项目需关注油价中枢下移风险。",
+   "impact": 6,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Energy/Crude-Oil/Inside-The-US-Oil-Play-Unlocking-Iraqs-12-Million-Bpd-Megafield-Reset.html",
+   "ts": "Sat, 26 Dec 2026 18:00:00 -0600"
   },
   {
    "cat": "oil",
    "title": "尼日利亚能否兼做石油强国与清洁能源领袖",
-   "brief": "分析尼日利亚在扩大油气产能与推进清洁能源转型之间的路径与挑战。",
-   "chain": "尼日利亚增产潜力→中期西非原油供应预期→对莫桑比克油气经营属竞争性供给信号，需跟踪非洲产油国政策",
+   "brief": "分析尼日利亚在扩大油气产量与推进清洁能源之间的路径选择与投资挑战。",
+   "chain": "尼日利亚增产潜力→中期非洲原油供给格局变化→对莫桑比克油气竞争与区域投资环境有参考意义。",
    "impact": 4,
    "source": "OilPrice",
    "url": "https://oilprice.com/Energy/Energy-General/Can-Nigeria-Become-an-Oil-Powerhouse-and-a-Clean-Energy-Leader.html",
@@ -82,19 +92,49 @@
   },
   {
    "cat": "gas",
-   "title": "可能卡住清洁能源热潮的七种大宗商品",
-   "brief": "梳理清洁能源扩张中可能形成瓶颈的七类关键大宗商品，涉及供应链约束。",
-   "chain": "关键商品瓶颈→能源转型成本与节奏→间接影响LNG与天然气投资周期→莫桑比克项目设备与材料成本需关注",
+   "title": "全球核能复兴的隐性成本",
+   "brief": "分析全球核能复兴背后的建设周期、成本与供应链隐性代价，影响能源转型节奏。",
+   "chain": "核能扩张节奏→中期LNG需求增速预期边际变化→莫桑比克LNG项目需关注替代能源竞争。",
    "impact": 4,
    "source": "OilPrice",
-   "url": "https://oilprice.com/Metals/Commodities/7-Commodities-That-Could-Choke-the-Clean-Energy-Boom.html",
-   "ts": "Sat, 26 Dec 2026 10:00:00 -0600"
+   "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html",
+   "ts": "Sat, 26 Dec 2026 14:00:00 -0600"
   },
   {
    "cat": "tech",
-   "title": "科技CEO面试建议：要能讲清如何发现AI错误",
-   "brief": "一位科技公司CEO建议求职者准备说明自己如何识别并纠正AI输出中的错误。",
-   "chain": "企业AI落地强调纠错能力→美股软件与AI应用公司治理关注→A股AI应用与数据治理链情绪",
+   "title": "加拿大Rogers遭网络事件 部分用户受影响",
+   "brief": "Rogers称网络事件影响部分互联网与电视客户，且有数据被访问，通信基础设施安全受关注。",
+   "chain": "电信运营商网络安全事件→美股通信板块情绪扰动→A股网络安全与算力基础设施链关注。",
+   "impact": 4,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaVpQLTc1TWdycWdoWmRhZm9rSVBvYTFaU2hrS1VwRkdUSUZnSnI0UU1vV2ZiS1hXTU54YWJGZFVuTUNlaWlEdXVYSjJ6bXpYUGVVNHM3dUxiVnZsU3o2aGpmZ3VYVzliQ002Z0o1SHNWQ3pwdmcwZENaMU1kaWM1N0lYZE9iTDZqM0xZc1BoX1BVdWx5Nm1fcHdkRUhnRmxPOUdZUG4td1AzS29pemFNQWFoTklpamllQURFMl9nSVBvM0NJSUUtT014Ukg?oc=5",
+   "ts": "2026-12-26T18:10:03+00:00"
+  },
+  {
+   "cat": "tech",
+   "title": "Coinbase称黑客利用漏洞盗取公司资金",
+   "brief": "Coinbase表示黑客利用漏洞窃取公司现金，加密平台安全与内控风险再受审视。",
+   "chain": "加密平台安全事件→美股加密相关标的情绪承压→A股区块链/安全链情绪偏谨慎。",
+   "impact": 4,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZG5RcHp2MGN4WWRwUFVHenktWHhSUndiNVlOX3ptZzBHSnhsRENqcEJ3czY5Y0V6MnhrX0dFdEd0dldna0JneDNMdkZLb0JXM08xaWpYZVdBaEpiS1dmSWk1dnctVU5tcU9iRS1WNlB6czV5ZThSLWpPNmVHeldNS1JRVnB5WG9YbGw4Z2djeWhYQjEycUlXdUtHZDl2cHpXUE9CbkxyUUpKdVo2Q2c?oc=5",
+   "ts": "2026-12-26T23:24:42+00:00"
+  },
+  {
+   "cat": "tech",
+   "title": "智利法院延长英美资源铜矿停产",
+   "brief": "智利法院下令延长英美资源旗下铜矿停产，铜供应扰动与矿企运营风险上升。",
+   "chain": "铜矿停产→铜价供给扰动→美股矿业股波动→A股铜产业链与算力硬件成本端关注。",
+   "impact": 5,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUTI1SXNLX1cya2lMVWJBSHdPX08tMlRwakZnLXVIcXdsWGFyb243bkZ0Q1dfV3lLUUNFWXNadEdOZlZPaGVNWlVPRGFGY2RsTk5uczNtbFoxeWE5M1dMNWNxU19IM2tNcVFGOWlkcnN2dENZSFhLUFFOaEo0eURNZkJxMnd3ODF4QkxBWDVfcmpha1ZEeVVrWEN1WllwUldhSTE3Z1Bjb0UtbV8tQ0t6RktxdWtUeTJQQ28yVA?oc=5",
+   "ts": "2026-12-27T00:39:37+00:00"
+  },
+  {
+   "cat": "ai",
+   "title": "科技CEO面试建议：讲清如何发现AI错误",
+   "brief": "一位科技公司CEO建议求职者准备说明自己如何识别并纠正AI错误，反映AI落地中的质量控制需求。",
+   "chain": "AI应用质量控制需求上升→美股企业软件与AI治理标的受关注→A股AI应用与算力链情绪联动。",
    "impact": 3,
    "source": "CNBC World",
    "url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
