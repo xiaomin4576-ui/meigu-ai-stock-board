@@ -1,10 +1,10 @@
 {
  "asof": "2026-12-29",
  "generated_by": "deepseek-chat",
- "generated_at": "2026-12-29T01:19+08:00",
+ "generated_at": "2026-12-29T05:32+08:00",
  "guard": {
   "url_dups_dropped": 0,
-  "cross_day_suppressed": 22,
+  "cross_day_suppressed": 17,
   "cluster_label": "",
   "cluster_dropped": [],
   "backfilled": 0
@@ -12,99 +12,99 @@
  "items": [
   {
    "cat": "geo",
-   "title": "特朗普宣布对古巴发动“精确打击”",
-   "brief": "美方对古巴哈瓦那港等目标实施精确打击，古巴官方媒体确认港口受损；联合国秘书长及中俄等多方谴责，呼吁立即停止军事行动。",
-   "chain": "美古冲突升级→美股风险偏好受压、避险资产走强→A股算力链短期情绪承压，关注军工与黄金对冲",
+   "title": "美军空袭古巴 特朗普称其构成直接威胁",
+   "brief": "美国对古巴发动空袭，特朗普称古巴对美国本土构成直接威胁，行动引发国际社会广泛反应。",
+   "chain": "美古军事冲突升级→美股风险偏好回落、避险资产走强→A股算力链短期承压，关注军工与黄金对冲",
    "impact": 9,
    "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-   "ts": "Mon, 28 Dec 2026 16:03:18 GMT"
-  },
-  {
-   "cat": "oil",
-   "title": "美对古巴动武，此前已实施近一年石油封锁",
-   "brief": "美国在近一年石油封锁基础上对古巴发动打击，古巴能源供应与港口物流进一步受扰，加勒比原油航运风险上升。",
-   "chain": "古巴石油封锁叠加军事打击→加勒比原油航运与区域供应风险溢价→对莫桑比克油气经营无直接冲击，但全球风险溢价抬升需关注",
-   "impact": 7,
-   "source": "OilPrice",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Trump-Attacks-Cuba-After-Nearly-a-Year-of-Oil-Blockade.html",
-   "ts": "Mon, 28 Dec 2026 04:31:00 -0600"
+   "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+   "ts": "Mon, 28 Dec 2026 18:11:48 GMT"
   },
   {
    "cat": "macro",
-   "title": "特朗普拟1月1日对加拿大汽车及零部件加征50%关税",
-   "brief": "特朗普在Truth Social宣布1月1日截止期限，因谈判缺乏进展，拟将加拿大车辆与汽车零部件关税上调至50%。",
-   "chain": "北美汽车关税升级→美股汽车与供应链盈利预期下修、通胀预期扰动→A股汽车零部件出口链承压",
+   "title": "古巴遇袭后投资者避险情绪骤升",
+   "brief": "美军空袭古巴后市场避险情绪明显升温，风险资产承压，资金转向避险资产。",
+   "chain": "地缘冲突推升避险情绪→美股高久期AI股估值分母承压、风险偏好下行→A股算力链情绪同步走弱",
    "impact": 8,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU3ZzNUluV0ZBOTg0S1d3d1hDWTMyLWFyN3NLTS11Q1FZbEFaOHI0bV9CZVJ5RlByYWlwYWtZcUlrRm9hVUVBOW5GNEpUUXhfcWk4NS1WM1VVUXlKWEhwajd3VG0wSGM0YWxXWWlXWUR4emVnRDFtQ3YwLUI1TnotV2toTGlYNVJxdGFwT2M4MEdrUTFEUkRmOG03WEd3bkxnakp6Xw?oc=5",
+   "ts": "2026-12-28T14:33:30+00:00"
+  },
+  {
+   "cat": "macro",
+   "title": "特朗普拟对加拿大汽车及零部件加征50%关税",
+   "brief": "特朗普宣布自1月1日起可能将加拿大汽车及零部件关税上调至50%，贸易摩擦再度升温。",
+   "chain": "北美汽车关税升级→美股汽车与供应链盈利预期下修→A股汽车零部件出口链承压",
+   "impact": 7,
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
    "ts": "2026-12-28T13:00:41+00:00"
   },
   {
    "cat": "macro",
-   "title": "2027开年美股牛市承压",
-   "brief": "路透报道2027年开局美股牛市面临压力，估值与政策不确定性上升，市场情绪转向谨慎。",
-   "chain": "美股牛市承压→高估值成长股风险偏好回落→A股算力链跟随情绪波动，关注防御与黄金配置",
-   "impact": 7,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzROOUlubE9NVTNCRWVGUms0MldxNU9qNVl6amc2QTJkMUYyVHVYdkd6MlROUW0xOXZYS0RXLVo4NWdYOHZmcF9SdFhUWS0tdm9BN21jNkRtV1pmMF9WZHBaS2hyX2JRaW5xOTZWdXRZd0RYemMwS2ZScGxQZjFLUVNnUnBCSzh2WnBzaUdkN21OWXpPLWFBVDhZXzFVYXJTMzhWNE1R?oc=5",
-   "ts": "2026-12-28T16:11:24+00:00"
+   "title": "美国商品贸易逆差创纪录 墨西哥湾原油出口下滑",
+   "brief": "美国商品贸易逆差升至纪录高位，墨西哥湾原油出口下滑是重要拖累因素。",
+   "chain": "贸易逆差扩大+原油出口走弱→美元与美债利率预期波动→A股出口链与能源链情绪受扰",
+   "impact": 6,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Goods-Trade-Deficit-Hits-Record-as-Gulf-Coast-Crude-Exports-Slump.html",
+   "ts": "Mon, 28 Dec 2026 13:30:00 -0600"
   },
   {
    "cat": "macro",
-   "title": "美元走强拖累卢比创一个月新低",
-   "brief": "美元走强令印度卢比跌至一个月低点，远期升水下滑，反映新兴市场货币承压与美元流动性偏紧。",
-   "chain": "美元走强→新兴市场货币与风险资产承压→A股外资流向与算力链估值分母受扰动",
+   "title": "美国楼市仍低迷 房价却持续上涨",
+   "brief": "房屋销售下滑、按揭需求走弱、按揭利率上升，但房价仍在上涨，楼市分化加剧。",
+   "chain": "按揭利率上行压制地产需求→美股地产与消费链盈利承压→A股地产链情绪偏弱",
    "impact": 5,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNemh3akRGSkUwdmFWZVhkQ3BCTGFJUEtpWDk2NFI3MDVETzFTV3dNU3lxdEhzWTBkLVQ2dGtxZEdmYTRwalBqeUJIQ0V3Zl85XzRQZFp3T0h3TmhQT2t2QndNOHU1Z2V1R3dxQmdmc2FVQ25XMS1BdE9KT0R4UXpQLXp1WGYyc3V2clVTb2VIRVNXNGo5bmUtcjNlc2J3cXM?oc=5",
-   "ts": "2026-12-28T10:06:34+00:00"
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
+   "ts": "2026-12-28T18:35:11+00:00"
   },
   {
    "cat": "geo",
-   "title": "海湾股市分化，投资者权衡美伊突破前景",
-   "brief": "海湾股市涨跌互现，市场关注美伊关系是否出现突破性进展，地区风险溢价与能源预期随之波动。",
-   "chain": "美伊关系预期变化→中东风险溢价与油价预期波动→美股能源与国防板块敏感，A股关注油气与军工链",
-   "impact": 6,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMXdHRV95RmRWTkM3VEg1SklybEdOeG1iazg0THhkejhveE9TMDZOcnpoVFUyemp6ZE91WUVhekhLUnAtTkFYYTBac3ZDdVhJUWZYWlJlSE5FalBGb0dybTNfQUtrUTlRaEh3Q0NYRGkxU3p6ZFBlMlRtTUQ5X0xxUmowdTdxQ2RXSm9yZ3VjbndHSXZYZ2lIdWZXR3JISGxsMjZGdTk3VE5hTXZL?oc=5",
-   "ts": "2026-12-28T13:38:29+00:00"
-  },
-  {
-   "cat": "geo",
-   "title": "伊朗原子能负责人称核活动“比以往更强”",
-   "brief": "伊朗原子能机构负责人表示伊朗核活动强于此前，伊核问题紧张态势延续，地区博弈升温。",
-   "chain": "伊核活动强化→中东地缘风险溢价上升→美股能源与国防受益预期，A股关注油气与军工链",
-   "impact": 6,
+   "title": "伊朗原子能机构称核活动比以往更强",
+   "brief": "伊朗原子能机构负责人称伊朗核活动强度高于此前，核问题紧张态势延续。",
+   "chain": "伊朗核活动升级→中东地缘风险溢价上升→美股能源与防务板块波动，A股关注军工与油气链",
+   "impact": 7,
    "source": "CNBC World",
    "url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
    "ts": "Sun, 27 Dec 2026 13:42:06 GMT"
   },
   {
-   "cat": "oil",
-   "title": "美国战略石油储备降至2.557亿桶，1982年来最低",
-   "brief": "美国战略石油储备降至2.557亿桶，为1982年以来最低水平，补库需求与供应缓冲能力引发市场关注。",
-   "chain": "SPR降至1982年来最低→原油供应缓冲减弱、油价底部支撑增强→对莫桑比克油气经营意味着中长期油价中枢偏强",
-   "impact": 7,
-   "source": "OilPrice",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Oil-Reserve-Sinks-to-2557-Million-Barrels-Lowest-Since-1982.html",
-   "ts": "Mon, 28 Dec 2026 09:30:00 -0600"
+   "cat": "geo",
+   "title": "南苏丹总统基尔启动首次全国大选竞选",
+   "brief": "南苏丹总统基尔启动该国首次全国选举竞选活动，政治进程进入关键阶段。",
+   "chain": "南苏丹大选启动→东非政治风险与油气投资环境不确定性上升→关注对莫桑比克区域能源合作的溢出影响",
+   "impact": 5,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSFY5Ymo3VmlOUGFoSGFWdEs5ekowVnQ4VjVBMWdSd0tacm1Sa1E5Z2ZyRGNNYzQ5cXdueEd6cFdmTlNSdFpOR1hfNmVkQjUxOHItaUlpUU9GWFFqUE5CWG5sbVo3QXJzdEllQmxLMkV4M3dVZ1UzSW1qZGdYcFZkeXdCc2N3UXdvaFZkYUlsaEZEdE1yV2hTWkt6WVR3S1R3NXNpUDYtbWFKNGpxV1FHWllnMDZ2c01acmhEOHlfaF9iVEVCVERR?oc=5",
+   "ts": "2026-12-28T16:03:43+00:00"
   },
   {
    "cat": "oil",
-   "title": "亚洲买家为2027年争取更优长期原油供应协议",
-   "brief": "亚洲炼厂与买家就2027年长期原油供应协议展开议价，寻求更优条款，反映亚洲需求与供应格局再平衡。",
-   "chain": "亚洲长协议价→中东与西非原油流向调整→对莫桑比克油气经营意味着东非原油竞争与区域溢价需关注",
+   "title": "战争与制裁推动伊朗倒向塔利班",
+   "brief": "战争与制裁压力下伊朗与塔利班关系走近，地区能源与安全格局出现新变化。",
+   "chain": "伊朗地缘处境变化→中东原油供应风险溢价波动→对莫桑比克油气经营影响有限，关注区域安全外溢",
    "impact": 5,
    "source": "OilPrice",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Asia-Bargains-for-Better-Term-Oil-Supply-Deals-for-2027.html",
-   "ts": "Mon, 28 Dec 2026 08:00:00 -0600"
+   "url": "https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html",
+   "ts": "Mon, 28 Dec 2026 11:00:00 -0600"
+  },
+  {
+   "cat": "gas",
+   "title": "特朗普LNG布局意在拉伊拉克脱离伊朗轨道",
+   "brief": "美国推动LNG合作以拉拢伊拉克、削弱伊朗影响力，天然气地缘博弈升温。",
+   "chain": "美伊天然气博弈→全球LNG贸易流向与气价预期波动→莫桑比克LNG出口面临更激烈区域竞争",
+   "impact": 6,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Energy/Natural-Gas/Trumps-LNG-Play-to-Pull-Iraq-Out-of-Irans-Orbit.html",
+   "ts": "Mon, 28 Dec 2026 12:00:00 -0600"
   },
   {
    "cat": "gas",
    "title": "尼日利亚与阿尔及利亚推进130亿美元跨撒哈拉天然气管道",
-   "brief": "尼日利亚与阿尔及利亚推进130亿美元跨撒哈拉天然气管道项目，非洲天然气外输通道建设提速。",
-   "chain": "跨撒哈拉管道推进→非洲天然气供应格局与欧洲气源多元化→对莫桑比克LNG意味着非洲气源竞争加剧、需关注欧洲买家分流",
+   "brief": "尼日利亚与阿尔及利亚推进跨撒哈拉天然气管道项目，非洲天然气外输通道加速建设。",
+   "chain": "非洲天然气外输能力提升→欧洲气源多元化、TTF气价承压→莫桑比克LNG出口竞争加剧",
    "impact": 6,
    "source": "OilPrice",
    "url": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-and-Algeria-Advance-13-Billion-Trans-Saharan-Gas-Pipeline.html",
@@ -112,53 +112,53 @@
   },
   {
    "cat": "gas",
-   "title": "欧洲气价接近四个月低点，库存去化放缓",
-   "brief": "欧洲天然气价格接近四个月低位，库存提取速度放缓，反映需求偏弱与供应相对充裕。",
-   "chain": "欧洲气价走低→TTF与LNG现货价格承压→对莫桑比克LNG项目意味着欧洲买家议价能力增强、长约定价需谨慎",
-   "impact": 6,
+   "title": "巴塔哥尼亚欲分食阿根廷510亿美元LNG热潮",
+   "brief": "巴塔哥尼亚地区寻求参与阿根廷510亿美元LNG开发热潮，南美LNG供给扩张。",
+   "chain": "南美LNG供给扩张→全球LNG中期供给增加、气价承压→莫桑比克LNG项目面临更多竞争",
+   "impact": 5,
    "source": "OilPrice",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Near-Four-Month-Low-as-Stock-Draws-Slow.html",
-   "ts": "Mon, 28 Dec 2026 06:30:00 -0600"
+   "url": "https://oilprice.com/Energy/Natural-Gas/Patagonia-Wants-a-Share-of-Argentinas-51-Billion-LNG-Boom.html",
+   "ts": "Mon, 28 Dec 2026 14:00:00 -0600"
+  },
+  {
+   "cat": "tech",
+   "title": "三星电子系统遭黑客入侵 经供应商渗透",
+   "brief": "议员称黑客通过渗透供应商入侵三星电子系统，供应链安全风险再受关注。",
+   "chain": "科技巨头供应链安全事件→美股半导体与硬件板块风险溢价上升→A股半导体供应链安全主题受关注",
+   "impact": 6,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZC10RXJ3TWtUNjg3MG5SSnh4NFBidVM0QWNhSHJGWDFhRm04QmtpQmVoVXZzcTF3MUZMQjc5WU5VcHZkdEJocUc2a2VveGF4eEdMcWNmS1ZWVzBpeW1yY0FOU3pQVUxFVmQwcDNFel9NRmE2bU85a0lSNXYtWk1hLW1ZS3NuX3lJcVczM3pXaHRKU2duc2lvcncwVWxyTTVUcWhkQnEwaDU4NlBPZjItSEFmRWpaVGNOMjVUOEptR3JINVV5NVlF?oc=5",
+   "ts": "2026-12-28T16:47:57+00:00"
   },
   {
    "cat": "tech",
    "title": "圣诞行情希望与芯片出口担忧碰撞",
-   "brief": "市场在圣诞行情预期与芯片出口管制担忧之间拉锯，科技股仓位配置趋于谨慎。",
-   "chain": "芯片出口担忧→美股半导体估值承压→A股算力链与国产替代情绪分化",
+   "brief": "圣诞行情预期与芯片出口管制担忧交织，投资组合面临再平衡压力。",
+   "chain": "芯片出口管制担忧升温→美股半导体板块波动加大→A股算力链与国产替代主题情绪分化",
    "impact": 6,
    "source": "CNBC Tech",
    "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
    "ts": "Sun, 27 Dec 2026 14:17:41 GMT"
   },
   {
-   "cat": "tech",
-   "title": "特朗普放行中国芯片法案，稀土股上涨",
-   "brief": "特朗普允许中国芯片相关法案通过，稀土股应声上涨，市场解读为供应链与出口管制博弈的新变化。",
-   "chain": "芯片法案放行→美股半导体与稀土板块重估→A股稀土与算力链国产替代情绪受提振",
+   "cat": "ai",
+   "title": "2027年AI轻松获利时代结束 投资者转向",
+   "brief": "随着AI领域轻松获利阶段结束，投资者在2027年转向新的配置方向。",
+   "chain": "AI盈利预期降温→美股AI高估值板块分化→A股算力链估值与情绪面临再定价",
    "impact": 6,
    "source": "OilPrice",
-   "url": "https://oilprice.com/Metals/Commodities/Rare-Earth-Stocks-Climb-as-Trump-Lets-China-Chip-Bill-Pass.html",
-   "ts": "Mon, 28 Dec 2026 10:00:00 -0600"
+   "url": "https://oilprice.com/Energy/Energy-General/Where-Investors-Are-Turning-in-2027-as-Easy-AI-Profits-Dry-Up.html",
+   "ts": "Mon, 28 Dec 2026 13:00:00 -0600"
   },
   {
    "cat": "ai",
-   "title": "英伟达或成“压紧的弹簧”，2027年逆向选择",
-   "brief": "CNBC期权交易员认为英伟达可能成为2027年意外的逆向选择，市场对其估值与AI资本开支预期存在分歧。",
-   "chain": "英伟达预期分歧→美股AI算力龙头波动加大→A股算力链情绪跟随，关注光模块与服务器链",
-   "impact": 6,
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
-   "ts": "2026-12-28T16:59:21+00:00"
-  },
-  {
-   "cat": "ai",
-   "title": "Jim Cramer称两只“世代级”IPO，周一建仓",
-   "brief": "CNBC称正在建仓Jim Cramer看好的两只世代级股票，指向今年最大两宗IPO，AI相关标的受关注。",
-   "chain": "AI相关IPO热度→美股成长股风险偏好回升→A股算力链与AI应用情绪受带动",
+   "title": "美股遭遇双重打击 关注Anthropic投资逻辑",
+   "brief": "市场遭遇双重利空冲击，同时投资者关注Anthropic相关投资逻辑。",
+   "chain": "宏观与科技双重压力→美股AI板块波动加剧→A股算力链情绪跟随承压",
    "impact": 5,
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/28/were-starting-positions-in-what-jim-cramer-calls-two-generational-stocks.html",
-   "ts": "2026-12-28T16:39:30+00:00"
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
+   "ts": "Mon, 28 Dec 2026 20:02:19 GMT"
   }
  ]
 }
