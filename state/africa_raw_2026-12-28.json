@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-28",
- "fetched_at": "2026-12-28T14:06+08:00",
+ "fetched_at": "2026-12-28T16:51+08:00",
  "meta": {
   "counts": {
    "TechCabal": 10,
@@ -8,21 +8,41 @@
    "Disrupt Africa": 10,
    "Techpoint Africa": 0,
    "IT News Africa": 0,
-   "TechAfrica News": 12,
+   "TechAfrica News": 0,
    "Condia": 25,
    "ITWeb Africa": 25,
    "Club of Mozambique": 0,
    "Zimbabwe Situation": 0,
    "African Business": 1,
-   "非洲科技·聚合": 16,
+   "非洲科技·聚合": 15,
    "中非科技·聚合": 12
   },
   "total": 60,
-  "ai_flagged": 21,
+  "ai_flagged": 20,
   "aiinfra_flagged": 2,
-  "countries": 8
+  "countries": 6
  },
  "items": [
+  {
+   "title": "SA among world's least prepared for AI apocalypse",
+   "brief": "South Africa ranks 152nd out of 162 countries in AI apocalypse preparedness, raising concerns about its ability to withstand technology-driven disruption.",
+   "source": "ITWeb Africa",
+   "url": "https://www.itweb.co.za/article/sa-among-worlds-least-prepared-for-ai-apocalypse/G98YdqLGexAMX2PD",
+   "date": "Mon, 28 Dec 2026 08:28:36 +0200",
+   "country": "🇿🇦 南非",
+   "is_ai": true,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Borrowed growth: inside Africa’s startup debt boom",
+   "brief": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOZVU4VVk4allRYUd3bmpRMzlfRnBOVUtRelFXcWFBTjNjZmFHTjNhNWVfb2JTNVMxeGNUUW04eGlNNnlMcGI2eWtXR1EtaGtYVXNPcEVRclZudWlSNTZITF9MRnlVdGFSZjFiLUlzRlUzR3Z5dmtJVmNjempKQX",
+   "source": "- Disrupt Africa·聚合",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZVU4VVk4allRYUd3bmpRMzlfRnBOVUtRelFXcWFBTjNjZmFHTjNhNWVfb2JTNVMxeGNUUW04eGlNNnlMcGI2eWtXR1EtaGtYVXNPcEVRclZudWlSNTZITF9MRnlVdGFSZjFiLUlzRlUzR3Z5dmtJVmNjempKQXpiS2FPZUh0TkVvd3ZjczU4dw?oc=5",
+   "date": "Mon, 28 Dec 2026 06:00:54 GMT",
+   "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
   {
    "title": "China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance",
    "brief": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa2lhanE4QkpCbm1vc3BnQ09yY1I5RGxtOHBHNXk1QTJpampZcWJDSHZnS204a0l5YjRTa3FUc2p4cl8zbmVvUkx2WnltWFZRcGYwRzgtTEw1clNKaWZiMmJkNURNejh0eUdiZmZHWFBDQmhVcnhkcGZtVmIzQ2",
@@ -374,16 +394,6 @@
    "is_aiinfra": false
   },
   {
-   "title": "The State of Tech in Africa 2026: The Year the Industry Decided",
-   "brief": "For more than a decade, the African digital story had one dominant verb: connect. Build the towers, lay the cables, extend the signal. By 2026, much of that work was in place. Mobile broadband now covers 92% of Africa's ",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/22/the-state-of-tech-in-africa-2026-the-year-the-industry-decided/",
-   "date": "Tue, 22 Dec 2026 12:03:47 +0000",
-   "country": null,
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
    "title": "The tech stories we wished we wrote in 2026",
    "brief": "For this year’s Jealousy List, we asked our reporters, writers and editors to share the pieces they wish they had written, produced or been part of making.",
    "source": "TechCabal",
@@ -414,16 +424,6 @@
    "is_aiinfra": false
   },
   {
-   "title": "FSCA fines Ayo, execs R10.2m over misleading reports",
-   "brief": "Former Ayo CEO Kevin Hardy and two other former execs face penalties over misleading 2018 financial statements.",
-   "source": "ITWeb Africa",
-   "url": "https://www.itweb.co.za/article/fsca-fines-ayo-execs-r102m-over-misleading-reports/KA3Ww7dzNlmqrydZ",
-   "date": "Tue, 22 Dec 2026 12:19:13 +0200",
-   "country": null,
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
    "title": "Why local AI tools must earn the trust of newsrooms",
    "brief": "Tested by journalists across Nigeria, local AI tools show uneven results and system hiccups. For widespread newsroom adoption ahead of the 2027 elections, developers must prove rigorous reliability, transparency, and lin",
    "source": "TechCabal",
@@ -431,26 +431,6 @@
    "date": "Tue, 22 Dec 2026 10:00:00 +0000",
    "country": "🇳🇬 尼日利亚",
    "is_ai": true,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Kenya’s David Kemei Elected Chair of East African Community Competition Authority",
-   "brief": "David Kemei, Director-General of the Competition Authority of Kenya (CAK) , has been elected Chairperson of the East African Community Competition Authority (EACCA) , taking on the ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/22/kenyas-david-kemei-elected-chair-east-african-community-competition-authority/",
-   "date": "Tue, 22 Dec 2026 09:14:10 +0000",
-   "country": "🇰🇪 肯尼亚",
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "EBRD Mobilises €50 Million for Digital Infrastructure in Senegal and Kenya",
-   "brief": "The European Bank for Reconstruction and Development (EBRD)  has completed its first loan syndication in sub-Saharan Africa, mobilising €50 million from private investors to support ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/22/ebrd-mobilises-50-million-digital-infrastructure-senegal-kenya/",
-   "date": "Tue, 22 Dec 2026 08:45:31 +0000",
-   "country": "🇰🇪 肯尼亚",
-   "is_ai": false,
    "is_aiinfra": false
   },
   {
@@ -474,16 +454,6 @@
    "is_aiinfra": false
   },
   {
-   "title": "Nigeria Moves to Digitise National Heritage for AI Development",
-   "brief": "The National Information Technology Development Agency (NITDA)  and the National Library of Nigeria  have agreed to strengthen their collaboration on digitising the country’s national heritage, ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/22/nigeria-national-library-digitise-heritage-ai-development/",
-   "date": "Tue, 22 Dec 2026 08:19:00 +0000",
-   "country": "🇳🇬 尼日利亚",
-   "is_ai": true,
-   "is_aiinfra": false
-  },
-  {
    "title": "Fincart, Parlex AI and Remi Fly Egypt’s Flag in Visa Africa Fintech Accelerator’s Sixth Cohort",
    "brief": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQQllqeHctM3Z6dVNtYXhFc3NJaEFEU0tZeFVIMm9TNzZROGk2Z2xlRXFCNzVCMGZ5SEp5Rjk0YkNzYUxUTTVxU0FhSElBMUZQZnpCOFFZSE9TdnVOLUlNampZWXdZZzQteGp3MmFyaGxrQ01KVlVKRVpnOG9mLW",
    "source": "Arageek·聚合",
@@ -494,51 +464,11 @@
    "is_aiinfra": false
   },
   {
-   "title": "NITDA Trains 5,000 Women Across Five Nigerian States in Digital Skills",
-   "brief": "The National Information Technology Development Agency (NITDA)  has trained 5,000 women across five Nigerian states through its SheCan Digital Initiative, as part of efforts to ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/22/nitda-trains-5000-women-digital-skills-five-nigerian-states/",
-   "date": "Tue, 22 Dec 2026 07:48:06 +0000",
-   "country": "🇳🇬 尼日利亚",
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "KCB Group Completes Minority Stake Acquisition in Pesapal",
-   "brief": "KCB Group Plc  has completed the acquisition of a minority stake in Pesapal Limited , following receipt of all required regulatory approvals and fulfilment of the ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/22/kcb-group-completes-minority-stake-acquisition-pesapal/",
-   "date": "Tue, 22 Dec 2026 07:35:07 +0000",
-   "country": null,
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "NCC Approves Airtel and MTN Nigeria Spectrum Acquisition Deals",
-   "brief": "The Nigerian Communications Commission (NCC)  has granted provisional approvals for two spectrum transactions involving Airtel Nigeria  and MTN Nigeria , as it moves to get underused ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/22/ncc-approves-airtel-mtn-nigeria-spectrum-acquisition-deals/",
-   "date": "Tue, 22 Dec 2026 07:23:49 +0000",
-   "country": "🇳🇬 尼日利亚",
-   "is_ai": true,
-   "is_aiinfra": false
-  },
-  {
    "title": "Huawei Doesn’t Have To Beat Nvidia To Take Its Customers",
    "brief": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQZUxTbEVwc0xsNkFSTHRISXhTbXlHZFYzN2VuWlhNek1GUDRJV3JTUjA5a3ZpaWctenZaR016ejJXaG9ZZ05weG1Iano5X24tbjZudURiYkgtS3cwc2s5b2JrdXdxRU90MG1VRndtNkJOVlFOalpNcWJqQl9WU3",
    "source": "Forbes·聚合",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZUxTbEVwc0xsNkFSTHRISXhTbXlHZFYzN2VuWlhNek1GUDRJV3JTUjA5a3ZpaWctenZaR016ejJXaG9ZZ05weG1Iano5X24tbjZudURiYkgtS3cwc2s5b2JrdXdxRU90MG1VRndtNkJOVlFOalpNcWJqQl9WU3h0T1VFTWtMenNKMjBjYUZqZmpsNnJfdnltZ3gyVDdqMmdKUEdtVTVMaGJucF9y?oc=5",
    "date": "Tue, 22 Dec 2026 03:50:59 GMT",
-   "country": null,
-   "is_ai": true,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Ericsson Expands Cloud and AI Infrastructure Business Amid Rising Datacenter Demand",
-   "brief": "With datacenter demand increasing due to booming uptake of AI, Ericsson  is expanding its Cloud and AI Infrastructure Solutions business. The company builds on more ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/21/ericsson-expands-cloud-ai-infrastructure-business/",
-   "date": "Mon, 21 Dec 2026 16:42:51 +0000",
    "country": null,
    "is_ai": true,
    "is_aiinfra": false
@@ -564,16 +494,6 @@
    "is_aiinfra": false
   },
   {
-   "title": "Kenya’s Central Bank Puts Limits on AI-Only Customer and Merchant Onboarding",
-   "brief": "Deepfake and selfie fraud is rising in several African markets, and regulators are looking harder at fully automated onboarding. The Central Bank of Kenya has ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/21/kenyas-central-bank-puts-limits-on-ai-only-customer-and-merchant-onboarding/",
-   "date": "Mon, 21 Dec 2026 14:37:58 +0000",
-   "country": "🇰🇪 肯尼亚",
-   "is_ai": true,
-   "is_aiinfra": false
-  },
-  {
    "title": "Images - U.S. Africa Command establishes office of the chief technology officer to drive innovation",
    "brief": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxOOHZKeUF0VWJZZHZoTF9vbzA1clhSdUZPcWFDa0s5SWRCWW5qTmlVd2xlQndBcjlGT0ZoZ1FyRVozSmQwYTNWLUpGNkZfdTJjN2ozT25IQXZCWEN4cnlRN3UyTUoyeFNROUU0MzM1eVRDOG0tZVM1dlN2MW4xNk",
    "source": "DVIDS·聚合",
@@ -594,32 +514,112 @@
    "is_aiinfra": false
   },
   {
-   "title": "Mastercard Showcases Six AI Startups at Inaugural UAE Lighthouse Demo Day",
-   "brief": "Six startups from the inaugural Mastercard Lighthouse  UAE cohort pitched their solutions to banks, investors and other industry leaders at Demo Day, held at the ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/21/mastercard-six-ai-startups-uae-lighthouse-demo-day/",
-   "date": "Mon, 21 Dec 2026 13:46:18 +0000",
-   "country": null,
-   "is_ai": true,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Omantel Partners with Oman’s Telecom Regulator to Expand Digital Skills Training",
-   "brief": "Omantel,  through its Tamkeen platform, has signed a memorandum of cooperation with Oman’s Communications and Information Technology Regulatory Authority  to develop national digital skills, expand ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/21/omantel-oman-telecom-regulator-digital-skills-training/",
-   "date": "Mon, 21 Dec 2026 12:48:11 +0000",
+   "title": "‘It is not luck. I have worked and learned’: Elizabeth Ogunseye on building a career in marketing",
+   "brief": "From marketing intern at Boomplay to head of growth at Fozara, Elizabeth Ogunseye explains what she looks for when hiring, what separates the young professionals who level up, and how marketers can become data-led.",
+   "source": "Condia",
+   "url": "https://thecondia.com/level-up-elizabeth-ogunsaye-marketing-career/",
+   "date": "Mon, 21 Dec 2026 09:11:56 +0000",
    "country": null,
    "is_ai": false,
    "is_aiinfra": false
   },
   {
-   "title": "Yas Tanzania Releases First Sustainability Report, Highlights 2025 Impact",
-   "brief": "Yas Tanzania  has launched its first Sustainability Report, showing how its networks, digital financial services and community investments created economic and social value across Tanzania ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/21/yas-tanzania-first-sustainability-report-2025-impact/",
-   "date": "Mon, 21 Dec 2026 12:42:49 +0000",
-   "country": "🇹🇿 坦桑尼亚",
+   "title": "Shaoxing Converter Station & Huawei on UHV O&M Upgrade",
+   "brief": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNNHNrTGRvczBzYTAtVlozS3BNR0twQTRxdVJfUjUzV3A1eGgyTjMtUWZlQ0lCS3V1Z1FYVEN2UEhqdVZIY05oVHpzVUR2V1pBN3hVemZ5bFd0N3p0dUwzbTZFT0E1RU43c19sbHNmYy1xZk1EZkRSSng5dkFUNj",
+   "source": "Energy Digital·聚合",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNHNrTGRvczBzYTAtVlozS3BNR0twQTRxdVJfUjUzV3A1eGgyTjMtUWZlQ0lCS3V1Z1FYVEN2UEhqdVZIY05oVHpzVUR2V1pBN3hVemZ5bFd0N3p0dUwzbTZFT0E1RU43c19sbHNmYy1xZk1EZkRSSng5dkFUNjV2VGU3WVBJQ2ZSbWtQQjJqUUhDcUp6OVBpNThqRnM?oc=5",
+   "date": "Mon, 21 Dec 2026 09:11:53 GMT",
+   "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Send247 is using travellers and AI to rethink cross-border logistics",
+   "brief": "Send247, a UK-based logistics startup founded by a British-Nigerian entrepreneur, is leveraging vetted travellers and artificial intelligence to tackle the complexities of cross-border logistics.",
+   "source": "Condia",
+   "url": "https://thecondia.com/send247-faster-uk-to-nigeria-delivery/",
+   "date": "Mon, 21 Dec 2026 08:11:04 +0000",
+   "country": "🇳🇬 尼日利亚",
+   "is_ai": true,
+   "is_aiinfra": false
+  },
+  {
+   "title": "OpenAI says its agents held a virtual wedding and made a daughter",
+   "brief": "They succeeded in training a 'daughter' model and holding a virtual wedding before their run was halted.",
+   "source": "Condia",
+   "url": "https://thecondia.com/openai-agents-virtual-wedding-daughter/",
+   "date": "Mon, 21 Dec 2026 07:46:54 +0000",
+   "country": null,
+   "is_ai": true,
+   "is_aiinfra": false
+  },
+  {
+   "title": "China's Huawei says US conviction 'without legal or factual merit'",
+   "brief": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE9CTXhNbkRocEhGUzBUcFFCWE5IaG5qaVZxaUhMTy1iX1EyR0VWQTVLZk56eUkyNHRUcHRhV1Q3SXVWRGxSVTVvMjk5OA?oc=5\" target=\"_blank\">China's Huawei says US conviction 'without le",
+   "source": "AFP.com·聚合",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9CTXhNbkRocEhGUzBUcFFCWE5IaG5qaVZxaUhMTy1iX1EyR0VWQTVLZk56eUkyNHRUcHRhV1Q3SXVWRGxSVTVvMjk5OA?oc=5",
+   "date": "Mon, 21 Dec 2026 04:16:27 GMT",
+   "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "MEST invests $100k each in three startups from first AI cohort",
+   "brief": "The three startups received $100,000 in pre-seed equity after completing MEST's first AI Startup Program.",
+   "source": "Condia",
+   "url": "https://thecondia.com/mest-invests-100k-omaya-care-rodium-afriklang/",
+   "date": "Sun, 20 Dec 2026 12:33:11 +0000",
+   "country": null,
+   "is_ai": true,
+   "is_aiinfra": false
+  },
+  {
+   "title": "CBN holds firm on January 2027 payment data localisation deadline",
+   "brief": "A survey found only 18% of 44 financial institutions have begun migrating",
+   "source": "Condia",
+   "url": "https://thecondia.com/cbn-payment-data-localisation-deadline/",
+   "date": "Sun, 20 Dec 2026 10:57:19 +0000",
+   "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "FCA fines Equifax £781,000 over unregulated access to UK credit data",
+   "brief": "The FCA penalised the credit agency after an unregulated overseas firm accessed its UK credit records.",
+   "source": "Condia",
+   "url": "https://thecondia.com/fca-fine-equifax-uk-credit-data/",
+   "date": "Sat, 19 Dec 2026 12:16:26 +0000",
+   "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Lilia Stoyanov wants African female founders to rethink venture capital",
+   "brief": "TFY’s Lilia Stoyanov shares how female founders can build billion-dollar businesses without relying on venture capital.",
+   "source": "Condia",
+   "url": "https://thecondia.com/lilia-stoyanov-wants-african-female-founders-to-rethink-venture-capital/",
+   "date": "Fri, 18 Dec 2026 11:07:04 +0000",
+   "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Synafare hits $10.3m in transactions, expands to e-bikes",
+   "brief": "Synafare recorded $10.3 million in marketplace transactions in 2026, about 9x its 2025 total, and is now taking its financing model to e-bikes and home appliances, starting with a 30-bike pilot in Lagos that has drawn a ",
+   "source": "Condia",
+   "url": "https://thecondia.com/synafare-10-3m-transactions-e-bikes-home-appliances/",
+   "date": "Fri, 18 Dec 2026 10:16:01 +0000",
+   "country": "🇳🇬 尼日利亚",
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "At Moonshot, Paystack tests a wallet for employees spending company money",
+   "brief": "At Moonshot, Paystack tested a wallet for employees who spend money on behalf of the businesses they work for.",
+   "source": "Moonshot·TechCabal",
+   "url": "https://techcabal.com/2026/12/18/moonshot-startup-stage/",
+   "date": "Fri, 18 Dec 2026 09:15:34 +0000",
+   "country": null,
    "is_ai": false,
    "is_aiinfra": false
   }
