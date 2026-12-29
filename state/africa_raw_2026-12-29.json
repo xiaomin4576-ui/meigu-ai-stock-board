@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-29",
- "fetched_at": "2026-12-29T07:34+08:00",
+ "fetched_at": "2026-12-29T15:01+08:00",
  "meta": {
   "counts": {
    "TechCabal": 10,
@@ -11,18 +11,68 @@
    "TechAfrica News": 12,
    "Condia": 25,
    "ITWeb Africa": 25,
-   "Club of Mozambique": 1,
-   "Zimbabwe Situation": 0,
+   "Club of Mozambique": 0,
+   "Zimbabwe Situation": 2,
    "African Business": 1,
    "非洲科技·聚合": 14,
-   "中非科技·聚合": 12
+   "中非科技·聚合": 10
   },
   "total": 60,
-  "ai_flagged": 20,
-  "aiinfra_flagged": 4,
-  "countries": 6
+  "ai_flagged": 17,
+  "aiinfra_flagged": 5,
+  "countries": 7
  },
  "items": [
+  {
+   "title": "AI hogs chips Africa needs for cheap phones",
+   "brief": "The $20 to $30 smartphone Africa hoped for costs about $80 as AI data centres compete for chips, say experts.",
+   "source": "ITWeb Africa",
+   "url": "https://www.itweb.co.za/article/ai-hogs-chips-africa-needs-for-cheap-phones/raYAyqorLdyMJ38N",
+   "date": "Tue, 29 Dec 2026 08:08:56 +0200",
+   "country": null,
+   "is_ai": true,
+   "is_aiinfra": true
+  },
+  {
+   "title": "Spar pours R2.2bn into tech overhaul",
+   "brief": "The retailer is investing heavily in technology modernisation, with approximately R1.5 billion already spent on its ERP programme as it works to stabilise its systems.",
+   "source": "ITWeb Africa",
+   "url": "https://www.itweb.co.za/article/spar-pours-r22bn-into-tech-overhaul/xnklOvz16Llq4Ymz",
+   "date": "Tue, 29 Dec 2026 07:26:27 +0200",
+   "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "SARS turns to facial recognition to fight tax fraud",
+   "brief": "The taxman is expanding biometric identity checks on eFiling as it steps up efforts to prevent digital fraud and unauthorised access to taxpayer profiles.",
+   "source": "ITWeb Africa",
+   "url": "https://www.itweb.co.za/article/sars-turns-to-facial-recognition-to-fight-tax-fraud/JBwEr7n39ByM6Db2",
+   "date": "Tue, 29 Dec 2026 06:35:07 +0200",
+   "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Govt embraces digital clearance at ports of entry",
+   "brief": "Thupeyo Muleya-Beitbridge Bureau GOVERNMENT is moving to secure the country’s borders while embracing digital platforms across all ports of entry, as part of a national drive to modernise border management and improve se",
+   "source": "Zimbabwe Situation",
+   "url": "https://www.zimbabwesituation.com/news/govt-embraces-digital-clearance-at-ports-of-entry/",
+   "date": "Tue, 29 Dec 2026 03:21:25 +0000",
+   "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Dawn of new era: Courts go fully digital",
+   "brief": "Zvikomborero Parafini-Court Reporter ZIMBABWE’S courts will stop accepting physical court papers at midnight on December 31 as the Judicial Service Commission rolls out its Integrated Electronic Case Management System ac",
+   "source": "Zimbabwe Situation",
+   "url": "https://www.zimbabwesituation.com/news/dawn-of-new-era-courts-go-fully-digital/",
+   "date": "Tue, 29 Dec 2026 03:11:36 +0000",
+   "country": "🇿🇼 津巴布韦",
+   "is_ai": false,
+   "is_aiinfra": false
+  },
   {
    "title": "Nigeria’s data centres form coalition before January 1 CBN deadline",
    "brief": "Fifteen of Nigeria’s leading data centre and cloud providers have formed the Nigeria Digital Infrastructure Coalition to help financial institutions meet the Central Bank of Nigeria’s January 1, 2027 deadline for localis",
@@ -42,16 +92,6 @@
    "country": "🇰🇪 肯尼亚",
    "is_ai": true,
    "is_aiinfra": true
-  },
-  {
-   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-   "brief": "Singapore has brought criminal charges against Megaspeed, the technology firm at the centre of Nvidia’s unfolding scandal. Megaspeed was a little-known firm based in Singapore until October, when it emerged that Nvidia’s",
-   "source": "Club of Mozambique",
-   "url": "https://clubofmozambique.com/news/singapore-becomes-first-country-to-charge-megaspeed-in-nvidia-chip-scandal/",
-   "date": "Mon, 28 Dec 2026 13:25:25 +0000",
-   "country": null,
-   "is_ai": true,
-   "is_aiinfra": false
   },
   {
    "title": "MTN Nigeria to pay $540 million for MAFAB’s spectrum",
@@ -579,46 +619,6 @@
    "source": "Forbes·聚合",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZUxTbEVwc0xsNkFSTHRISXhTbXlHZFYzN2VuWlhNek1GUDRJV3JTUjA5a3ZpaWctenZaR016ejJXaG9ZZ05weG1Iano5X24tbjZudURiYkgtS3cwc2s5b2JrdXdxRU90MG1VRndtNkJOVlFOalpNcWJqQl9WU3h0T1VFTWtMenNKMjBjYUZqZmpsNnJfdnltZ3gyVDdqMmdKUEdtVTVMaGJucF9y?oc=5",
    "date": "Tue, 22 Dec 2026 03:50:59 GMT",
-   "country": null,
-   "is_ai": true,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Ericsson Expands Cloud and AI Infrastructure Business Amid Rising Datacenter Demand",
-   "brief": "With datacenter demand increasing due to booming uptake of AI, Ericsson  is expanding its Cloud and AI Infrastructure Solutions business. The company builds on more ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/21/ericsson-expands-cloud-ai-infrastructure-business/",
-   "date": "Mon, 21 Dec 2026 16:42:51 +0000",
-   "country": null,
-   "is_ai": true,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Omni acquires Pika Insights to capture informal retail data",
-   "brief": "Omni has acquired Pika Insights, a startup that digitises sales data from informal retailers, adding shop-level records to its retail platform.",
-   "source": "Condia",
-   "url": "https://thecondia.com/omni-acquires-pika-insights/",
-   "date": "Mon, 21 Dec 2026 15:44:20 +0000",
-   "country": null,
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Kenya’s Central Bank Puts Limits on AI-Only Customer and Merchant Onboarding",
-   "brief": "Deepfake and selfie fraud is rising in several African markets, and regulators are looking harder at fully automated onboarding. The Central Bank of Kenya has ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/21/kenyas-central-bank-puts-limits-on-ai-only-customer-and-merchant-onboarding/",
-   "date": "Mon, 21 Dec 2026 14:37:58 +0000",
-   "country": "🇰🇪 肯尼亚",
-   "is_ai": true,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Mastercard Showcases Six AI Startups at Inaugural UAE Lighthouse Demo Day",
-   "brief": "Six startups from the inaugural Mastercard Lighthouse  UAE cohort pitched their solutions to banks, investors and other industry leaders at Demo Day, held at the ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/21/mastercard-six-ai-startups-uae-lighthouse-demo-day/",
-   "date": "Mon, 21 Dec 2026 13:46:18 +0000",
    "country": null,
    "is_ai": true,
    "is_aiinfra": false
