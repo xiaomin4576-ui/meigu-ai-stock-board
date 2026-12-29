@@ -1,0 +1,177 @@
+{
+ "asof": "2026-12-30",
+ "generated_by": "deepseek-chat",
+ "generated_at": "2026-12-30T02:51+08:00",
+ "guard": {
+  "url_dups_dropped": 0,
+  "cross_day_suppressed": 18,
+  "cluster_label": "伊拉克/伊朗/霍尔木兹",
+  "cluster_dropped": [
+   "伊朗加大对伊拉克民兵盟友的武器与资金支持",
+   "霍尔木兹紧张令Brent年末守稳90美元上方"
+  ],
+  "backfilled": 4
+ },
+ "items": [
+  {
+   "cat": "macro",
+   "title": "美股年末收官周：期货走平，市场观望",
+   "brief": "美股进入年内最后几个交易日，股指期货盘前走平，资金观望为主。",
+   "chain": "年末流动性清淡→美股风险偏好中性→A股算力链跟随外盘情绪，无独立催化",
+   "impact": 5,
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/29/our-top-10-things-to-watch-in-the-stock-market-tuesday.html",
+   "ts": "2026-12-29T14:10:06+00:00"
+  },
+  {
+   "cat": "geo",
+   "title": "美对古巴动武后特朗普面临追问，美权衡下一步",
+   "brief": "美方对古巴军事打击后，特朗普面临持续质疑，美政府正评估后续行动方案。",
+   "chain": "美古冲突升级→美股避险情绪升温、能源与防务板块波动→A股关注军工与避险链",
+   "impact": 8,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZHBqYWV3SklKbU53TC10N1R2RU5pYldDVTRHUHpiVl9MSllwRWRSa0Roa190WVA5ZTROQUYySHE0TmxoemVadVhsQ19kWnFteDhmclNtX05mQ3h1a0Z6NUo5N3Y5ZkhJM1VubDZOMWpLR2dXSFowU0paQ3JSMDVFVzNjYmlybVEyX1JiUDRRcVhzOGppRWdzVnV0Sm9Pb1k2M0JKV0h1TlhsLXhrSEtsNHNYek56cEk0NnBoRGF1Zw?oc=5",
+   "ts": "2026-12-29T15:47:27+00:00"
+  },
+  {
+   "cat": "geo",
+   "title": "特朗普涉台言论引发台湾对美政策转向担忧",
+   "brief": "特朗普相关表态令台湾方面担忧美国对台政策出现调整，地区不确定性上升。",
+   "chain": "台海政策不确定性→美股半导体风险溢价上升→A股算力链与国产替代情绪受扰动",
+   "impact": 8,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMUxEVF90S245NHNYeU15YXNiR1pNMXJRcWZGbVR0aDJ5OFRFQ2dLeFBYVWt4QXBrUEYxOEJsYW1DRF9VYVB1dXo4aDZxRlJiUnhWVWx2bGxiYXZiM3VKTWFVRFk4alZhQnFKMDNVem1pVDhIeFdTZlM5cVotWktCRXhnTVlabmUxdkQ1VDFYMGxWSDNMLWltOTZwRWFncWMweDlnZllpSk8?oc=5",
+   "ts": "2026-12-29T13:54:24+00:00"
+  },
+  {
+   "cat": "geo",
+   "title": "孟加拉国抗议哈西娜死亡升至17人，前板球手被捕",
+   "brief": "孟加拉国围绕哈西娜的抗议持续，死亡人数升至17人，一名前板球运动员被拘。",
+   "chain": "南亚政治动荡→区域风险溢价上升→对美股影响有限，A股关注南亚供应链替代",
+   "impact": 4,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQc2szVU9IMTM2eEx6bVBkQVBPMFFxSjhiaTZHNmR5YVhONjI2UEt0R1ZIaHVjd0xBbHo2REtvZl9JakNEeEV5bEFSSWlPQlBJcFJiRmlZSEhRdTlBcGRaYW5wZmFXZ1FUTm5tRlZuZ1ZUeE9hbEdCMDFQdUxYd1lYNjdkRVpsOU53eUtZRXZsTS1hQlhBTklUREVsdHllYTlOVTRoRXVRdzJwUl9nY3pwdmMtekZkeE90SnNLSGdvTEk?oc=5",
+   "ts": "2026-12-29T15:17:48+00:00"
+  },
+  {
+   "cat": "oil",
+   "title": "伊拉克近海与霍尔木兹各有一艘油轮遇袭",
+   "brief": "英国海事机构称，一艘油轮在伊拉克近海遇袭，另一艘在霍尔木兹海峡遇袭。",
+   "chain": "霍尔木兹航运风险上升→Brent维持90美元上方→莫桑比克油气出口运费与保险成本抬升",
+   "impact": 9,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOElRUjVVUnhMYUE4MG43dXpBRnNsYkwxelJ2dkVlZXlnM1B6Rk9zOG5SWUhRaG1QVUhsd2hnOEZJYjlxNEEtWXNpWktKRmtZVEc4eXJtSmhoX3V5Y2x6cXA0LXlPU3RQQko3Y05YV2NyNnk1M1ExSUp6NGU0RXZIOHdhTV9VM25ELS05TUc3TTBrV2xiQkhFYzVGUEV4elJlTVN2ZzVuRQ?oc=5",
+   "ts": "2026-12-29T13:22:50+00:00"
+  },
+  {
+   "cat": "oil",
+   "title": "Brent逼近90美元，俄油折价创纪录跌破50美元",
+   "brief": "Brent接近90美元，俄罗斯原油因制裁折价创纪录，成交价跌破50美元。",
+   "chain": "制裁折价扩大→全球原油贸易流重构→莫桑比克油气买家结构与定价参考受影响",
+   "impact": 7,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Near-90-Russian-Oil-Below-50-as-Discounts-Hit-Records.html",
+   "ts": "Tue, 29 Dec 2026 11:30:00 -0600"
+  },
+  {
+   "cat": "oil",
+   "title": "丹格特炼厂日益依赖尼日利亚本国原油",
+   "brief": "尼日利亚丹格特炼厂加大使用本国原油，减少进口依赖。",
+   "chain": "非洲炼能本土化→西非原油流向变化→对东非油气贸易格局形成中期参照",
+   "impact": 5,
+   "source": "OilPrice",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Dangote-Refinery-Increasingly-Relies-on-Domestic-Nigerian-Crude.html",
+   "ts": "Tue, 29 Dec 2026 10:30:00 -0600"
+  },
+  {
+   "cat": "tech",
+   "title": "谷歌称攻击者窃取两款Gemini模型代码",
+   "brief": "谷歌披露数据泄露事件，攻击者窃取了两款Gemini AI模型的代码。",
+   "chain": "AI核心资产泄露→美股网络安全板块走强、AI龙头风险溢价上升→A股关注网络安全与算力安全链",
+   "impact": 8,
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+   "ts": "Tue, 29 Dec 2026 16:11:44 GMT"
+  },
+  {
+   "cat": "tech",
+   "title": "日产因倒车摄像头故障在美召回逾19.6万辆车",
+   "brief": "美国NHTSA称，日产因倒车摄像头软件故障召回超过19.6万辆美国车辆。",
+   "chain": "车企软件缺陷召回→美股汽车电子供应链承压→A股关注车载摄像头与车规芯片链",
+   "impact": 4,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNm4wUnJiWThVUXlzelNJaUgzUGJBbzZ5NUEzTjB0cHFoR2pHOXNNTmFTYXF3V0wyNEFhcjJqaF8wZzRLZEJSdGRIcld1c05iYUs5MDhvMnZjUWhNYmIxeWdtWGkySlVuNDNTSURyQ3pHQ3lIVE1QdmtpYi10Rk1abU1HdjhtNGI2LVhFVFk0eUNfQk0yWlBZV3M2NjFLdHp6YkhyVFh5VVBoajRQcEstSGZrR1dGR1Y3NHpN?oc=5",
+   "ts": "2026-12-29T16:37:46+00:00"
+  },
+  {
+   "cat": "tech",
+   "title": "星巴克2027年测试新食品，转型见效",
+   "brief": "星巴克计划2027年测试披萨风味小食、烘焙与早餐三明治等新品，转型推进。",
+   "chain": "餐饮新品扩张→美股消费板块情绪改善→对A股算力链无直接传导",
+   "impact": 3,
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
+   "ts": "2026-12-29T14:03:05+00:00"
+  },
+  {
+   "cat": "ai",
+   "title": "众议院民主党人要求马斯克、奥特曼等2月作证",
+   "brief": "美国众议院民主党人传唤马斯克、阿莫代伊、奥特曼、扎克伯格2月就AI议题作证。",
+   "chain": "AI监管听证升温→美股AI龙头合规成本预期上升→A股关注AI治理与国产模型链",
+   "impact": 7,
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+   "ts": "Tue, 29 Dec 2026 16:12:58 GMT"
+  },
+  {
+   "cat": "ai",
+   "title": "Alphabet AI泄露事件推升网络安全股",
+   "brief": "受Alphabet AI模型代码泄露事件影响，网络安全类股票上涨。",
+   "chain": "AI安全事件催化→美股网安板块走强→A股关注网络安全与数据安全链",
+   "impact": 6,
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
+   "ts": "Tue, 29 Dec 2026 16:16:00 GMT"
+  },
+  {
+   "cat": "geo",
+   "title": "市场对美打击古巴反应平淡",
+   "brief": "美股对美军打击古巴反应有限，投资者评估地缘风险外溢与后续升级可能。",
+   "chain": "美古冲突升级→美股风险偏好短期承压但未系统性扩散→A股算力链情绪扰动有限，关注避险资产",
+   "impact": 6,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/29/cuba-strike-markets-muted-trump.html",
+   "ts": "Tue, 29 Dec 2026 11:05:10 GMT"
+  },
+  {
+   "cat": "geo",
+   "title": "韩国称朝鲜2026年窃取69亿美元虚拟资产",
+   "brief": "首尔指朝鲜今年通过黑客窃取约69亿美元加密资产，规模创纪录。",
+   "chain": "朝鲜加密盗窃→强化对朝制裁与网络安全监管预期→美股网络安全板块受益→A股信息安全链情绪联动",
+   "impact": 5,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcWloTm95WVl5TC1UUV9xVVB1cHFIX3JJX08zbEVwZG5LYVRCWWt6MDVNSXE4aFlvZlh1eFVWM01abjFmbG5fNWg2WlplRkx0SGhLNXUxSkppU0VRTV9kRlFac1I4S2IxR3NzV3lxdVU3eTRJMktnd3otQjdpUmJFYU02d25ISkpkZzhtUFl5bWg1NkN4SE1ZQ0d4WmJNWmQtbnZBUTFyZXBBTjlYak9hOHE0c0dXTERJSUE?oc=5",
+   "ts": "2026-12-29T16:04:37+00:00"
+  },
+  {
+   "cat": "tech",
+   "title": "圣诞行情与芯片出口担忧碰撞",
+   "brief": "年末反弹预期受芯片出口管制担忧压制，机构调整组合仓位。",
+   "chain": "芯片出口管制担忧→美股半导体估值承压→A股算力链与国产替代逻辑分化",
+   "impact": 6,
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
+   "ts": "Sun, 27 Dec 2026 14:17:41 GMT"
+  },
+  {
+   "cat": "macro",
+   "title": "八张图回顾全球市场这一年",
+   "brief": "从航油紧张到AI狂热，八张图勾勒2026年全球市场主线。",
+   "chain": "航油紧张与AI狂热并存→美股能源与AI双主线定价→A股算力链与能源链分化映射",
+   "impact": 4,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
+   "ts": "Tue, 29 Dec 2026 12:03:33 GMT"
+  }
+ ]
+}
