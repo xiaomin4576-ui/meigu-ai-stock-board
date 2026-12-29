@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-29",
- "fetched_at": "2026-12-29T19:20+08:00",
+ "fetched_at": "2026-12-29T23:32+08:00",
  "meta": {
   "counts": {
    "TechCabal": 10,
@@ -8,21 +8,31 @@
    "Disrupt Africa": 10,
    "Techpoint Africa": 0,
    "IT News Africa": 0,
-   "TechAfrica News": 12,
+   "TechAfrica News": 0,
    "Condia": 25,
    "ITWeb Africa": 25,
    "Club of Mozambique": 0,
-   "Zimbabwe Situation": 2,
+   "Zimbabwe Situation": 1,
    "African Business": 1,
    "非洲科技·聚合": 14,
    "中非科技·聚合": 11
   },
   "total": 60,
-  "ai_flagged": 16,
+  "ai_flagged": 18,
   "aiinfra_flagged": 6,
-  "countries": 6
+  "countries": 5
  },
  "items": [
+  {
+   "title": "2026 was a big year for African fintech. These 5 companies show why",
+   "brief": "From billion-dollar valuations and public listings to new licences and product expansions, these five African fintechs capture the milestones that made 2026 a defining year for the industry.",
+   "source": "Condia",
+   "url": "https://thecondia.com/african-fintech-companies-milestones-2026/",
+   "date": "Tue, 29 Dec 2026 14:27:08 +0000",
+   "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
   {
    "title": "Two bands, three recipients: The math behind MTN’s ₦754 billion Mafab deal",
    "brief": "Who gets the money when MTN pays ₦754 billion for Mafab's airwaves? A senior NCC official explains what the regulator takes, what goes to the government and what is still unclear.",
@@ -90,16 +100,6 @@
    "url": "https://www.zimbabwesituation.com/news/govt-embraces-digital-clearance-at-ports-of-entry/",
    "date": "Tue, 29 Dec 2026 03:21:25 +0000",
    "country": null,
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Dawn of new era: Courts go fully digital",
-   "brief": "Zvikomborero Parafini-Court Reporter ZIMBABWE’S courts will stop accepting physical court papers at midnight on December 31 as the Judicial Service Commission rolls out its Integrated Electronic Case Management System ac",
-   "source": "Zimbabwe Situation",
-   "url": "https://www.zimbabwesituation.com/news/dawn-of-new-era-courts-go-fully-digital/",
-   "date": "Tue, 29 Dec 2026 03:11:36 +0000",
-   "country": "🇿🇼 津巴布韦",
    "is_ai": false,
    "is_aiinfra": false
   },
@@ -524,16 +524,6 @@
    "is_aiinfra": false
   },
   {
-   "title": "The State of Tech in Africa 2026: The Year the Industry Decided",
-   "brief": "For more than a decade, the African digital story had one dominant verb: connect. Build the towers, lay the cables, extend the signal. By 2026, much of that work was in place. Mobile broadband now covers 92% of Africa's ",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/22/the-state-of-tech-in-africa-2026-the-year-the-industry-decided/",
-   "date": "Tue, 22 Dec 2026 12:03:47 +0000",
-   "country": null,
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
    "title": "AfriGO International card launches with UnionPay in 183 countries",
    "brief": "Afrigopay launched the AfriGO International card with UnionPay. It is a dual-brand debit card tied to a dollar account, available in 183 countries.",
    "source": "Condia",
@@ -554,26 +544,6 @@
    "is_aiinfra": false
   },
   {
-   "title": "Kenya’s David Kemei Elected Chair of East African Community Competition Authority",
-   "brief": "David Kemei, Director-General of the Competition Authority of Kenya (CAK) , has been elected Chairperson of the East African Community Competition Authority (EACCA) , taking on the ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/22/kenyas-david-kemei-elected-chair-east-african-community-competition-authority/",
-   "date": "Tue, 22 Dec 2026 09:14:10 +0000",
-   "country": "🇰🇪 肯尼亚",
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "EBRD Mobilises €50 Million for Digital Infrastructure in Senegal and Kenya",
-   "brief": "The European Bank for Reconstruction and Development (EBRD)  has completed its first loan syndication in sub-Saharan Africa, mobilising €50 million from private investors to support ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/22/ebrd-mobilises-50-million-digital-infrastructure-senegal-kenya/",
-   "date": "Tue, 22 Dec 2026 08:45:31 +0000",
-   "country": "🇰🇪 肯尼亚",
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
    "title": "The business of making African money move",
    "brief": "Cede is tackling one of African trade's hidden obstacles by helping businesses move money across borders and manage liquidity.",
    "source": "Condia",
@@ -584,41 +554,71 @@
    "is_aiinfra": false
   },
   {
-   "title": "Nigeria Moves to Digitise National Heritage for AI Development",
-   "brief": "The National Information Technology Development Agency (NITDA)  and the National Library of Nigeria  have agreed to strengthen their collaboration on digitising the country’s national heritage, ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/22/nigeria-national-library-digitise-heritage-ai-development/",
-   "date": "Tue, 22 Dec 2026 08:19:00 +0000",
-   "country": "🇳🇬 尼日利亚",
+   "title": "China Mobile places $3.9 billion order for 52,000 AI chips, all from Huawei's Ascend ecosystem",
+   "brief": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNXzN3WWRHU09qdWZqRFlPU1BZdmNObjVsNXZRdzNITEtDRFYyYXdIcVhNUy1qZThaOXhZRGZET1BkN3EtTGVTakVtdTBfSTVCdlpISjdUcld6VTVUTDFOMlo1YURrSi1WcVRhd2NucjVKVVdhdXRuYVAwLUtjUG",
+   "source": "TechNode·聚合",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNXzN3WWRHU09qdWZqRFlPU1BZdmNObjVsNXZRdzNITEtDRFYyYXdIcVhNUy1qZThaOXhZRGZET1BkN3EtTGVTakVtdTBfSTVCdlpISjdUcld6VTVUTDFOMlo1YURrSi1WcVRhd2NucjVKVVdhdXRuYVAwLUtjUG56N1NwbVpHZmprSUdwUUgzMnM5WUVadkVxTWhoa1RPVVF3Z01sTFYxNHlEUDlZRzlqSjZTV2Q0aTBEaWtmbmJidVg?oc=5",
+   "date": "Tue, 22 Dec 2026 06:20:12 GMT",
+   "country": null,
    "is_ai": true,
    "is_aiinfra": false
   },
   {
-   "title": "NITDA Trains 5,000 Women Across Five Nigerian States in Digital Skills",
-   "brief": "The National Information Technology Development Agency (NITDA)  has trained 5,000 women across five Nigerian states through its SheCan Digital Initiative, as part of efforts to ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/22/nitda-trains-5000-women-digital-skills-five-nigerian-states/",
-   "date": "Tue, 22 Dec 2026 07:48:06 +0000",
-   "country": "🇳🇬 尼日利亚",
-   "is_ai": false,
+   "title": "Huawei Doesn’t Have To Beat Nvidia To Take Its Customers",
+   "brief": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQZUxTbEVwc0xsNkFSTHRISXhTbXlHZFYzN2VuWlhNek1GUDRJV3JTUjA5a3ZpaWctenZaR016ejJXaG9ZZ05weG1Iano5X24tbjZudURiYkgtS3cwc2s5b2JrdXdxRU90MG1VRndtNkJOVlFOalpNcWJqQl9WU3",
+   "source": "Forbes·聚合",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZUxTbEVwc0xsNkFSTHRISXhTbXlHZFYzN2VuWlhNek1GUDRJV3JTUjA5a3ZpaWctenZaR016ejJXaG9ZZ05weG1Iano5X24tbjZudURiYkgtS3cwc2s5b2JrdXdxRU90MG1VRndtNkJOVlFOalpNcWJqQl9WU3h0T1VFTWtMenNKMjBjYUZqZmpsNnJfdnltZ3gyVDdqMmdKUEdtVTVMaGJucF9y?oc=5",
+   "date": "Tue, 22 Dec 2026 03:50:59 GMT",
+   "country": null,
+   "is_ai": true,
    "is_aiinfra": false
   },
   {
-   "title": "KCB Group Completes Minority Stake Acquisition in Pesapal",
-   "brief": "KCB Group Plc  has completed the acquisition of a minority stake in Pesapal Limited , following receipt of all required regulatory approvals and fulfilment of the ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/22/kcb-group-completes-minority-stake-acquisition-pesapal/",
-   "date": "Tue, 22 Dec 2026 07:35:07 +0000",
+   "title": "Omni acquires Pika Insights to capture informal retail data",
+   "brief": "Omni has acquired Pika Insights, a startup that digitises sales data from informal retailers, adding shop-level records to its retail platform.",
+   "source": "Condia",
+   "url": "https://thecondia.com/omni-acquires-pika-insights/",
+   "date": "Mon, 21 Dec 2026 15:44:20 +0000",
    "country": null,
    "is_ai": false,
    "is_aiinfra": false
   },
   {
-   "title": "NCC Approves Airtel and MTN Nigeria Spectrum Acquisition Deals",
-   "brief": "The Nigerian Communications Commission (NCC)  has granted provisional approvals for two spectrum transactions involving Airtel Nigeria  and MTN Nigeria , as it moves to get underused ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/22/ncc-approves-airtel-mtn-nigeria-spectrum-acquisition-deals/",
-   "date": "Tue, 22 Dec 2026 07:23:49 +0000",
+   "title": "Huawei Reportedly Targets More Than 2 Million AI Chip Shipments in 2027",
+   "brief": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wOUU3cmMzMTdoaWxmY1oyYzdlM016UjdsWjV0cWJJazRPbUJ5eEo1U3M0ZzNDLURxaXpMQ2F2SkU5QmsyZ1FLR0haUHlNdE56RGlfLUtXV0tRNndpSS1iaWR3Q29MWUdj?oc=5\" target=\"_blank\">Huawei ",
+   "source": "International Business Times·聚合",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wOUU3cmMzMTdoaWxmY1oyYzdlM016UjdsWjV0cWJJazRPbUJ5eEo1U3M0ZzNDLURxaXpMQ2F2SkU5QmsyZ1FLR0haUHlNdE56RGlfLUtXV0tRNndpSS1iaWR3Q29MWUdj?oc=5",
+   "date": "Mon, 21 Dec 2026 12:00:36 GMT",
+   "country": null,
+   "is_ai": true,
+   "is_aiinfra": false
+  },
+  {
+   "title": "‘It is not luck. I have worked and learned’: Elizabeth Ogunseye on building a career in marketing",
+   "brief": "From marketing intern at Boomplay to head of growth at Fozara, Elizabeth Ogunseye explains what she looks for when hiring, what separates the young professionals who level up, and how marketers can become data-led.",
+   "source": "Condia",
+   "url": "https://thecondia.com/level-up-elizabeth-ogunsaye-marketing-career/",
+   "date": "Mon, 21 Dec 2026 09:11:56 +0000",
+   "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Shaoxing Converter Station & Huawei on UHV O&M Upgrade",
+   "brief": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNNHNrTGRvczBzYTAtVlozS3BNR0twQTRxdVJfUjUzV3A1eGgyTjMtUWZlQ0lCS3V1Z1FYVEN2UEhqdVZIY05oVHpzVUR2V1pBN3hVemZ5bFd0N3p0dUwzbTZFT0E1RU43c19sbHNmYy1xZk1EZkRSSng5dkFUNj",
+   "source": "Energy Digital·聚合",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNHNrTGRvczBzYTAtVlozS3BNR0twQTRxdVJfUjUzV3A1eGgyTjMtUWZlQ0lCS3V1Z1FYVEN2UEhqdVZIY05oVHpzVUR2V1pBN3hVemZ5bFd0N3p0dUwzbTZFT0E1RU43c19sbHNmYy1xZk1EZkRSSng5dkFUNjV2VGU3WVBJQ2ZSbWtQQjJqUUhDcUp6OVBpNThqRnM?oc=5",
+   "date": "Mon, 21 Dec 2026 09:11:53 GMT",
+   "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Send247 is using travellers and AI to rethink cross-border logistics",
+   "brief": "Send247, a UK-based logistics startup founded by a British-Nigerian entrepreneur, is leveraging vetted travellers and artificial intelligence to tackle the complexities of cross-border logistics.",
+   "source": "Condia",
+   "url": "https://thecondia.com/send247-faster-uk-to-nigeria-delivery/",
+   "date": "Mon, 21 Dec 2026 08:11:04 +0000",
    "country": "🇳🇬 尼日利亚",
    "is_ai": true,
    "is_aiinfra": false
