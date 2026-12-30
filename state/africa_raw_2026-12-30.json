@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-30",
- "fetched_at": "2026-12-30T14:06+08:00",
+ "fetched_at": "2026-12-30T16:35+08:00",
  "meta": {
   "counts": {
    "TechCabal": 10,
@@ -14,15 +14,55 @@
    "Club of Mozambique": 1,
    "Zimbabwe Situation": 1,
    "African Business": 1,
-   "非洲科技·聚合": 14,
-   "中非科技·聚合": 12
+   "非洲科技·聚合": 13,
+   "中非科技·聚合": 14
   },
   "total": 60,
-  "ai_flagged": 18,
+  "ai_flagged": 20,
   "aiinfra_flagged": 6,
   "countries": 7
  },
  "items": [
+  {
+   "title": "Telkom, MTN takeover discussions remain ongoing",
+   "brief": "Telkom and MTN continue takeover discussions, but the proposed acquisition remains uncertain as shareholders are urged to exercise caution.",
+   "source": "ITWeb Africa",
+   "url": "https://www.itweb.co.za/article/telkom-mtn-takeover-discussions-remain-ongoing/xA9PO7NEBZRvo4J8",
+   "date": "Wed, 30 Dec 2026 09:11:16 +0200",
+   "country": null,
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Microsoft joins Gauteng road safety drive",
+   "brief": "Gauteng partners with Microsoft South Africa to explore technology-driven solutions to improve driver behaviour, fleet compliance and road safety.",
+   "source": "ITWeb Africa",
+   "url": "https://www.itweb.co.za/article/microsoft-joins-gauteng-road-safety-drive/JN1gP7OANYnqjL6m",
+   "date": "Wed, 30 Dec 2026 08:36:01 +0200",
+   "country": "🇿🇦 南非",
+   "is_ai": false,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Google breach exposes code from two Gemini AI models",
+   "brief": "The company confirms attackers stole code from two Gemini AI models, prompting fresh concerns about employee credentials and AI security.",
+   "source": "ITWeb Africa",
+   "url": "https://www.itweb.co.za/article/google-breach-exposes-code-from-two-gemini-ai-models/P3gQ2qGADxW7nRD1",
+   "date": "Wed, 30 Dec 2026 08:19:56 +0200",
+   "country": null,
+   "is_ai": true,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Huawei chairman warns of supply bottlenecks amid AI boom",
+   "brief": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPa1NQSzdwSXJMNFJJSDRxSW9ZVGVmUkQ4NlhBaXVqbWVlTTBQV05ZSnpHeG1XdXlVSy1qU0xoMnh5bUdqdHRDZGNZaXJ6TTJ0UHJPVE1nSXZjdU5BZWVaejcxVGhpSVU4ZUd1b0M0NGhGcmpSWGhsVFdGVjYyND",
+   "source": "Yahoo Finance·聚合",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa1NQSzdwSXJMNFJJSDRxSW9ZVGVmUkQ4NlhBaXVqbWVlTTBQV05ZSnpHeG1XdXlVSy1qU0xoMnh5bUdqdHRDZGNZaXJ6TTJ0UHJPVE1nSXZjdU5BZWVaejcxVGhpSVU4ZUd1b0M0NGhGcmpSWGhsVFdGVjYyNDBFdUlseXVianF1cFk4MlJZdUtOdVN2ZHlmaV9vYjBCSUV4dnlMNjB5Yw?oc=5",
+   "date": "Wed, 30 Dec 2026 06:18:23 GMT",
+   "country": null,
+   "is_ai": true,
+   "is_aiinfra": false
+  },
   {
    "title": "Google says cutting-edge AI code stolen in Christmas hack",
    "brief": "Google said on Tuesday that hackers have stolen copies of the code behind two of its cutting-edge artificial intelligence (AI) models after a cyber-security breach over Christmas. The tech giant says a hacker broke into ",
@@ -424,6 +464,16 @@
    "is_aiinfra": false
   },
   {
+   "title": "Huawei-powered Aion Ray 7 uses 7.62 kWh/100 km in Guinness-certified nine-city drive",
+   "brief": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOenVZOUtoRUMtdXA5SXFHcUdRa1NaTVptSkhldUQtREFEUmI2VWpwcnJYbjV1RHFKWFZjb0hkNmlFSGVTQnl3VGg5amZrVTZpbVJxaWNlTmpVU2plYWhGcXpkRS1TOXFWdjZ2U0dKZjBGZ0pTdHdMbzA2aGRXZ1",
+   "source": "CarNewsChina.com·聚合",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOenVZOUtoRUMtdXA5SXFHcUdRa1NaTVptSkhldUQtREFEUmI2VWpwcnJYbjV1RHFKWFZjb0hkNmlFSGVTQnl3VGg5amZrVTZpbVJxaWNlTmpVU2plYWhGcXpkRS1TOXFWdjZ2U0dKZjBGZ0pTdHdMbzA2aGRXZ19SdzZhcjBHTWdMVEhkR3Qxc3V4RzRmV3JkU29NVUljck1obURLS184VFhWWTNVazQ2bUU0VUFHX1U4Vk9Ma3ln?oc=5",
+   "date": "Thu, 24 Dec 2026 01:34:00 GMT",
+   "country": null,
+   "is_ai": true,
+   "is_aiinfra": false
+  },
+  {
    "title": "MEST Africa backs three AI startups as Ghana strengthens its AI ecosystem",
    "brief": "",
    "source": "African Business",
@@ -431,6 +481,16 @@
    "date": "Wed, 23 Dec 2026 13:55:51 +0000",
    "country": "🇬🇭 加纳",
    "is_ai": true,
+   "is_aiinfra": false
+  },
+  {
+   "title": "Huawei is manufacturing chips in China to fight US sanctions.",
+   "brief": "<a href=\"https://news.google.com/rss/articles/CBMiyAJBVV95cUxOYVZNTlREbnlXdm5GQXdnaVJGcWhwTXhsQmdfREhkUEhuWVJHdVFmNDh3MUpBWFRzR1ItNTk2Y2Jwb3RyeXhZT05EVDNEemRKb29Ha1lLLUl0TEMzc3E1dGc2V1NnQUFWeUJKY3NSNzdtUTdEYzhhQWp4VWgxUl",
+   "source": "TechPana·聚合",
+   "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOYVZNTlREbnlXdm5GQXdnaVJGcWhwTXhsQmdfREhkUEhuWVJHdVFmNDh3MUpBWFRzR1ItNTk2Y2Jwb3RyeXhZT05EVDNEemRKb29Ha1lLLUl0TEMzc3E1dGc2V1NnQUFWeUJKY3NSNzdtUTdEYzhhQWp4VWgxUlpONHNELVJxS2tHcGVicVNHalExejYyUW5Cc2wxTGE4STdzNDFFaWYzQXZOMDI2Mnk0Um56VVZmZ0RFSUZ6TFlROEpYNkMwVTBSQ3FkMjdWTmpHUlhXTTE5Z1BZeGxuZk8yd0dKUC10Zko1UUZPX0cwVUoyMjhGRmdQdklaY2NjclkyM0JOOWQzREdVWG5vTHRyZmQtczVoeFRaZHZNVWJzeWM5Y0dfTDhRTmo5R2IwWTJkMUZSWUJDZzBsZG5VYTZWckFpR05qenhk?oc=5",
+   "date": "Wed, 23 Dec 2026 12:26:35 GMT",
+   "country": null,
+   "is_ai": false,
    "is_aiinfra": false
   },
   {
@@ -490,16 +550,6 @@
    "url": "https://techcabal.com/2026/12/23/detty-december-following-the-money-behind-africas-festive-boom/",
    "date": "Wed, 23 Dec 2026 09:45:50 +0000",
    "country": "🇳🇬 尼日利亚",
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "AFRICOM opens technology office to speed up fielding in Africa",
-   "brief": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQMEh5dHlNMkYyTkZtLXozNXZaX3BjcWp3cVlpejI2aXl0SGhac2taVWRfd3R3dTc2Vl92T2t6dkFYZ0pERmVxd1JvaXI5N1Vaa1NXdzlvOGF6YkdHM0poa0hmdy14a2pmSUx1WVczclhzNGVqdndsOG9COE5PeW",
-   "source": "Military Africa·聚合",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMEh5dHlNMkYyTkZtLXozNXZaX3BjcWp3cVlpejI2aXl0SGhac2taVWRfd3R3dTc2Vl92T2t6dkFYZ0pERmVxd1JvaXI5N1Vaa1NXdzlvOGF6YkdHM0poa0hmdy14a2pmSUx1WVczclhzNGVqdndsOG9COE5PeWVRclRSWGduNVJibTZRMW8wckItZTA?oc=5",
-   "date": "Wed, 23 Dec 2026 08:27:29 GMT",
-   "country": null,
    "is_ai": false,
    "is_aiinfra": false
   },
@@ -570,56 +620,6 @@
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qTVhqZmNLR3dCTkdQa3JSekZTV2VMUkhNYmNIeXhyZUxtYjE5S1B6eTRseG9vQ25Oc3ZtOXllV3VQMHRIc1RXTmVUUll5ZnZEWF96VzR5M2F4a2NudHgzaHd4Rkx0ME8wQjNVVkM0dnkwWGs?oc=5",
    "date": "Tue, 22 Dec 2026 09:33:27 GMT",
    "country": null,
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Kenya’s David Kemei Elected Chair of East African Community Competition Authority",
-   "brief": "David Kemei, Director-General of the Competition Authority of Kenya (CAK) , has been elected Chairperson of the East African Community Competition Authority (EACCA) , taking on the ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/22/kenyas-david-kemei-elected-chair-east-african-community-competition-authority/",
-   "date": "Tue, 22 Dec 2026 09:14:10 +0000",
-   "country": "🇰🇪 肯尼亚",
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "EBRD Mobilises €50 Million for Digital Infrastructure in Senegal and Kenya",
-   "brief": "The European Bank for Reconstruction and Development (EBRD)  has completed its first loan syndication in sub-Saharan Africa, mobilising €50 million from private investors to support ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/22/ebrd-mobilises-50-million-digital-infrastructure-senegal-kenya/",
-   "date": "Tue, 22 Dec 2026 08:45:31 +0000",
-   "country": "🇰🇪 肯尼亚",
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "The business of making African money move",
-   "brief": "Cede is tackling one of African trade's hidden obstacles by helping businesses move money across borders and manage liquidity.",
-   "source": "Condia",
-   "url": "https://thecondia.com/cede-technologies-african-cross-border-payments/",
-   "date": "Tue, 22 Dec 2026 08:38:50 +0000",
-   "country": null,
-   "is_ai": false,
-   "is_aiinfra": false
-  },
-  {
-   "title": "Nigeria Moves to Digitise National Heritage for AI Development",
-   "brief": "The National Information Technology Development Agency (NITDA)  and the National Library of Nigeria  have agreed to strengthen their collaboration on digitising the country’s national heritage, ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/22/nigeria-national-library-digitise-heritage-ai-development/",
-   "date": "Tue, 22 Dec 2026 08:19:00 +0000",
-   "country": "🇳🇬 尼日利亚",
-   "is_ai": true,
-   "is_aiinfra": false
-  },
-  {
-   "title": "NITDA Trains 5,000 Women Across Five Nigerian States in Digital Skills",
-   "brief": "The National Information Technology Development Agency (NITDA)  has trained 5,000 women across five Nigerian states through its SheCan Digital Initiative, as part of efforts to ......",
-   "source": "TechAfrica News",
-   "url": "https://techafricanews.com/2026/12/22/nitda-trains-5000-women-digital-skills-five-nigerian-states/",
-   "date": "Tue, 22 Dec 2026 07:48:06 +0000",
-   "country": "🇳🇬 尼日利亚",
    "is_ai": false,
    "is_aiinfra": false
   }
