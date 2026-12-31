@@ -1,10 +1,10 @@
 {
  "asof": "2027-01-01",
  "generated_by": "deepseek-chat",
- "generated_at": "2027-01-01T02:44+08:00",
+ "generated_at": "2027-01-01T04:44+08:00",
  "guard": {
   "url_dups_dropped": 0,
-  "cross_day_suppressed": 22,
+  "cross_day_suppressed": 20,
   "cluster_label": "",
   "cluster_dropped": [],
   "backfilled": 0
@@ -12,29 +12,29 @@
  "items": [
   {
    "cat": "geo",
-   "title": "美拟对伊朗动武传闻引爆油价",
-   "brief": "1天前报道称美方正权衡新一轮对伊打击，市场担忧霍尔木兹海峡供应中断，油价单日跳涨逾5%。",
-   "chain": "美伊冲突升级→布伦特风险溢价抬升→东非进口燃料成本与莫桑比克项目物流承压",
+   "title": "特朗普权衡重启对伊打击，油价飙升7%",
+   "brief": "特朗普考虑恢复对伊朗军事打击，国际油价单日飙升7%，市场重燃中东冲突风险溢价。",
+   "chain": "美伊冲突升级→避险情绪升温、能源风险溢价抬升→美股承压、A股算力链风险偏好受抑",
    "impact": 9,
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
-   "ts": "2026-12-31T14:29:46+00:00"
+   "ts": "2026-12-31T16:58:36+00:00"
   },
   {
    "cat": "oil",
-   "title": "油价因伊朗风险飙升5.7%",
-   "brief": "特朗普政府考虑对伊朗新打击，叠加红海航运威胁，WTI与布伦特单日涨5.7%，战争溢价回归。",
-   "chain": "伊朗风险→布油短期冲高→莫桑比克LNG项目融资与燃料采购成本上行",
+   "title": "战争溢价回归：中东风险重定价原油",
+   "brief": "伊朗局势升温令原油战争溢价剧烈回归，油价单日大涨，交易员重新评估供应中断风险。",
+   "chain": "中东冲突风险→Brent/WTI风险溢价上行→东非油气资产估值与莫桑比克项目融资环境改善",
    "impact": 8,
    "source": "OilPrice",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html",
-   "ts": "Thu, 31 Dec 2026 03:28:00 -0600"
+   "url": "https://oilprice.com/Energy/Oil-Prices/Oils-War-Premium-Returns-With-a-Vengeance.html",
+   "ts": "Thu, 31 Dec 2026 05:12:00 -0600"
   },
   {
    "cat": "geo",
    "title": "胡塞武装在红海南部布设水雷",
-   "brief": "沙特联军称也门胡塞武装开始在红海南部布设海军水雷，威胁曼德海峡航运安全。",
-   "chain": "红海航道受威胁→全球油轮绕行好望角→东非港口与莫桑比克LNG船期延长",
+   "brief": "沙特主导联军称也门胡塞武装已在红海南部开始布设水雷，红海航运安全风险骤升。",
+   "chain": "红海布雷→航运保险与绕行成本上升→美股能源/航运波动→A股航运链情绪扰动",
    "impact": 7,
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPc2laV3RrdUxkcExybGF0c2tKQ2dISUxyY1hrNVZqemhOcm1lUDdTUXVKeER3RFByY3ktVXNwcjh6azlZYUNLVlROQTl6N1E2MXFjdUtoZXh3WmFrN251UTZRQi1iWGhreFd5TnBTQm1HN0M5Q1dtdXUzbXFpOXczdXoxMVB2cjM0RVZYLWJqV3I0SExENjZyWGV5TEJsYmZpYndlaGJJSWNlR0VVeDh6cnIzZm5kYVlaemVrX0Q4aHI2eER5bkh3YU5oX1I?oc=5",
@@ -42,29 +42,19 @@
   },
   {
    "cat": "macro",
-   "title": "美股或创2022年来最差年度表现",
-   "brief": "AI泡沫担忧与利率上行压制风险偏好，华尔街料录得2022年以来最弱年度表现。",
-   "chain": "AI估值担忧+利率抬升→美股高久期成长股承压→A股算力链情绪同步走弱",
-   "impact": 8,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
-   "ts": "2026-12-31T15:02:04+00:00"
-  },
-  {
-   "cat": "macro",
-   "title": "特朗普加征铜关税 油铜齐涨",
-   "brief": "特朗普宣布对精炼铜进口加征关税，叠加伊朗局势升温，铜价与油价同步跳涨。",
-   "chain": "关税推升铜价→通胀预期与制造业成本上行→A股铜加工与算力硬件成本承压",
+   "title": "特朗普加征关税，油价铜价齐涨美股回落",
+   "brief": "特朗普宣布对精炼铜等加征关税，铜价与油价跳涨，美股当日回调。",
+   "chain": "关税落地→通胀预期与成本抬升→美股风险偏好回落→A股有色/算力硬件成本链承压",
    "impact": 7,
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
-   "ts": "2026-12-31T14:15:25+00:00"
+   "ts": "2026-12-31T17:38:19+00:00"
   },
   {
    "cat": "macro",
-   "title": "铜矿股因精炼铜关税上涨",
-   "brief": "特朗普宣布对精炼铜进口征税，铜矿商股价走高，市场押注美国本土冶炼受益。",
-   "chain": "铜关税→美国本土铜矿与冶炼受益→A股铜资源股短期情绪联动",
+   "title": "精炼铜关税落地，铜矿股走强",
+   "brief": "特朗普宣布对精炼铜进口加征关税，铜矿商股价上涨，铜价应声走高。",
+   "chain": "铜关税→工业金属供给重定价→美股材料股走强→A股铜产业链与电力设备链联动",
    "impact": 6,
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXpIMlZpQVJEd0Z3Rm10UmxQY3Awd2JFejFxdHR3cTlrazg3VzdGMjFFRzhVcDU5M2xWOWVjbHdFekhRb2dQSDFUNllibXBBWWNCX3cyaTJKakYyWlJIMWFaTzVRdURSLUhoNDg5amh2Q29XZHdiRGljY0hFQWhCM2hpWGlWSVE2alljVkhsZUF4UjZEVFJZdHFmRlhsbG1YUXhYRDVMMUtYNjVOR1ZUQVd6MA?oc=5",
@@ -72,69 +62,79 @@
   },
   {
    "cat": "macro",
-   "title": "金价创2013年来最大跌幅",
-   "brief": "黄金遭遇2013年以来最猛单日下跌，印度黄金抵押贷款行业风险随之上升。",
-   "chain": "实际利率上行主导金价急跌→美股AI高久期估值分母压力缓解→A股算力链情绪中性偏暖",
+   "title": "华尔街或创2022年以来最差年度表现",
+   "brief": "AI板块波动与利率上行拖累，美股2026年或录得2022年以来最弱年度表现。",
+   "chain": "AI估值与利率双压→美股高久期成长股承压→A股算力链估值情绪同步受抑",
    "impact": 6,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
+   "ts": "2026-12-31T17:14:43+00:00"
+  },
+  {
+   "cat": "macro",
+   "title": "金价创2013年来最大跌幅，印度贷款业承压",
+   "brief": "黄金遭遇2013年以来最猛下跌，印度以金饰抵押的贷款行业面临风险敞口。",
+   "chain": "金价急跌主导驱动为利率/美元走强→美股AI高久期票贴现分母压力上升→A股算力链情绪偏谨慎",
+   "impact": 5,
    "source": "CNBC World",
    "url": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
    "ts": "Thu, 31 Dec 2026 00:24:13 GMT"
   },
   {
-   "cat": "macro",
-   "title": "中国股市料创2022年来最差年",
-   "brief": "A股与港股2026年表现疲弱，市场关注2027年政策与盈利修复前景。",
-   "chain": "中国风险偏好低迷→外资对A股算力链配置谨慎→关注政策催化拐点",
-   "impact": 6,
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-   "ts": "Wed, 30 Dec 2026 04:51:27 GMT"
+   "cat": "geo",
+   "title": "以色列推动重启印中东欧经济走廊",
+   "brief": "以色列寻求重启印度-中东-欧洲经济走廊计划，强化区域互联互通与地缘布局。",
+   "chain": "走廊推进→中东地缘格局重塑→美股基建/物流受益预期→A股一带一路链情绪",
+   "impact": 5,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT2xuR0VoZkFSeEJDdWZ3RWxKaW5YcWN6VVNVR2FnUDdXRHd0UG1rQ2dJcGQyemJnYWZUaUdRNmZ4cFI2X1lTbVRHem5fRGhQNEZIeVRoQ3Z4MVBid3JZWXlzTmYwN3hNTHlmdWJta29PWFc5bVR1QXFBbDZjcDdfSXd0bjN3SE9pSVlHMFRtRWkteTRoOE5veDA2czE5M1NacFFobzAzSWVoR3RJdmZjRURyMHVwU3EzMVRGag?oc=5",
+   "ts": "2026-12-31T14:28:36+00:00"
   },
   {
-   "cat": "macro",
-   "title": "加密黑客损失创纪录达100亿美元",
-   "brief": "2026年加密黑客盗窃损失较去年增两倍以上，总额达100亿美元创历史新高。",
-   "chain": "加密安全风险上升→风险资产偏好受抑→对A股算力链情绪影响有限",
+   "cat": "geo",
+   "title": "美情报未发现古巴发展导弹证据",
+   "brief": "消息人士称美情报机构未发现古巴正在发展特朗普所指的导弹项目，美古紧张存疑。",
+   "chain": "美古摩擦降温→地缘风险溢价回落→美股风险偏好边际改善→A股情绪中性",
    "impact": 4,
-   "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
-   "ts": "Thu, 31 Dec 2026 03:26:20 GMT"
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
+   "ts": "2026-12-31T19:19:55+00:00"
+  },
+  {
+   "cat": "geo",
+   "title": "联合国呼吁调查苏丹记者遇袭身亡",
+   "brief": "联合国人权高专呼吁调查苏丹空袭致半岛电视台摄像师死亡事件。",
+   "chain": "苏丹冲突持续→非洲地缘风险抬升→美股影响有限→对东非区域安全环境构成扰动",
+   "impact": 3,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbzVuc1JieGJKbnh1bDRyU0M4blUtSG1GcFNuN0JXak1fRDZUTTJLUjhqUHJ4bGZmTVB6NGVDbUdIOFlfLTZuSTRUakIyYU9zNEthWTRKTUs4THlkcmlmTk9BT1N2OEt3WnA3VVRITFpHTklqVThISTdPRmtBZ1d2N0NIRENKMUNuVTBLU09wTHpSMFNIb0lPYWZBQ3F4THVWZUZTM0ZESnFoUEl0Z1pCU0lrdU9ORTEweGF0RnpjRTc?oc=5",
+   "ts": "2026-12-31T17:42:16+00:00"
   },
   {
    "cat": "oil",
-   "title": "石油战争溢价强势回归",
-   "brief": "地缘冲突推动原油战争溢价重新抬头，市场重新定价中东供应中断风险。",
-   "chain": "战争溢价回归→布油中枢上移→莫桑比克油气项目收入端受益但成本端承压",
-   "impact": 7,
-   "source": "OilPrice",
-   "url": "https://oilprice.com/Energy/Oil-Prices/Oils-War-Premium-Returns-With-a-Vengeance.html",
-   "ts": "Thu, 31 Dec 2026 05:12:00 -0600"
-  },
-  {
-   "cat": "oil",
-   "title": "2027能源投资四大主题",
-   "brief": "CNBC梳理2027年能源投资四大主题，涵盖油气资本开支与能源转型节奏。",
-   "chain": "能源资本开支预期→油气股与LNG项目融资环境→莫桑比克项目投资窗口",
+   "title": "2027能源投资展望：四大主题",
+   "brief": "CNBC梳理2027年能源投资四大主题，涵盖油气资本开支与结构性需求变化。",
+   "chain": "能源投资主题→油气资本开支与价格中枢预期→莫桑比克LNG项目融资与长期购销环境",
    "impact": 5,
    "source": "CNBC World",
    "url": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
    "ts": "Thu, 31 Dec 2026 17:02:05 GMT"
   },
   {
-   "cat": "gas",
-   "title": "中亚能源危机加深 招商引外资",
-   "brief": "中亚能源危机加剧，各国加紧吸引全球投资者参与油气与电力项目。",
-   "chain": "中亚气源供应受扰→全球LNG现货价格波动→东非LNG出口议价空间变化",
-   "impact": 5,
+   "cat": "oil",
+   "title": "中亚能源危机加深，力邀全球投资",
+   "brief": "中亚能源危机加剧，各国积极招揽全球投资者参与能源基础设施与供应建设。",
+   "chain": "中亚能源紧张→区域油气供应与投资流向变化→对东非油气竞争格局的边际影响",
+   "impact": 4,
    "source": "OilPrice",
    "url": "https://oilprice.com/Energy/Energy-General/Central-Asia-Courts-Global-Investors-as-Its-Energy-Crisis-Deepens.html",
    "ts": "Thu, 31 Dec 2026 10:00:00 -0600"
   },
   {
    "cat": "tech",
-   "title": "Palo Alto创新高 GE Vernova获大单",
-   "brief": "Palo Alto Networks股价创纪录并淡化评级下调，GE Vernova获重大订单。",
-   "chain": "网络安全与电力设备需求强劲→美股科技硬件景气→A股网络安全与电力设备链联动",
+   "title": "Palo Alto创新高，GE Vernova获大单",
+   "brief": "Palo Alto Networks股价创纪录并淡化评级下调影响，GE Vernova拿下重要订单。",
+   "chain": "网络安全与电力设备需求走强→美股科技/电力股受益→A股网络安全与电力设备链映射",
    "impact": 5,
    "source": "CNBC Tech",
    "url": "https://www.cnbc.com/investingclub/2026/12/30/palo-alto-hits-a-record-shrugs-off-a-downgrade-plus-a-big-win-for-ge-vernova.html",
@@ -142,43 +142,43 @@
   },
   {
    "cat": "tech",
-   "title": "制药股面临GLP-1降价考验",
-   "brief": "2027年制药股将面临GLP-1降价、癌症试验与专利悬崖三重考验。",
-   "chain": "药企盈利分化→美股医疗板块波动→对A股算力链无直接传导",
+   "title": "亚洲银行遭网络攻击，2000万美元被盗转",
+   "brief": "亚洲多家银行遭网络攻击致约2000万美元未授权转账，客户或面临更长处理等待。",
+   "chain": "金融网络安全事件→美股网安板块需求预期→A股网络安全链情绪催化",
    "impact": 4,
    "source": "CNBC World",
-   "url": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
-   "ts": "Thu, 31 Dec 2026 06:00:01 GMT"
+   "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+   "ts": "Wed, 30 Dec 2026 07:50:23 GMT"
+  },
+  {
+   "cat": "tech",
+   "title": "2026加密黑客损失翻三倍至百亿美元",
+   "brief": "2026年加密领域黑客盗窃损失翻三倍至创纪录100亿美元。",
+   "chain": "加密安全事件频发→美股区块链/网安分化→A股网络安全与数字资产链情绪扰动",
+   "impact": 3,
+   "source": "CNBC World",
+   "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
+   "ts": "Thu, 31 Dec 2026 03:26:20 GMT"
   },
   {
    "cat": "ai",
-   "title": "个人AI代理接入数据与资金须知",
-   "brief": "CNBC提示在赋予个人AI代理访问数据与资金权限前需注意的安全与隐私风险。",
-   "chain": "AI代理落地加速→数据安全与合规需求上升→A股AI应用与安全链受益",
+   "title": "给个人AI代理开放数据与资金的注意事项",
+   "brief": "CNBC提示在授予个人AI代理访问个人数据或资金权限前需了解的关键风险。",
+   "chain": "AI代理落地提速→数据与资金安全治理需求→美股AI应用/安全板块→A股AI应用链情绪",
    "impact": 4,
    "source": "CNBC Tech",
    "url": "https://www.cnbc.com/2026/12/31/personal-ai-agents-privacy-financial-risks.html",
    "ts": "Thu, 31 Dec 2026 17:00:01 GMT"
   },
   {
-   "cat": "geo",
-   "title": "以色列拟重启印中东欧经济走廊",
-   "brief": "以色列推动重启印度-中东-欧洲经济走廊计划，强化区域互联互通。",
-   "chain": "走廊推进→中东物流与基建预期→对A股算力链无直接传导",
-   "impact": 4,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT2xuR0VoZkFSeEJDdWZ3RWxKaW5YcWN6VVNVR2FnUDdXRHd0UG1rQ2dJcGQyemJnYWZUaUdRNmZ4cFI2X1lTbVRHem5fRGhQNEZIeVRoQ3Z4MVBid3JZWXlzTmYwN3hNTHlmdWJta29PWFc5bVR1QXFBbDZjcDdfSXd0bjN3SE9pSVlHMFRtRWkteTRoOE5veDA2czE5M1NacFFobzAzSWVoR3RJdmZjRURyMHVwU3EzMVRGag?oc=5",
-   "ts": "2026-12-31T14:28:36+00:00"
-  },
-  {
-   "cat": "geo",
-   "title": "美情报未发现古巴发展导弹",
-   "brief": "美情报机构未发现古巴正在研发特朗普所称导弹，相关指控缺乏证据支撑。",
-   "chain": "美古紧张缓和→地缘风险溢价回落→对美股与A股算力链影响有限",
+   "cat": "ai",
+   "title": "2027房市展望：AI成最大变数",
+   "brief": "专家预测2027年房贷利率与房价走势，并指出人工智能是影响房市的最大不确定因素。",
+   "chain": "AI对就业与利率预期的影响→美股地产/利率敏感板块→A股算力链宏观情绪间接传导",
    "impact": 3,
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
-   "ts": "2026-12-31T17:40:14+00:00"
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
+   "ts": "2026-12-31T15:27:24+00:00"
   }
  ]
 }
